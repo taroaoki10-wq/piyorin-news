@@ -33,7 +33,25 @@
   "source": "名駅経済新聞",
   "url": "https://meieki.keizai.biz/release/693965/",
   "related": [],
-  "dv": 3
+  "dv": 3,
+  "jw": "2026-11-30T23:08:17+09:00"
+ },
+ {
+  "id": "n20261130-ae3339ea",
+  "date": "2026-11-30",
+  "cat": "media",
+  "title": "クリスマス限定！「サンタぴよりん／トナカイぴよりん」が12月1日から登場",
+  "source": "名古屋情報通",
+  "url": "https://jouhou.nagoya/piyorin-xmas2026/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-11-30",
+   "by": "rule"
+  }
  },
  {
   "id": "n20261129-73e5b405",
@@ -1061,16 +1079,16 @@
   "cat": "media",
   "title": "『ぴよりん』3店舗がクリスマスムードに",
   "source": "産経ニュース",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdGlHYll5ZkJUSXZydlN0cGZBTV9Yb1Q5X0xEeTdJOEhMamloYVBoZjVpTVdvU3JfeGFsOEw2aFVIRC0wenVUa21VRTNqN2c5TUhDRDRRbTB3eHotZTMxTmZ1MVRRQ0FMSC11NVl0OGE3bWVHcllHSmJiSTFCUk5rOWI0eDRSLWdzX1dpVF9WbHJHUGFEQ1VWb2ExYnJONVZONXc?oc=5",
+  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
   "related": [],
-  "tries": 1,
   "jg": {
    "v": 1,
    "ok": true,
    "why": "題にぴよりん",
    "t": "2026-11-30",
    "by": "rule"
-  }
+  },
+  "dv": 3
  },
  {
   "id": "n20261121-1e5aec85",
@@ -1877,23 +1895,6 @@
    "ok": true,
    "why": "題にぴよりん",
    "t": "2026-11-28",
-   "by": "rule"
-  }
- },
- {
-  "id": "n20261116-6d5e9157",
-  "date": "2026-11-16",
-  "cat": "media",
-  "title": "名古屋駅のフード出店に新風 地下街「メイチカ」リニューアル、ぴよりんカフェやあんバター",
-  "source": "日本経済新聞",
-  "url": "https://www.nikkei.com/article/DGXZQOFD063HD0W6A101C2000000/",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-11-30",
    "by": "rule"
   }
  },
@@ -5642,7 +5643,12 @@
   "title": "ぴよりんチャレンジ",
   "source": "YouTube",
   "url": "https://youtu.be/lMjcrWvFe0M?si=AED2C2cVUlqLRFm8",
-  "related": [],
+  "related": [
+   {
+    "source": "note",
+    "url": "https://note.com/atamayawarakaku/n/n1a1a220f0ba5"
+   }
+  ],
   "dv": 3,
   "jg": {
    "v": 1,
