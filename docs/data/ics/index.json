@@ -39,6 +39,16 @@
   "time": "",
   "timed": false
  },
+ "auto-n202611307232d758": {
+  "alarms": [
+   "eve",
+   "morning",
+   "none"
+  ],
+  "f": "auto-n202611307232d758",
+  "time": "",
+  "timed": false
+ },
  "auto-officialp5633-3": {
   "alarms": [
    "eve",
