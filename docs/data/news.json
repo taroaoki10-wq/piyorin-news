@@ -1074,6 +1074,23 @@
   }
  },
  {
+  "id": "n20261122-5af2ddee",
+  "date": "2026-11-22",
+  "cat": "media",
+  "title": "『ぴよりん』3店舗がクリスマスムードに",
+  "source": "産経ニュース",
+  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-01",
+   "by": "rule"
+  }
+ },
+ {
   "id": "n20261121-1e5aec85",
   "date": "2026-11-21",
   "cat": "media",
@@ -1878,6 +1895,22 @@
    "ok": true,
    "why": "題にぴよりん",
    "t": "2026-11-28",
+   "by": "rule"
+  }
+ },
+ {
+  "id": "n20261116-6d5e9157",
+  "date": "2026-11-16",
+  "cat": "media",
+  "title": "名古屋駅のフード出店に新風 地下街「メイチカ」リニューアル、ぴよりんカフェやあんバター",
+  "source": "日本経済新聞",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tMklUU0hmUmRDcXQ3RE9nbUJub0tkd29MZ2cxLUxHNXkzMTNlZG1DejN3bEVKZXQxN1ROUWppOU4yTDdHRVQwbXZ3eGpjRTdKMmZrbkR0TmdudDhrLV9JVHNQU0VFNHpxelNmeg?oc=5",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-01",
    "by": "rule"
   }
  },
@@ -11476,36 +11509,6 @@
    "v": 1,
    "ok": true,
    "why": "母の日ぴよりんの限定販売",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250507-ac881d0f",
-  "date": "2025-05-07",
-  "cat": "media",
-  "title": "ひよこ型スイーツ「母の日ぴよりん」いちご味のババロア×濃厚 ...",
-  "source": "FASHOIN PRESS",
-  "url": "https://www.fashion-press.net/news/133331",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "母の日限定のぴよりん新商品の記事",
-   "t": "2026-11-20"
-  }
- },
- {
-  "id": "n20250501-fd30e6cd",
-  "date": "2025-05-01",
-  "cat": "press",
-  "title": "【島田市×ぴよりん】静岡県島田市の緑茶をふんだんに使った「緑茶ぴよりん」を限定販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000084.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "島田市とのコラボぴよりん限定販売",
    "t": "2026-10-15"
   }
  }
