@@ -1,5 +1,22 @@
 [
  {
+  "id": "n20261201-3873241f",
+  "date": "2026-12-01",
+  "cat": "media",
+  "title": "名古屋の大人気カフェ「ぴよりんvillage」にクリスマスメニューが2026年12月1日～25日までの期間限定で新登場！サンタぴよりんの特別プレートや華やかなパフェなどカワイイが満載の注目スイーツを詳細解説【名古屋駅】",
+  "source": "ナゴヤトコトン",
+  "url": "https://nagoyato.com/posts/21307",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-01",
+   "by": "rule"
+  }
+ },
+ {
   "id": "n20261130-7232d758",
   "date": "2026-11-30",
   "cat": "official",
@@ -34,7 +51,13 @@
   "url": "https://meieki.keizai.biz/release/693965/",
   "related": [],
   "dv": 3,
-  "jw": "2026-11-30T23:08:17+09:00"
+  "jg": {
+   "v": 1,
+   "ok": false,
+   "why": "エンタメマッチングサービスpatoの飲食店予約連携の記事で、ぴよりんに触れていな",
+   "t": "2026-12-01",
+   "lv": "393a75ac55"
+  }
  },
  {
   "id": "n20261130-ae3339ea",
@@ -1071,23 +1094,6 @@
    "ok": false,
    "why": "普天間飛行場の会議の記事で、ぴよりんと無関係",
    "t": "2026-11-22"
-  }
- },
- {
-  "id": "n20261122-5af2ddee",
-  "date": "2026-11-22",
-  "cat": "media",
-  "title": "『ぴよりん』3店舗がクリスマスムードに",
-  "source": "産経ニュース",
-  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-01",
-   "by": "rule"
   }
  },
  {
@@ -11498,18 +11504,18 @@
   }
  },
  {
-  "id": "n20250507-d842254d",
+  "id": "n20250507-ac881d0f",
   "date": "2025-05-07",
-  "cat": "press",
-  "title": "ありがとうを届けよう♪感謝の気持ちを「ぴよりん」に込めて。母の日限定の「母の日ぴよりん」が登場！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000085.000124425.html",
+  "cat": "media",
+  "title": "ひよこ型スイーツ「母の日ぴよりん」いちご味のババロア×濃厚 ...",
+  "source": "FASHOIN PRESS",
+  "url": "https://www.fashion-press.net/news/133331",
   "related": [],
   "jg": {
    "v": 1,
    "ok": true,
-   "why": "母の日ぴよりんの限定販売",
-   "t": "2026-10-15"
+   "why": "母の日限定のぴよりん新商品の記事",
+   "t": "2026-11-20"
   }
  }
 ]
