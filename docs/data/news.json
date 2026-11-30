@@ -26,6 +26,16 @@
   }
  },
  {
+  "id": "n20261130-cb21599a",
+  "date": "2026-11-30",
+  "cat": "media",
+  "title": "エンタメマッチングサービス「pato」、飲食店予約サイトと連携、厳選したお店を予約できる新機能を開始",
+  "source": "名駅経済新聞",
+  "url": "https://meieki.keizai.biz/release/693965/",
+  "related": [],
+  "dv": 3
+ },
+ {
   "id": "n20261129-73e5b405",
   "date": "2026-11-29",
   "cat": "media",
@@ -364,6 +374,10 @@
    {
     "source": "Excite エキサイト",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VREY1eXp2bXEtcG1hWEd2SG1Bd0pBaXdZUzBKTTRuV2V2ODRkcEVHTVRaaktlS1FBYi1LRFZoS2dQLXI1QzBxQUxwMlItOTRzb3JDU3VTU2VmamF1ZE94TFU3UkpXUHljRnJmNkZiN2ZTOWtPaFE?oc=5"
+   },
+   {
+    "source": "Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tcGlURkprTHI0WWM3bVpBQi12b2lSWENtNWJIcWlBYWJRVjNZOXFQa3pvOGxlaWV4MFktQnVQZTdlOFdFeWRGNGhUc2c3eXM2bDRJTTdmU3V4Q1hqX2JaVS1kc3ZDZjhyUU50RE1JcF9rQQ?oc=5"
    }
   ],
   "merged_ids": [
@@ -1047,9 +1061,9 @@
   "cat": "media",
   "title": "『ぴよりん』3店舗がクリスマスムードに",
   "source": "産経ニュース",
-  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdGlHYll5ZkJUSXZydlN0cGZBTV9Yb1Q5X0xEeTdJOEhMamloYVBoZjVpTVdvU3JfeGFsOEw2aFVIRC0wenVUa21VRTNqN2c5TUhDRDRRbTB3eHotZTMxTmZ1MVRRQ0FMSC11NVl0OGE3bWVHcllHSmJiSTFCUk5rOWI0eDRSLWdzX1dpVF9WbHJHUGFEQ1VWb2ExYnJONVZONXc?oc=5",
   "related": [],
-  "dv": 3,
+  "tries": 1,
   "jg": {
    "v": 1,
    "ok": true,
@@ -11489,21 +11503,6 @@
    "ok": true,
    "why": "母の日限定のぴよりん新商品の記事",
    "t": "2026-11-20"
-  }
- },
- {
-  "id": "n20250501-fd30e6cd",
-  "date": "2025-05-01",
-  "cat": "press",
-  "title": "【島田市×ぴよりん】静岡県島田市の緑茶をふんだんに使った「緑茶ぴよりん」を限定販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000084.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "島田市とのコラボぴよりん限定販売",
-   "t": "2026-10-15"
   }
  }
 ]
