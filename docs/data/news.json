@@ -1074,23 +1074,6 @@
   }
  },
  {
-  "id": "n20261122-5af2ddee",
-  "date": "2026-11-22",
-  "cat": "media",
-  "title": "『ぴよりん』3店舗がクリスマスムードに",
-  "source": "産経ニュース",
-  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-11-30",
-   "by": "rule"
-  },
-  "dv": 3
- },
- {
   "id": "n20261121-1e5aec85",
   "date": "2026-11-21",
   "cat": "media",
@@ -11509,6 +11492,21 @@
    "ok": true,
    "why": "母の日限定のぴよりん新商品の記事",
    "t": "2026-11-20"
+  }
+ },
+ {
+  "id": "n20250501-fd30e6cd",
+  "date": "2025-05-01",
+  "cat": "press",
+  "title": "【島田市×ぴよりん】静岡県島田市の緑茶をふんだんに使った「緑茶ぴよりん」を限定販売！",
+  "source": "PR TIMES",
+  "url": "https://prtimes.jp/main/html/rd/p/000000084.000124425.html",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "島田市とのコラボぴよりん限定販売",
+   "t": "2026-10-15"
   }
  }
 ]
