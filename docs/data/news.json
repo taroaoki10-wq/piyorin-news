@@ -17,6 +17,17 @@
   }
  },
  {
+  "id": "n20261201-7276c0c6",
+  "date": "2026-12-01",
+  "cat": "media",
+  "title": "スポオクにて、名古屋ダイヤモンドドルフィンズ×ヒュンメル パラアートシャツチャリティーオークションを開催",
+  "source": "名駅経済新聞",
+  "url": "https://meieki.keizai.biz/release/695127/",
+  "related": [],
+  "dv": 3,
+  "jw": "2026-12-02T02:10:24+09:00"
+ },
+ {
   "id": "n20261130-7232d758",
   "date": "2026-11-30",
   "cat": "official",
@@ -546,6 +557,10 @@
    {
     "source": "めざましmedia",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGQlZWNGM2TXUydjF2NXJPeXdVRk1ZbWo3a0llUXRoRmU1dmE1Wks3SzFFOTBQdjVWYVJTa29NTG9fS1daVlllbjBRQVRGTzBhQ1ZyMFFGekRvb3NrN0h3VWdOSktZdw?oc=5"
+   },
+   {
+    "source": "めざましmedia",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HRVVxUm5KUURjTDNxbHdxUkpyOGRqYTZHOTlEN3lJX3A5dm51VkhEMS1lQ3Y5UDI2N3hmQjlycjk2UGJwV0dfZVgtbkZ4c1daUTA4?oc=5"
    }
   ],
   "merged_ids": [
@@ -597,6 +612,10 @@
    {
     "source": "おとなの週末Web",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hZThRRXlxajZrbjJOY1p6eFVBN2hfbWNfQ004V1piNEhXZWxHZElONEN3RHYtRHdXd0JRUFVQSENPTDdmQjRiWGh3MUFibk9BVUVldFU2SQ?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13amNwQXFKelJCSWNvcWZ3ZEE1SjRYQzNlNUtua1Y2NTFtZUJUdGFKT0JpZHRBV3dWOHRWb2MzNzlnS2JIVkMtR2xlTnI4cWIzWFFIZ2MxZXlXbTdTSUE?oc=5"
    }
   ],
   "merged_ids": [
@@ -11512,21 +11531,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりんのコラボ限定販売企画",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250507-d842254d",
-  "date": "2025-05-07",
-  "cat": "press",
-  "title": "ありがとうを届けよう♪感謝の気持ちを「ぴよりん」に込めて。母の日限定の「母の日ぴよりん」が登場！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000085.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "母の日ぴよりんの限定販売",
    "t": "2026-10-15"
   }
  }
