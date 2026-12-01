@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """ページ内のリーダーで表示するために、記事の本文を docs/data/reader/ に保存する。
 
-- 対象：カレンダーの予定の元記事と、直近の記事（公式・プレスリリース・メディア）
+- 対象：カレンダーの予定の元記事と、news.json の公式・プレスリリースの記事（日付を問わない）と、直近の記事（メディア）
 - 公式サイト・プレスリリース・予定の告知ページは本文を保存する
 - メディア（新聞社など）の記事は、掲載元が用意した要約（説明文と画像）だけを保存する
+  （本文の要点は build_points.py が定額の Claude で自分の言葉にまとめて "points" に足す。本文そのものは保存しない）
 - 1記事1ファイル（URLのSHA-1の先頭12桁.json）。ページは開いたときだけ読み込む
 - 一度保存した記事は読み直さない（対象から外れた記事は削除）。取得はすべて同時に行う
 """
@@ -30,10 +31,12 @@ NEWS_FILE = DATA / "news.json"
 READER_DIR = DATA / "reader"
 OLD_FILE = DATA / "articles.json"
 JST = timezone(timedelta(hours=9))
-NEWS_DAYS = 45    # この日数以内の記事を対象にする
-NEWS_MAX = 120    # 記事の最大数
+NEWS_DAYS = 120   # メディアの記事は、この日数以内の記事を対象にする（2026-12-02 に 45 から。公式・プレスリリースは日付を問わない）
+NEWS_MAX = 300    # メディアの記事の最大数（2026-12-02 に 120 から）
+READER_VERSION = 2  # 本文の取り出し方を変えたら上げる（公式・プレスリリースの本文を読み直す）
+P_MAX = 3000      # 段落 1 つの最大文字数（2026-12-02 に 600 から。長い段落が途中で切れていた）
 UA = "Mozilla/5.0 (piyorin-news-watch; +https://github.com/)"
-MAX_BLOCKS = 120
+MAX_BLOCKS = 240
 STOP_WORDS = ("一覧に戻る", "お知らせ一覧", "一覧へ戻る", "BACK TO", "関連記事", "SHARE", "シェアする", "お知らせカテゴリ")
 # 公式サイトの記事の頭にある投稿日と分類の札（本文ではないので表示しない）
 META_LINE = re.compile(r"^(?:\d{4}\.\d{1,2}\.\d{1,2}|NEW|店舗|限定商品|おでかけ情報|お知らせ|イベント|新商品|グッズ)$")
@@ -84,7 +87,7 @@ def parse(url: str, page: str) -> dict:
         elif low.startswith("<li"):
             text = clean(t)
             if text:
-                blocks.append({"t": "li", "x": text[:400]})
+                blocks.append({"t": "li", "x": text[:P_MAX]})
         elif re.fullmatch(r"\s*<[^>]+>\s*", t):
             continue
         else:
@@ -94,7 +97,7 @@ def parse(url: str, page: str) -> dict:
                     break
                 if "piyorin.com" in url and META_LINE.match(text):
                     continue
-                blocks.append({"t": "p", "x": text[:600]})
+                blocks.append({"t": "p", "x": text[:P_MAX]})
         if len(blocks) >= MAX_BLOCKS:
             break
     # 同じ文が続けて出る場合は1つにする
@@ -116,7 +119,13 @@ def has_article(url: str) -> bool:
     f = READER_DIR / (reader_id(url) + ".json")
     if not f.exists():
         return False
-    return not MSN_ARTICLE.match(url) or bool(json.loads(f.read_text(encoding="utf-8")).get("blocks"))
+    try:
+        art = json.loads(f.read_text(encoding="utf-8"))
+    except ValueError:
+        return False
+    if art.get("mode") == "full" and art.get("rv", 1) < READER_VERSION:
+        return False  # 本文の取り出し方を変えた（段落を 600 字で切っていた）ので読み直す
+    return not MSN_ARTICLE.match(url) or bool(art.get("blocks"))
 
 
 def summary(url: str, page: str) -> dict:
@@ -143,6 +152,10 @@ def main() -> int:
         if e.get("url", "").startswith("https://"):
             targets[e["url"]] = ("full", "")
     recent = [n for n in news if n.get("date", "") >= limit][:NEWS_MAX]
+    for n in news:  # 公式・プレスリリースは日付を問わず本文を残す（古い記事を開くと「取り込んでいません」だった）
+        for u in [n["url"]] + [r["url"] for r in n.get("related", [])]:
+            if u.startswith("https://") and ("piyorin.com" in u or "prtimes.jp" in u) and u not in targets:
+                targets[u] = ("full", n.get("date", ""))
     for n in recent:
         for u, cat in [(n["url"], n.get("cat"))] + [(r["url"], "media") for r in n.get("related", [])]:
             if not u.startswith("https://") or "news.google.com" in u or u in targets:
@@ -168,6 +181,8 @@ def main() -> int:
             art = parse(u, page) if mode == "full" else summary(u, page)
             art["mode"] = mode
             art["date"] = date
+            if mode == "full":
+                art["rv"] = READER_VERSION
             return u, art, None
         except Exception as e:
             return u, None, e
