@@ -17,6 +17,7 @@ import json
 import re
 import sys
 import time
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -34,7 +35,7 @@ TIME_BUDGET = 150      # 秒。これを超えたら残りは次の更新に回�
 MAX_TRIES = 3
 MIN_TEXT = 160         # これより短い本文（読めなかった・有料記事など）では作らない
 TEXT_LIMIT = 4000      # Claude に渡す本文の最大文字数
-POINT_MAX = 80         # 要点 1 個の最大文字数
+POINT_MAX = 110        # 要点 1 個の最大文字数（頼むのは 60 字以内。越えても 110 字までは載せる）
 KEYWORD = re.compile(r"ぴよりん|ピヨリン|piyorin", re.I)
 
 PROMPT = """あなたは名古屋のスイーツ「ぴよりん」のニュースまとめサイトの編集係です。
@@ -67,18 +68,29 @@ def body_text(art: dict) -> str:
     return "\n".join(lines)
 
 
+def _nums(s: str) -> set[str]:
+    """文の中の数（値段・日付・時刻・個数）。全角・カンマを直してから取る（1,500円 → 1500）。"""
+    t = unicodedata.normalize("NFKC", s)
+    t = re.sub(r"(?<=\d),(?=\d{3})", "", t)
+    return set(re.findall(r"\d+", t))
+
+
+def unknown_numbers(point: str, source: str) -> bool:
+    """要点に、記事に無い数があるか（値段や日付の書き違いを載せない）。"""
+    return bool(_nums(point) - _nums(source))
+
+
 def clean_points(points, source: str) -> list[str]:
-    """空・長すぎ・記事に無いカタカナの言葉を含む要点を外す（ぴよメモと同じ確かめ）。"""
+    """空・長すぎ・記事に無いカタカナの言葉や数を含む要点を外す（ぴよメモと同じ確かめに、数の確かめを足した）。"""
     out = []
     for p in points or []:
         if not isinstance(p, str):
             continue
         p = correct_memo_names(re.sub(r"\s+", " ", p).strip().lstrip("・-• "))
-        if not p or unknown_katakana(p, source):
+        if not p or unknown_katakana(p, source) or unknown_numbers(p, source):
             continue
-        if len(p) > POINT_MAX:
-            cut = p[:POINT_MAX]
-            p = cut[:cut.rfind("。") + 1] if cut.rfind("。") >= POINT_MAX // 2 else cut + "…"
+        if len(p) > POINT_MAX:  # 途中で切ると値段や文が崩れるので、長すぎる物は切らずに外す
+            continue
         if p not in out:
             out.append(p)
     return out[:6]

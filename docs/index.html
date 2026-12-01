@@ -1403,8 +1403,9 @@ window.PiyoSplash=(function(){
   function readerPoints(art){
     const pts=window.PiyoReader?PiyoReader.points(art):[];
     if(pts.length)return `<section class="reader-pts" aria-label="記事の要点"><p class="reader-pts-h">記事の要点<span>AIが本文から書き出した事実です。くわしくは元の記事で</span></p><ul>${pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section><p class="reader-note">本文は掲載元のものなので、ここには載せていません。上の「元の記事を開く」からご覧ください。</p>`;
-    return art.pv?'<p class="reader-note">この記事は掲載元の要約だけを表示しています（本文が読めなかったため、要点は作っていません）。続きは上の「元の記事を開く」からご覧ください。</p>'
-      :'<p class="reader-note">この記事は掲載元の要約だけを表示しています。本文の要点は、次の自動更新（3時間ごと）で作ります。続きは上の「元の記事を開く」からご覧ください。</p>';
+    // pv がある＝作ったが要点が無かった。pt_tries が 3 回＝本文が読めず、もう試さない（scripts/build_points.py の MAX_TRIES）
+    return (art.pv||(art.pt_tries||0)>=3)?'<p class="reader-note">この記事は掲載元の要約だけを表示しています（本文が読めなかったため、要点は作っていません）。続きは上の「元の記事を開く」からご覧ください。</p>'
+      :'<p class="reader-note">この記事は掲載元の要約だけを表示しています。本文の要点は、自動の更新で新しい記事から順番に作っています。続きは上の「元の記事を開く」からご覧ください。</p>';
   }
   // 同じ話題の公式・プレスリリースの記事（押すとリーダーで本文まで読める）
   function readerOfficial(src){

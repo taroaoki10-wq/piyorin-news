@@ -88,6 +88,17 @@ class ReaderLimitsTest(unittest.TestCase):
         art = build_reader.parse("https://prtimes.jp/x", "<article><p>" + "あ" * 1500 + "</p></article>")
         self.assertEqual(len(art["blocks"][0]["x"]), 1500)
 
+    def test_numbers_must_be_in_source(self):
+        src = "サンタぴよりんは１２月１日から1,580円で、1人2個まで。"
+        got = build_points.clean_points(["12月1日から1580円で販売", "1人3個まで買える", "値段は1,580円"], src)
+        self.assertEqual(got, ["12月1日から1580円で販売", "値段は1,580円"])
+
+    def test_long_point_dropped_not_cut(self):
+        ok = "あ" * 90 + "、" + "い" * 10
+        too_long = "あ" * 60 + "、" + "う" * 60
+        got = build_points.clean_points([ok, too_long], "ぴよりん")
+        self.assertEqual(got, [ok])
+
 
 if __name__ == "__main__":
     unittest.main()
