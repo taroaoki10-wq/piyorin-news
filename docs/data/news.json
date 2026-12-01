@@ -128,6 +128,10 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lU28xZFg0UFpiRUdydFY1TWY4SW5nZDlnVHdicVJBLTI1a0J4WDByb1JwS0N6cWNYZGluaEZtdUhGek5HUVk5SzFUd0xLeFlhSndwMmJESVZoclBNWDR3MGlRdEpxNXJjQ2pqMGl1czE0RXctbC01WDdHeV8?oc=5"
+   },
+   {
+    "source": "Ameba News [アメーバニュース]",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VWDVVeWZ0cFpNeGRZdU9KcjgzcjRtSXhabU54MEhNREZ5ckJubVJ5VTljcHBMdlRfZU14VHJhZ25VRjFDc05vdmtTN01ud1R1SzRUSFdoUDY?oc=5"
    }
   ],
   "merged_ids": [
@@ -843,6 +847,10 @@
    {
     "source": "AERA DIGITAL",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52YVpSOHFkZlhrZ3duejM5Qi1TVFdzOThBVmFKQnhIakh3d0JuV0JvVHlkUGFPUWc1OFhpS0pwLUZwcG51dTJVLUZrWXdPaW1nWFFRUFdNN1Jpdw?oc=5"
+   },
+   {
+    "source": "時事ドットコム",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nWHAzXzUxSU10Rklhd2pWQmZBUDdoa0k2T0tNREtJRmxaSVhsLVFjRURfWkNsZkRabUthRWxfbE1ZUlRQQy1ZZk9rZ1pHNHdJbS1FQ1JIdXNlcnBKZnlqTloyRmxQNFA0cERz?oc=5"
    }
   ],
   "dv": 3,
@@ -1094,6 +1102,23 @@
    "ok": false,
    "why": "普天間飛行場の会議の記事で、ぴよりんと無関係",
    "t": "2026-11-22"
+  }
+ },
+ {
+  "id": "n20261122-5af2ddee",
+  "date": "2026-11-22",
+  "cat": "media",
+  "title": "『ぴよりん』3店舗がクリスマスムードに",
+  "source": "産経ニュース",
+  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-01",
+   "by": "rule"
   }
  },
  {
@@ -11501,21 +11526,6 @@
    "ok": true,
    "why": "ぴよりんのコラボ限定販売企画",
    "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250507-ac881d0f",
-  "date": "2025-05-07",
-  "cat": "media",
-  "title": "ひよこ型スイーツ「母の日ぴよりん」いちご味のババロア×濃厚 ...",
-  "source": "FASHOIN PRESS",
-  "url": "https://www.fashion-press.net/news/133331",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "母の日限定のぴよりん新商品の記事",
-   "t": "2026-11-20"
   }
  }
 ]
