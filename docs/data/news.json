@@ -1124,6 +1124,23 @@
   }
  },
  {
+  "id": "n20261122-5af2ddee",
+  "date": "2026-11-22",
+  "cat": "media",
+  "title": "『ぴよりん』3店舗がクリスマスムードに",
+  "source": "産経ニュース",
+  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-02",
+   "by": "rule"
+  }
+ },
+ {
   "id": "n20261121-1e5aec85",
   "date": "2026-11-21",
   "cat": "media",
@@ -11516,21 +11533,6 @@
    "v": 1,
    "ok": true,
    "why": "抹茶ぴよりんの期間限定販売情報",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250522-991f5e43",
-  "date": "2025-05-22",
-  "cat": "press",
-  "title": "【いいもの探訪×ぴよりん】ジェイアール名古屋タカシマヤ「開店25周年記念 JR東海 いいもの探訪フェア」にて開店25周年を祝う「ローズぴよりん」を限定販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000087.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんのコラボ限定販売企画",
    "t": "2026-10-15"
   }
  }
