@@ -402,14 +402,14 @@
  },
  {
   "id": "auto-officialp5653",
-  "title": "ぴよりんカレンダー2027 先行販売",
+  "title": "ぴよりんカレンダー",
   "start": "2026-10-29",
   "end": "2026-10-29",
-  "place": "ぴよりんMARKET",
+  "place": "■ぴよりんMARKET",
   "kind": "release",
   "url": "https://piyorin.com/news/p5653/",
-  "src": "official-p5653",
-  "auto": true
+  "auto": true,
+  "src": "official-p5653"
  },
  {
   "id": "auto-officialp5661",
@@ -442,17 +442,6 @@
   "kind": "sale",
   "url": "https://piyorin.com/news/p5628/",
   "src": "official-p5628",
-  "auto": true
- },
- {
-  "id": "auto-officialp5653-2",
-  "title": "ぴよりんカレンダー2027 販売開始",
-  "start": "2026-11-02",
-  "end": "2026-11-02",
-  "place": "各店舗",
-  "kind": "release",
-  "url": "https://piyorin.com/news/p5653/",
-  "src": "official-p5653",
   "auto": true
  },
  {
