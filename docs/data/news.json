@@ -1124,23 +1124,6 @@
   }
  },
  {
-  "id": "n20261122-5af2ddee",
-  "date": "2026-11-22",
-  "cat": "media",
-  "title": "『ぴよりん』3店舗がクリスマスムードに",
-  "source": "産経ニュース",
-  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-02",
-   "by": "rule"
-  }
- },
- {
   "id": "n20261121-1e5aec85",
   "date": "2026-11-21",
   "cat": "media",
@@ -2783,6 +2766,23 @@
    "ok": true,
    "why": "題にぴよりん",
    "t": "2026-11-28",
+   "by": "rule"
+  }
+ },
+ {
+  "id": "n20261202-2d1c3fbd",
+  "date": "2026-11-03",
+  "cat": "media",
+  "title": "【写真・画像】【きょうから】ぴよりんと映画『ゴジラ』がコラボした『ぴよりんゴジラ』が期間限定で登場「弱そう」「可愛いが隠せない」 店内装飾やオリジナルグッズ販売も |",
+  "source": "佐賀新聞",
+  "url": "https://www.saga-s.co.jp/articles/gallery/1822688",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-02",
    "by": "rule"
   }
  },
