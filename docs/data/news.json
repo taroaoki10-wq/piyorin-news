@@ -9,6 +9,17 @@
   "related": []
  },
  {
+  "id": "n20261202-378bcf70",
+  "date": "2026-12-02",
+  "cat": "media",
+  "title": "「クッピーラムネ」一日乗車券に 名古屋市交通局 ／愛知",
+  "source": "毎日新聞",
+  "url": "https://mainichi.jp/articles/20261203/ddl/k23/040/087000c",
+  "related": [],
+  "dv": 3,
+  "jw": "2026-12-03T08:17:13+09:00"
+ },
+ {
   "id": "n20261201-3873241f",
   "date": "2026-12-01",
   "cat": "media",
@@ -1136,23 +1147,6 @@
    "ok": false,
    "why": "普天間飛行場の会議の記事で、ぴよりんと無関係",
    "t": "2026-11-22"
-  }
- },
- {
-  "id": "n20261122-5af2ddee",
-  "date": "2026-11-22",
-  "cat": "media",
-  "title": "『ぴよりん』3店舗がクリスマスムードに",
-  "source": "産経ニュース",
-  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-03",
-   "by": "rule"
   }
  },
  {
