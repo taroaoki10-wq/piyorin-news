@@ -25,7 +25,13 @@
   "url": "https://meieki.keizai.biz/release/695127/",
   "related": [],
   "dv": 3,
-  "jw": "2026-12-02T02:10:24+09:00"
+  "jg": {
+   "v": 1,
+   "ok": false,
+   "why": "バスケ球団とヒュンメルのチャリティー企画で、ぴよりんに触れていない",
+   "t": "2026-12-02",
+   "lv": "393a75ac55"
+  }
  },
  {
   "id": "n20261130-7232d758",
@@ -1121,6 +1127,23 @@
    "ok": false,
    "why": "普天間飛行場の会議の記事で、ぴよりんと無関係",
    "t": "2026-11-22"
+  }
+ },
+ {
+  "id": "n20261122-5af2ddee",
+  "date": "2026-11-22",
+  "cat": "media",
+  "title": "『ぴよりん』3店舗がクリスマスムードに",
+  "source": "産経ニュース",
+  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-02",
+   "by": "rule"
   }
  },
  {
@@ -9643,6 +9666,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ucHBSc0g2STF4dk5KOHZ1RU9VZ2hGcE94bXlIY0t1NDVHZEN6bW1zSEQtMDdMdm05OVVPUWNqV2RPdU90cENBOEE4TUphdDdUNVE?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNEprRzN2clNMeEhrNkZmN3RpMkNQV3VYOUt1bGl2SHpwZ0FTR1YtaEU5SkV0YktDZTBGZ0VzZWlYNE9KSU1CNHpEYjR3akJzc01NSE9KcHZjc05vaXp6MXY4a1MxUW1jVGRsUnJTME9OYnVKMG1EX1R5Uno4UUFmQ3FyU0ZxRnRkRF9SU0tmaGNrQXo2czk5aWFTeS1sekJ0QUF1bDVFUzY2WFVRb3hOU0hKWVBDbFNubXMtcDllTnVONTVNNzRleWM4c2o5QU5ld3pjTG9RNVFGdFNvZi1ONEhSdw?oc=5"
    }
   ],
   "dv": 3,
@@ -11527,21 +11554,6 @@
    "ok": true,
    "why": "ぴよりんの新フレーバー（抹茶）の紹介記事",
    "t": "2026-10-28"
-  }
- },
- {
-  "id": "n20250523-7f918668",
-  "date": "2025-05-23",
-  "cat": "press",
-  "title": "【ぴよりん】で贅沢に抹茶を堪能！「抹茶ぴよりん」「抹茶ぴよりんパフェ」を期間限定販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000090.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "抹茶ぴよりんの期間限定販売情報",
-   "t": "2026-10-15"
   }
  }
 ]
