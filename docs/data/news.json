@@ -1139,6 +1139,23 @@
   }
  },
  {
+  "id": "n20261122-5af2ddee",
+  "date": "2026-11-22",
+  "cat": "media",
+  "title": "『ぴよりん』3店舗がクリスマスムードに",
+  "source": "産経ニュース",
+  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-02",
+   "by": "rule"
+  }
+ },
+ {
   "id": "n20261121-1e5aec85",
   "date": "2026-11-21",
   "cat": "media",
@@ -11547,21 +11564,6 @@
    "ok": true,
    "why": "高速道路でのぴよりん新商品販売開始",
    "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250524-ae653d11",
-  "date": "2025-05-24",
-  "cat": "media",
-  "title": "ひよこ型スイーツ「ぴよりん」が“抹茶尽くし”フレーバーに、濃厚プリン×抹茶ババロアの贅沢な和スイーツ",
-  "source": "FASHOIN PRESS",
-  "url": "https://www.fashion-press.net/news/134012",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの新フレーバー（抹茶）の紹介記事",
-   "t": "2026-10-28"
   }
  }
 ]
