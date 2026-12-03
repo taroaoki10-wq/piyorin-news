@@ -104,7 +104,7 @@ function chatSetup(){
   const piyoMsg=()=>{const node={text:'',choices:[]};log.children.push(node);return{
     say(text,done){node.text=text;done?.()},choices(list){node.choices=list},
   }};
-  vm.runInContext(html.slice(html.indexOf('  function piyoTone('),html.indexOf('  // 返事の文を表示用にする')),h.ctx);
+  vm.runInContext(fs.readFileSync(require('node:path').join(__dirname,'../docs/piyo-model.js'),'utf8')+html.slice(html.indexOf('  function piyoTone('),html.indexOf('  // 返事の文を表示用にする')),h.ctx); // 2026-12-03：指示の文と口調の直しは piyo-model.js（ぴよりんニュースモデルの写し）へ移した
   Object.assign(h.ctx,{$:id=>nodes[id]||(nodes[id]={}),log,guardOn(){},layer:{hidden:true},lockPage(){},fit(){},frame(){},toBottom(){log.scrollTop=log.children.length},
     play(name,done){if(done&&holdWave)waveDone=done;else done?.()},idle(){},loop(){},piyoMsg,
     userMsg:text=>log.children.push({text}),fmt:s=>s,DEFAULT_SUGGEST:[],

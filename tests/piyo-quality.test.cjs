@@ -90,7 +90,7 @@ test('返事を流して読むとき、考える部分（thinking）は文字に
 
 test('お手本の会話は指示の終わりにあり、Mac 用の指示にもそのまま入る（例の言葉だけで、本物の日付を書かない）',()=>{
   const c={};vm.createContext(c);
-  vm.runInContext(part('  const SYSTEM=`','  let history=[];')+';this.SYSTEM=SYSTEM;this.SYSTEM_MAC=SYSTEM_MAC;',c);
+  vm.runInContext(fs.readFileSync(path.join(__dirname,'../docs/piyo-model.js'),'utf8')+part('  const SYSTEM=','  let history=[];')+';this.SYSTEM=SYSTEM;this.SYSTEM_MAC=SYSTEM_MAC;',c);
   const sample=c.SYSTEM.slice(c.SYSTEM.indexOf('- 話し方の手本'));
   assert.ok(sample.length>100);
   assert.ok(c.SYSTEM_MAC.includes(sample));

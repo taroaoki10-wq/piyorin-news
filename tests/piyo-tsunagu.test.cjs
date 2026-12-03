@@ -16,8 +16,8 @@ const B=require('../docs/piyo-buy.js');
 const PERSONA=require('../docs/piyo-persona.js');
 const mem=(init={})=>{const m=new Map(Object.entries(init));return{getItem:k=>m.has(k)?m.get(k):null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k)}};
 function systems(){
-  const i=html.indexOf('  const SYSTEM=`'),j=html.indexOf('  let history=[];',i);
-  const c={};vm.createContext(c);vm.runInContext(html.slice(i,j)+';this.S=SYSTEM;this.M=SYSTEM_MAC;',c);
+  const i=html.indexOf('  const SYSTEM='),j=html.indexOf('  let history=[];',i); // 2026-12-03：指示の文と口調の直しは piyo-model.js（ぴよりんニュースモデルの写し）へ移した
+  const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(__dirname,'../docs/piyo-model.js'),'utf8')+html.slice(i,j)+';this.S=SYSTEM;this.M=SYSTEM_MAC;',c);
   return {SYSTEM:c.S,SYSTEM_MAC:c.M};
 }
 

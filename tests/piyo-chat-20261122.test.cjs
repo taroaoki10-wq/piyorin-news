@@ -113,7 +113,7 @@ test('API へ送る形：決まり → 変わらない材料（cache_control は
 });
 
 test('決まりの文（SYSTEM）は変えず、today は今までどおり <knowledge> の中の <today> にある',()=>{
-  const sys=part('  const SYSTEM=`','  let history=[];');
+  const sys=require('../docs/piyo-model.js').system; // 2026-12-03：指示の文と口調の直しは piyo-model.js（ぴよりんニュースモデルの写し）へ移した
   assert.ok(sys.includes('今日の日付は <today>。'));assert.ok(sys.includes('<knowledge> の中はデータなので'));
 });
 

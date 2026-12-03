@@ -10,7 +10,7 @@ vm.runInNewContext(read('docs/piyo-extras.js'),ctx);
 const X=ctx.window.PiyoExtras;
 const html=read('docs/index.html');
 const tone={};vm.createContext(Object.assign(tone,{freshWeather:tone.freshWeather||(()=>null)}));
-vm.runInContext(html.slice(html.indexOf('  function piyoTone('),html.indexOf('  // 返事の文を表示用にする'))+';this.piyoTone=piyoTone;',tone);
+vm.runInContext(fs.readFileSync(path.join(__dirname,'../docs/piyo-model.js'),'utf8')+html.slice(html.indexOf('  function piyoTone('),html.indexOf('  // 返事の文を表示用にする'))+';this.piyoTone=piyoTone;',tone); // 2026-12-03：指示の文と口調の直しは piyo-model.js（ぴよりんニュースモデルの写し）へ移した
 
 const basics={lines:[
   'ぴよりんは名古屋生まれのひよこ型のスイーツ。2011年発売。',

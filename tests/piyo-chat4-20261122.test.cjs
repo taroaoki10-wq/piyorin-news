@@ -454,7 +454,7 @@ test('チャットを閉じたとき・設定を切にしたときは読み上�
 
 // ---- 6：決まりの文・画面の部品・設定・見た目 ----
 test('決まりの文（SYSTEM）に写真の 1 文（Mac 用は SYSTEM から作るので同じ行が入る。ほかの行は変えない）',()=>{
-  const sys=part('  const SYSTEM=`','  let history=[];');
+  const sys=fs.readFileSync(path.join(__dirname,'../docs/piyo-model.js'),'utf8')+part('  const SYSTEM=','  let history=[];'); // 2026-12-03：指示の文と口調の直しは piyo-model.js（ぴよりんニュースモデルの写し）へ移した
   const c={};vm.createContext(c);vm.runInContext(sys+';this.S=SYSTEM;this.M=SYSTEM_MAC;',c);
   const line='- 写真が付いていたら、写っているぴよりんや商品について、<knowledge> と照らして答える。写真から分からないことは分からないと言う。';
   assert.equal(c.S.split('\n').filter(l=>l===line).length,1);

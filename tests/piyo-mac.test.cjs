@@ -70,7 +70,7 @@ test('参照の印が空でも外す（Mac の Claude は使ったメモが無�
 
 test('Mac 用の指示：need_more の代わりに聞き返さず調べる。ほかの行は API と同じ',()=>{
   const c={};vm.createContext(Object.assign(c,{freshWeather:c.freshWeather||(()=>null)}));
-  vm.runInContext(part('  const SYSTEM=`','  let history=[];')+';this.SYSTEM=SYSTEM;this.SYSTEM_MAC=SYSTEM_MAC;',c);
+  vm.runInContext(fs.readFileSync(path.join(__dirname,'../docs/piyo-model.js'),'utf8')+part('  const SYSTEM=','  let history=[];')+';this.SYSTEM=SYSTEM;this.SYSTEM_MAC=SYSTEM_MAC;',c);
   const api=c.SYSTEM.split('\n'),mac=c.SYSTEM_MAC.split('\n');
   assert.equal(mac.length,api.length);
   assert.ok(api.some(l=>l.includes('need_more')));

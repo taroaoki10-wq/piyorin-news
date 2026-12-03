@@ -4,7 +4,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const vm=require('node:vm');
 const html=fs.readFileSync(path.join(__dirname,'../docs/index.html'),'utf8');
-const source=html.slice(html.indexOf('  function piyoTone('),html.indexOf('  // 返事の文を表示用にする'));
+const source=fs.readFileSync(path.join(__dirname,'../docs/piyo-model.js'),'utf8')+html.slice(html.indexOf('  function piyoTone('),html.indexOf('  // 返事の文を表示用にする')); // 2026-12-03：指示の文と口調の直しは piyo-model.js（ぴよりんニュースモデルの写し）へ移した
 const cases=JSON.parse(fs.readFileSync(path.join(__dirname,'piyo-tone-cases.json'),'utf8'));
 const ctx={};vm.createContext(ctx);vm.runInContext(source+';this.tone=piyoTone;',ctx);
 
@@ -25,9 +25,10 @@ test('チャットの返事は表示と次回へ送る履歴の両方を補正�
   assert.equal(c.state().history[1].content,shown[0]);assert.equal(c.state().busy,false);
 });
 test('チャットとまとめの口調の指示は同一で、全部の文を対象にする',()=>{
-  const py=fs.readFileSync(path.join(__dirname,'../scripts/build_piyo.py'),'utf8');
-  const instruction=html.match(/^- です・ます[^\n]+/m)[0];
-  assert.equal(py.match(/^- です・ます[^\n]+/m)[0],instruction);
+  // 2026-12-03：チャットの指示は piyo-model.js、まとめ（build_piyo.py）は piyo_model.json の toneRule から作る（どちらも Claude Pet の元の写し）
+  const py=fs.readFileSync(path.join(__dirname,'../scripts/build_piyo.py'),'utf8'),pm=JSON.parse(fs.readFileSync(path.join(__dirname,'../scripts/piyo_model.json'),'utf8'));
+  const instruction=require('../docs/piyo-model.js').system.match(/^- です・ます[^\n]+/m)[0];
+  assert.equal(pm.toneRule,instruction);assert.ok(py.includes('PIYO_MODEL["toneRule"]'));
   assert.ok(instruction.includes('すべての文'));assert.ok(instruction.includes('丁寧語は使わない'));
   assert.ok(!html.includes('語尾にときどき「ぴよ」'));
 });

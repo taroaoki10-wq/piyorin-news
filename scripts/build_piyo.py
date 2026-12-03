@@ -44,6 +44,40 @@ MAX_PER_RUN = 24      # 1回の更新でメモする最大数（残りは次の�
 TEXT_MAX = 3000       # 1記事あたりに渡す本文の最大文字数（公式とPR TIMESを合わせて）
 GREET_DAYS = 45       # まとめに使うメモの日数
 TIME_BUDGET = 120     # 秒。これを超えたら残りは次の更新に回す
+PIYO_MODEL_FILE = Path(__file__).resolve().parent / "piyo_model.json"  # ぴよりんニュースモデルの写し（Claude Pet の tools/sync-news-model.js が書く。手で直さない）
+
+
+def load_piyo_model(path: Path = PIYO_MODEL_FILE) -> dict:
+    """ぴよりんニュースモデルの写し（口調の段落 toneRule と文末の置きかえ ends）を読む。
+    読めない・形がおかしいときは止める（古い文で黙って続けない）。"""
+    try:
+        model = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        raise RuntimeError(f"ぴよりんニュースモデルの写しが読めない: {path}: {e}") from e
+    tone = model.get("toneRule") if isinstance(model, dict) else None
+    ends = model.get("ends") if isinstance(model, dict) else None
+    if not isinstance(tone, str) or not tone.startswith("- ") or "\n" in tone:
+        raise RuntimeError(f"ぴよりんニュースモデルの写しの toneRule がおかしい: {path}")
+    if not isinstance(ends, list) or not ends or not all(
+            isinstance(e, list) and len(e) == 2 and isinstance(e[0], str) and e[0] and isinstance(e[1], str) for e in ends):
+        raise RuntimeError(f"ぴよりんニュースモデルの写しの ends がおかしい: {path}")
+    lessons = model.get("lessons")
+    lessons = [s.strip() for s in lessons if isinstance(s, str) and s.strip()] if isinstance(lessons, list) else []
+    note = model.get("lessonsNote")
+    return {"v": model.get("v"), "toneRule": tone, "ends": [(a, b) for a, b in ends],
+            "lessons": lessons, "lessonsNote": note if isinstance(note, str) else ""}
+
+
+def lessons_block(model: dict) -> str:
+    """学び（lessons）が 1 つ以上なら、Claude Pet の lessonsBlock と同じ形の塊。無ければ ''。
+    前置き（lessonsNote）は写しにあるときだけ足す。"""
+    lessons = model.get("lessons") or []
+    if not lessons:
+        return ""
+    return "\n\n<lessons>" + model.get("lessonsNote", "") + "\n" + "\n".join("・" + s for s in lessons) + "\n</lessons>"
+
+
+PIYO_MODEL = load_piyo_model()
 
 MEMO_TOOL = {
     "name": "save_memos",
@@ -110,7 +144,7 @@ GREETING_PROMPT = """名古屋のひよこ型スイーツ「ぴよりん」の�
 - 日付は「11月3日から」「10月31日まで」のように月日で書く（「きょう」「あした」「あと3日」のような相対的な書き方はしない。まとめは何時間も使われるので、日付が変わるとずれる）。
 - メモと予定に書いてあることだけを書く。商品名・コラボ相手・場所は、その話題のメモのとおりに書き、別の話題（別のメモ）の商品名やコラボ相手を組み合わせない。
 - いちばん大事な部分（商品名と日付など）を1行に1か所まで **太字** で囲む。
-- です・ます・ました・でした・ません・くださいなどの丁寧語は使わない。やさしい話し言葉で、すべての文を言い切りの形（常体）にして、終わりに「ぴよ」を付ける（運行します→運行するぴよ／買えます→買えるぴよ／休みです→休みだぴよ／発売しました→発売したぴよ／ありません→ないぴよ／お待ちください→待っててぴよ）。名詞で終わる文は「だぴよ」（10時から→10時からだぴよ）、問いかけは「〜するぴよ？」の形にする。箇条書きの項目・表・見出し・URLだけの行・「参考ページ:」などの一覧と引用の中は例外とし、そこに「ぴよ」を足さない。
+""" + PIYO_MODEL["toneRule"] + """
 
 質問の候補（suggest）：
 - まとめの話題について、メモと予定だけで答えられる候補を4〜6個。それぞれ16文字以内。
@@ -118,6 +152,7 @@ GREETING_PROMPT = """名古屋のひよこ型スイーツ「ぴよりん」の�
 - 値段や買える場所など、日時以外を聞く候補は質問の形でもよい。
 - 候補の商品名・話題名は、メモと予定にある名前をそのまま使う。メモと予定に無い名前や組み合わせ（別々の話題の名前をつないだもの）を作らない。
 必ず save_greeting ツールで答えてください。"""
+GREETING_PROMPT += lessons_block(PIYO_MODEL)  # 学び（ぴよりんニュースモデルの lessons）は、まとめの指示のいちばん最後に足す
 
 
 def today_jst() -> date:
@@ -133,9 +168,7 @@ def piyo_tone(text: str) -> str:
         return f"\ue000{len(kept) - 1}\ue001"
 
     token = re.compile(r"(?:\ue000\d+\ue001|```[\s\S]*?(?:```|$)|~~~[\s\S]*?(?:~~~|$)|`[^`\n]*(?:`|$)|!?\[[^\]\n]*\]\([^\n]*?\)|https?://[^\s<>「」『』、。！？]+)")
-    ends = [("ありませんでした", "なかった"), ("なのです", "なんだ"), ("るのです", "るんだ"),
-            ("たのです", "たんだ"), ("いのです", "いんだ"), ("ありません", "ない"),
-            ("でした", "だった"), ("です", "だ"), ("しました", "した")]
+    ends = PIYO_MODEL["ends"]  # 文末の置きかえ（ぴよりんニュースモデルの写し。ページの piyoTone と同じ表）
     masked, i = [], 0
     while i < len(text):
         found = token.match(text, i)
@@ -446,7 +479,9 @@ def rule_greeting(events: list[dict]) -> dict | None:
 
 def build_greeting(memos: dict, events: list[dict], api_key: str) -> tuple[dict | None, dict]:
     text = greeting_input(memos, events)
-    basis = hashlib.sha1(f"{GREETING_VERSION}\n{MODEL}\n{text}".encode("utf-8")).hexdigest()[:16]
+    # 学び（lessons）があるときだけ判定に混ぜる（学びが変わったら作り直す。学びが無ければ前と同じ判定）
+    learned = lessons_block(PIYO_MODEL)
+    basis = hashlib.sha1(f"{GREETING_VERSION}\n{MODEL}\n{text}{learned}".encode("utf-8")).hexdigest()[:16]
     old = load_json(GREETING_FILE, {})
     if isinstance(old, dict) and old.get("basis") == basis:
         return None, {}

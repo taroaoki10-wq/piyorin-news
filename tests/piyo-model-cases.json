@@ -1,0 +1,497 @@
+{
+  "v": "b1342cf0",
+  "cases": [
+    {
+      "in": "運行します。",
+      "out": "運行するぴよ。"
+    },
+    {
+      "in": "運行するぴよ。",
+      "out": "運行するぴよ。"
+    },
+    {
+      "in": "買えます。",
+      "out": "買えます。"
+    },
+    {
+      "in": "休みです。",
+      "out": "休みだぴよ。"
+    },
+    {
+      "in": "休みだぴよ。",
+      "out": "休みだぴよ。"
+    },
+    {
+      "in": "発売しました！",
+      "out": "発売したぴよ！"
+    },
+    {
+      "in": "発売したぴよ！",
+      "out": "発売したぴよ！"
+    },
+    {
+      "in": "ありません。",
+      "out": "ないぴよ。"
+    },
+    {
+      "in": "ないぴよ。",
+      "out": "ないぴよ。"
+    },
+    {
+      "in": "お待ちください。",
+      "out": "お待ちください。"
+    },
+    {
+      "in": "くださいよ。買えますよ。買いました。",
+      "out": "くださいよ。買えますよ。買いました。"
+    },
+    {
+      "in": "運行しませんでした。買いませんでした。",
+      "out": "運行しませんでした。買いませんでした。"
+    },
+    {
+      "in": "ありませんでした。",
+      "out": "なかったぴよ。"
+    },
+    {
+      "in": "なかったぴよ。",
+      "out": "なかったぴよ。"
+    },
+    {
+      "in": "運行しますよ。休みですよ。",
+      "out": "運行するぴよ。休みだぴよ。"
+    },
+    {
+      "in": "運行するぴよ。休みだぴよ。",
+      "out": "運行するぴよ。休みだぴよ。"
+    },
+    {
+      "in": "そうなのです。理由があるのです。",
+      "out": "そうなんだぴよ。理由があるんだぴよ。"
+    },
+    {
+      "in": "そうなんだぴよ。理由があるんだぴよ。",
+      "out": "そうなんだぴよ。理由があるんだぴよ。"
+    },
+    {
+      "in": "休みでした。",
+      "out": "休みだったぴよ。"
+    },
+    {
+      "in": "休みだったぴよ。",
+      "out": "休みだったぴよ。"
+    },
+    {
+      "in": "売っている。発売した。楽しい。ない。そうだ。",
+      "out": "売っているぴよ。発売したぴよ。楽しいぴよ。ないぴよ。そうだぴよ。"
+    },
+    {
+      "in": "売っているぴよ。発売したぴよ。楽しいぴよ。ないぴよ。そうだぴよ。",
+      "out": "売っているぴよ。発売したぴよ。楽しいぴよ。ないぴよ。そうだぴよ。"
+    },
+    {
+      "in": "休みだよ。買えるよ！",
+      "out": "休みだぴよ。買えるぴよ！"
+    },
+    {
+      "in": "休みだぴよ。買えるぴよ！",
+      "out": "休みだぴよ。買えるぴよ！"
+    },
+    {
+      "in": "売っているね。あるな。",
+      "out": "売っているね。あるな。"
+    },
+    {
+      "in": "10時から",
+      "out": "10時から"
+    },
+    {
+      "in": "買えますか？",
+      "out": "買えますか？"
+    },
+    {
+      "in": "売っているぴよ。ぴよ！",
+      "out": "売っているぴよ。ぴよ！"
+    },
+    {
+      "in": "休みですぴよ。運行しますぴよ。",
+      "out": "休みだぴよ。運行するぴよ。"
+    },
+    {
+      "in": "休みだぴよ。運行するぴよ。",
+      "out": "休みだぴよ。運行するぴよ。"
+    },
+    {
+      "in": "考え中だぴよ…",
+      "out": "考え中だぴよ…"
+    },
+    {
+      "in": "話します。貸します。行きません。",
+      "out": "話します。貸します。行きません。"
+    },
+    {
+      "in": "チェックします！",
+      "out": "チェックするぴよ！"
+    },
+    {
+      "in": "チェックするぴよ！",
+      "out": "チェックするぴよ！"
+    },
+    {
+      "in": "売っている？ない!?",
+      "out": "売っているぴよ？ないぴよ!?"
+    },
+    {
+      "in": "売っているぴよ？ないぴよ!?",
+      "out": "売っているぴよ？ないぴよ!?"
+    },
+    {
+      "in": "売っている\n休みです\n発売しました",
+      "out": "売っているぴよ\n休みだぴよ\n発売したぴよ"
+    },
+    {
+      "in": "売っているぴよ\n休みだぴよ\n発売したぴよ",
+      "out": "売っているぴよ\n休みだぴよ\n発売したぴよ"
+    },
+    {
+      "in": "売っている。 休みです。",
+      "out": "売っているぴよ。 休みだぴよ。"
+    },
+    {
+      "in": "売っているぴよ。 休みだぴよ。",
+      "out": "売っているぴよ。 休みだぴよ。"
+    },
+    {
+      "in": "休みです  \r\n発売しました",
+      "out": "休みだぴよ  \r\n発売したぴよ"
+    },
+    {
+      "in": "休みだぴよ  \r\n発売したぴよ",
+      "out": "休みだぴよ  \r\n発売したぴよ"
+    },
+    {
+      "in": "価格は**550円**です。",
+      "out": "価格は**550円**だぴよ。"
+    },
+    {
+      "in": "価格は**550円**だぴよ。",
+      "out": "価格は**550円**だぴよ。"
+    },
+    {
+      "in": "**運行します**。",
+      "out": "**運行するぴよ**。"
+    },
+    {
+      "in": "**運行するぴよ**。",
+      "out": "**運行するぴよ**。"
+    },
+    {
+      "in": "__休みです__！",
+      "out": "__休みだぴよ__！"
+    },
+    {
+      "in": "__休みだぴよ__！",
+      "out": "__休みだぴよ__！"
+    },
+    {
+      "in": "https://example.com/売っている?x=1&y=2",
+      "out": "https://example.com/売っている?x=1&y=2"
+    },
+    {
+      "in": "リンク https://example.com/あります 。売っている。",
+      "out": "リンク https://example.com/あります 。売っているぴよ。"
+    },
+    {
+      "in": "リンク https://example.com/あります 。売っているぴよ。",
+      "out": "リンク https://example.com/あります 。売っているぴよ。"
+    },
+    {
+      "in": "[休みです](https://example.com/?x=1)で買える。",
+      "out": "[休みです](https://example.com/?x=1)で買えるぴよ。"
+    },
+    {
+      "in": "[休みです](https://example.com/?x=1)で買えるぴよ。",
+      "out": "[休みです](https://example.com/?x=1)で買えるぴよ。"
+    },
+    {
+      "in": "「運行します。」と書いてある。",
+      "out": "「運行します。」と書いてあるぴよ。"
+    },
+    {
+      "in": "「運行します。」と書いてあるぴよ。",
+      "out": "「運行します。」と書いてあるぴよ。"
+    },
+    {
+      "in": "「運行します。」",
+      "out": "「運行します。」"
+    },
+    {
+      "in": "「外側『休みです。』も引用です。」売っている。",
+      "out": "「外側『休みです。』も引用です。」売っているぴよ。"
+    },
+    {
+      "in": "「外側『休みです。』も引用です。」売っているぴよ。",
+      "out": "「外側『休みです。』も引用です。」売っているぴよ。"
+    },
+    {
+      "in": "「休みです\n運行します」売っている。",
+      "out": "「休みです\n運行します」売っているぴよ。"
+    },
+    {
+      "in": "「休みです\n運行します」売っているぴよ。",
+      "out": "「休みです\n運行します」売っているぴよ。"
+    },
+    {
+      "in": "「休みです。売っている。",
+      "out": "「休みです。売っている。"
+    },
+    {
+      "in": "`運行します。`で買える。",
+      "out": "`運行します。`で買えるぴよ。"
+    },
+    {
+      "in": "`運行します。`で買えるぴよ。",
+      "out": "`運行します。`で買えるぴよ。"
+    },
+    {
+      "in": "```text\n休みです。\n```\n売っている。",
+      "out": "```text\n休みです。\n```\n売っているぴよ。"
+    },
+    {
+      "in": "```text\n休みです。\n```\n売っているぴよ。",
+      "out": "```text\n休みです。\n```\n売っているぴよ。"
+    },
+    {
+      "in": "~~~\n休みです。\n~~~\n売っている。",
+      "out": "~~~\n休みです。\n~~~\n売っているぴよ。"
+    },
+    {
+      "in": "~~~\n休みです。\n~~~\n売っているぴよ。",
+      "out": "~~~\n休みです。\n~~~\n売っているぴよ。"
+    },
+    {
+      "in": "・運行します。\n- 休みです。\n* 買える。\n+ 発売した。",
+      "out": "・運行します。\n- 休みです。\n* 買える。\n+ 発売した。"
+    },
+    {
+      "in": "1. 売っている。\n２）休みです。",
+      "out": "1. 売っている。\n２）休みです。"
+    },
+    {
+      "in": "# 売っている\n## 休みです。\n> 運行します。",
+      "out": "# 売っている\n## 休みです。\n> 運行します。"
+    },
+    {
+      "in": "| 場所 | 休みです |\n商品 | 売っている",
+      "out": "| 場所 | 休みです |\n商品 | 売っている"
+    },
+    {
+      "in": "参考ページ: 公式で買える\n出典：休みです\nURL: https://example.com",
+      "out": "参考ページ: 公式で買える\n出典：休みです\nURL: https://example.com"
+    },
+    {
+      "in": "2026-10-26 10:30 550円 3.5℃",
+      "out": "2026-10-26 10:30 550円 3.5℃"
+    },
+    {
+      "in": "999「休みです。」売っている。",
+      "out": "999「休みです。」売っているぴよ。"
+    },
+    {
+      "in": "999「休みです。」売っているぴよ。",
+      "out": "999「休みです。」売っているぴよ。"
+    },
+    {
+      "in": "",
+      "out": ""
+    },
+    {
+      "in": "・発売しました。",
+      "out": "・発売しました。"
+    },
+    {
+      "in": "発売しました。",
+      "out": "発売したぴよ。"
+    },
+    {
+      "in": "運行します。https://example.com/",
+      "out": "運行するぴよ。https://example.com/"
+    },
+    {
+      "in": "質問は変えますか？",
+      "out": "質問は変えますか？"
+    },
+    {
+      "in": "<p>このボタンは、GitHub Actions の「ぴよりんニュースを更新」を今すぐ実行します（1分ほどかかります）。実行にはあなた専用の合言葉が必要です。</p>",
+      "out": "<p>このボタンは、GitHub Actions の「ぴよりんニュースを更新」を今すぐ実行します（1分ほどかかります）。実行にはあなた専用の合言葉が必要だぴよ。</p>"
+    },
+    {
+      "in": "<small>「Create Key」を押して名前（例：ぴよりんニュース）を付け、表示された sk-ant- で始まる文字をコピーします。使いすぎが心配なら、コンソールで月の使用額の上限を決めておくと安心です。</small>",
+      "out": "<small>「Create Key」を押して名前（例：ぴよりんニュース）を付け、表示された sk-ant- で始まる文字をコピーするぴよ。使いすぎが心配なら、コンソールで月の使用額の上限を決めておくと安心だぴよ。</small>"
+    },
+    {
+      "in": "<label><input type=\"checkbox\" id=\"set-dockwx\" checked><span>天気を Mac の infobase から読む<small>町の天気を、Mac の infobase（気象庁・tenki.jp）から読みます。Mac につながらないときは Cloudflare、それもだめなときは Open-Meteo から読みます。切ると Open-Meteo だけです。</small></span></label>",
+      "out": "<label><input type=\"checkbox\" id=\"set-dockwx\" checked><span>天気を Mac の infobase から読む<small>町の天気を、Mac の infobase（気象庁・tenki.jp）から読みます。Mac につながらないときは Cloudflare、それもだめなときは Open-Meteo から読みます。切ると Open-Meteo だけだぴよ。</small></span></label>"
+    },
+    {
+      "in": "return `<p class=\"reader-hid\" id=\"reader-hid\">${h.by==='ai'?'AIが「ぴよりんと関係なさそう」と判定した記事です'+(h.why?'（'+esc(h.why)+'）':''):h.by==='wait'?'題に「ぴよりん」が無く、AIの判定を待っている記事です':h.by==='learn'?'前の削除から学んで隠した記事です（'+esc(h.why)+'）':'削除済みの記事です'}。右上のボタンで元に戻せます。</p>`;",
+      "out": "return `<p class=\"reader-hid\" id=\"reader-hid\">${h.by==='ai'?'AIが「ぴよりんと関係なさそう」と判定した記事です'+(h.why?'（'+esc(h.why)+'）':''):h.by==='wait'?'題に「ぴよりん」が無く、AIの判定を待っている記事です':h.by==='learn'?'前の削除から学んで隠した記事です（'+esc(h.why)+'）':'削除済みの記事です'}。右上のボタンで元に戻せます。</p>`;"
+    },
+    {
+      "in": "const note='<p class=\"trash-note\">「ぴよりんと関係なさそう」とAIが判定した記事と、手動で削除した記事と、前の削除から学んで隠した記事と、題に「ぴよりん」が無くAIの判定を待っている記事です。タイトルを押すと読めます。元に戻すと「関係ある記事」として覚えます。</p>';",
+      "out": "const note='<p class=\"trash-note\">「ぴよりんと関係なさそう」とAIが判定した記事と、手動で削除した記事と、前の削除から学んで隠した記事と、題に「ぴよりん」が無くAIの判定を待っている記事だぴよ。タイトルを押すと読めます。元に戻すと「関係ある記事」として覚えます。</p>';"
+    },
+    {
+      "in": "if(pts.length)return `<section class=\"reader-pts\" aria-label=\"記事の要点\"><p class=\"reader-pts-h\">記事の要点<span>AIが本文から書き出した事実です。くわしくは元の記事で</span></p><ul>${pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section><p class=\"reader-note\">本文は掲載元のものなので、ここには載せていません。上の「元の記事を開く」からご覧ください。</p>`;",
+      "out": "if(pts.length)return `<section class=\"reader-pts\" aria-label=\"記事の要点\"><p class=\"reader-pts-h\">記事の要点<span>AIが本文から書き出した事実です。くわしくは元の記事で</span></p><ul>${pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section><p class=\"reader-note\">本文は掲載元のものなので、ここには載せていません。上の「元の記事を開く」からご覧ください。</p>`;"
+    },
+    {
+      "in": "/* ---------- いますぐ更新 ---------- */",
+      "out": "/* ---------- いますぐ更新 ---------- */"
+    },
+    {
+      "in": "<button type=\"button\" class=\"run-btn mob\" id=\"run-btn-m\" title=\"いますぐ更新\" aria-label=\"いますぐ更新\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 12a8 8 0 11-2.6-5.9\"/><path d=\"M20 4v5h-5\"/></svg><span class=\"run-t\">更新</span></button>",
+      "out": "<button type=\"button\" class=\"run-btn mob\" id=\"run-btn-m\" title=\"いますぐ更新\" aria-label=\"いますぐ更新\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 12a8 8 0 11-2.6-5.9\"/><path d=\"M20 4v5h-5\"/></svg><span class=\"run-t\">更新</span></button>"
+    },
+    {
+      "in": "<p>名古屋のひよこプリン「ぴよりん」の公式発表・プレスリリース・メディア記事をまとめて追いかけます。</p>",
+      "out": "<p>名古屋のひよこプリン「ぴよりん」の公式発表・プレスリリース・メディア記事をまとめて追いかけます。</p>"
+    },
+    {
+      "in": "<button type=\"button\" class=\"run-btn\" id=\"run-btn\" title=\"いますぐ更新\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 12a8 8 0 11-2.6-5.9\"/><path d=\"M20 4v5h-5\"/></svg><span class=\"run-t\">更新</span></button>",
+      "out": "<button type=\"button\" class=\"run-btn\" id=\"run-btn\" title=\"いますぐ更新\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 12a8 8 0 11-2.6-5.9\"/><path d=\"M20 4v5h-5\"/></svg><span class=\"run-t\">更新</span></button>"
+    },
+    {
+      "in": "<p class=\"set-note\" style=\"margin:0 0 14px\">ほかの端末との同期は <button type=\"button\" class=\"set-btn\" data-set=\"open\" style=\"margin:0 2px;padding:2px 10px\">設定</button> からできます。</p>",
+      "out": "<p class=\"set-note\" style=\"margin:0 0 14px\">ほかの端末との同期は <button type=\"button\" class=\"set-btn\" data-set=\"open\" style=\"margin:0 2px;padding:2px 10px\">設定</button> からできます。</p>"
+    },
+    {
+      "in": "<h2 id=\"run-h\">いますぐ更新の準備</h2>",
+      "out": "<h2 id=\"run-h\">いますぐ更新の準備</h2>"
+    },
+    {
+      "in": "<meta name=\"apple-mobile-web-app-title\" content=\"ぴよりん\">",
+      "out": "<meta name=\"apple-mobile-web-app-title\" content=\"ぴよりん\">"
+    },
+    {
+      "in": "<title>ぴよりんニュース</title>",
+      "out": "<title>ぴよりんニュース</title>"
+    },
+    {
+      "in": "html.piyo-open .toast{z-index:47;top:calc(env(safe-area-inset-top,0px) + 12px);bottom:auto} /* ぴよを出している間は、ぴよの後ろに隠れないよう上に出す */",
+      "out": "html.piyo-open .toast{z-index:47;top:calc(env(safe-area-inset-top,0px) + 12px);bottom:auto} /* ぴよを出している間は、ぴよの後ろに隠れないよう上に出す */"
+    },
+    {
+      "in": "/* ---------- 設定（ボタンと設定の画面。ぴよと話す準備・指摘・infobase・同期・更新ボタン・版をまとめる） ---------- */",
+      "out": "/* ---------- 設定（ボタンと設定の画面。ぴよと話す準備・指摘・infobase・同期・更新ボタン・版をまとめる） ---------- */"
+    },
+    {
+      "in": "/* ---------- ぴよ（呼ぶとページの手前に出てきてチャットできる。スマホの幅だけ） ---------- */",
+      "out": "/* ---------- ぴよ（呼ぶとページの手前に出てきてチャットできるぴよ。スマホの幅だけ） ---------- */"
+    },
+    {
+      "in": ":root{--piyo-dim:rgba(0,0,0,.22);--piyo-scroll:rgba(85,78,64,.23);--piyo-ok:#25744A;--piyo-ng:#C2412D} /* ぴよを出している間、画面全体にかける暗さ */",
+      "out": ":root{--piyo-dim:rgba(0,0,0,.22);--piyo-scroll:rgba(85,78,64,.23);--piyo-ok:#25744A;--piyo-ng:#C2412D} /* ぴよを出している間、画面全体にかける暗さ */"
+    },
+    {
+      "in": ".piyo-fix-row{display:flex;justify-content:flex-end;margin:8px -4px -4px 0} /* 「ちがうよ」は答えの右下に小さく */",
+      "out": ".piyo-fix-row{display:flex;justify-content:flex-end;margin:8px -4px -4px 0} /* 「ちがうよ」は答えの右下に小さく */"
+    },
+    {
+      "in": "<small>開いた画面で「Repository access」を「Only select repositories」にして piyorin-news だけを選び、「Permissions」の Actions を「Read and write」にします。一番下の「Generate token」を押して、表示された github_pat_ で始まる文字をコピーします。</small></li>",
+      "out": "<small>開いた画面で「Repository access」を「Only select repositories」にして piyorin-news だけを選び、「Permissions」の Actions を「Read and write」にします。一番下の「Generate token」を押して、表示された github_pat_ で始まる文字をコピーするぴよ。</small></li>"
+    },
+    {
+      "in": "<li>貼り付けて「保存して更新」を押します。",
+      "out": "<li>貼り付けて「保存して更新」を押します。"
+    },
+    {
+      "in": "<div><b>Mac の Claude</b>：Mac の Claude Pet の設定で「つなぎ方をコピー」を押して、ここに貼り付けます。",
+      "out": "<div><b>Mac の Claude</b>：Mac の Claude Pet の設定で「つなぎ方をコピー」を押して、ここに貼り付けます。"
+    },
+    {
+      "in": "<small>つなぎ方と API キーはこの端末のブラウザにだけ保存されます。Mac の Claude は、Mac が起きていて iPhone の Tailscale がオンのときに使えます。API キーは 1 回の質問で 1〜5 円ほどかかります（最初のまとめは無料）。解除は右上の「設定」からできます。</small>",
+      "out": "<small>つなぎ方と API キーはこの端末のブラウザにだけ保存されます。Mac の Claude は、Mac が起きていて iPhone の Tailscale がオンのときに使えます。API キーは 1 回の質問で 1〜5 円ほどかかります（最初のまとめは無料）。解除は右上の「設定」からできます。</small>"
+    },
+    {
+      "in": "<label><input type=\"checkbox\" data-flag=\"buyctx\" checked><span>購入記録を答えに使う<small>「最後に買ったのはいつ？」などに答え、Claude へも購入記録の要約（店と品名。メモと写真は送りません）を渡します。</small></span></label>",
+      "out": "<label><input type=\"checkbox\" data-flag=\"buyctx\" checked><span>購入記録を答えに使う<small>「最後に買ったのはいつ？」などに答え、Claude へも購入記録の要約（店と品名。メモと写真は送りません）を渡します。</small></span></label>"
+    },
+    {
+      "in": "<input type=\"password\" id=\"piyo-mac\" placeholder=\"piyo-mac v1 https://…\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" aria-label=\"Mac の Claude のつなぎ方\">",
+      "out": "<input type=\"password\" id=\"piyo-mac\" placeholder=\"piyo-mac v1 https://…\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" aria-label=\"Mac の Claude のつなぎ方\">"
+    },
+    {
+      "in": "<div><b>API キー</b>：<a href=\"https://platform.claude.com/settings/keys\" target=\"_blank\" rel=\"noopener\">Claude のコンソールで API キーを作る ↗</a>",
+      "out": "<div><b>API キー</b>：<a href=\"https://platform.claude.com/settings/keys\" target=\"_blank\" rel=\"noopener\">Claude のコンソールで API キーを作る ↗</a>"
+    },
+    {
+      "in": "<p class=\"set-links\">Claude のコンソール：<a href=\"https://platform.claude.com/settings/keys\" target=\"_blank\" rel=\"noopener\">API キー ↗</a><a href=\"https://platform.claude.com/usage\" target=\"_blank\" rel=\"noopener\">使った額 ↗</a><a href=\"https://platform.claude.com/settings/limits\" target=\"_blank\" rel=\"noopener\">使用額の上限 ↗</a></p>",
+      "out": "<p class=\"set-links\">Claude のコンソール：<a href=\"https://platform.claude.com/settings/keys\" target=\"_blank\" rel=\"noopener\">API キー ↗</a><a href=\"https://platform.claude.com/usage\" target=\"_blank\" rel=\"noopener\">使った額 ↗</a><a href=\"https://platform.claude.com/settings/limits\" target=\"_blank\" rel=\"noopener\">使用額の上限 ↗</a></p>"
+    },
+    {
+      "in": "const TOKEN_URL='https://github.com/settings/tokens/new?scopes=gist&description='+encodeURIComponent('ぴよりんニュース ブックマーク同期');",
+      "out": "const TOKEN_URL='https://github.com/settings/tokens/new?scopes=gist&description='+encodeURIComponent('ぴよりんニュース ブックマーク同期');"
+    },
+    {
+      "in": "const RUN_TOKEN_URL='https://github.com/settings/personal-access-tokens/new?name='+encodeURIComponent('ぴよりんニュース 更新ボタン')+'&description='+encodeURIComponent('ぴよりんニュースの「いますぐ更新」ボタン用')+'&target_name=taroaoki10-wq&expires_in=90&actions=write';",
+      "out": "const RUN_TOKEN_URL='https://github.com/settings/personal-access-tokens/new?name='+encodeURIComponent('ぴよりんニュース 更新ボタン')+'&description='+encodeURIComponent('ぴよりんニュースの「いますぐ更新」ボタン用')+'&target_name=taroaoki10-wq&expires_in=90&actions=write';"
+    },
+    {
+      "in": "const WEATHER='https://api.open-meteo.com/v1/forecast?latitude=35.1709&longitude=136.8815&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset,uv_index_max,wind_speed_10m_max,precipitation_sum&hourly=precipitation_probability,temperature_2m,weather_code&wind_speed_unit=ms&timezone=Asia%2FTokyo&forecast_days=7'; // 名古屋駅。風速はm/s",
+      "out": "const WEATHER='https://api.open-meteo.com/v1/forecast?latitude=35.1709&longitude=136.8815&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset,uv_index_max,wind_speed_10m_max,precipitation_sum&hourly=precipitation_probability,temperature_2m,weather_code&wind_speed_unit=ms&timezone=Asia%2FTokyo&forecast_days=7'; // 名古屋駅。風速はm/s"
+    },
+    {
+      "in": "/* ---------- 削除・関連判定 ---------- */",
+      "out": "/* ---------- 削除・関連判定 ---------- */"
+    },
+    {
+      "in": ".piyo-guard{position:fixed;inset:0;z-index:45;background:var(--piyo-dim);-webkit-backdrop-filter:saturate(.45);backdrop-filter:saturate(.45);opacity:0;transition:opacity .28s ease-out;touch-action:none;pointer-events:none} /* ぴよを出している間、裏のページを少し暗く・黄色などの色を薄くして、押せなくする */",
+      "out": ".piyo-guard{position:fixed;inset:0;z-index:45;background:var(--piyo-dim);-webkit-backdrop-filter:saturate(.45);backdrop-filter:saturate(.45);opacity:0;transition:opacity .28s ease-out;touch-action:none;pointer-events:none} /* ぴよを出している間、裏のページを少し暗く・黄色などの色を薄くして、押せなくする */"
+    },
+    {
+      "in": ".piyo-bar.pb-tools{gap:6px}.piyo-bar.pb-photo{padding-left:5px} /* 写真・マイクのボタンがあるとき：すきまを少し詰め、左の余白を写真のボタンに使う（幅 375px でも文字の欄を 160px 以上に保つ） */",
+      "out": ".piyo-bar.pb-tools{gap:6px}.piyo-bar.pb-photo{padding-left:5px} /* 写真・マイクのボタンがあるとき：すきまを少し詰め、左の余白を写真のボタンに使う（幅 375px でも文字の欄を 160px 以上に保つ） */"
+    },
+    {
+      "in": ".piyo-way{align-self:flex-start;display:flex;gap:4px;height:30px;margin:-36px 0 0 2px} /* 答える Claude の札（Mac・API）。両方準備したときだけ、ぴよの足もとの左に出す（上へ重ねて、全体の高さは変えない） */",
+      "out": ".piyo-way{align-self:flex-start;display:flex;gap:4px;height:30px;margin:-36px 0 0 2px} /* 答える Claude の札（Mac・API）。両方準備したときだけ、ぴよの足もとの左に出す（上へ重ねて、全体の高さは変えない） */"
+    },
+    {
+      "in": "/* ---------- 読み込み画面・引っ張って更新・前回からの新着・ぴよの札（スマホだけ） ---------- */",
+      "out": "/* ---------- 読み込み画面・引っ張って更新・前回からの新着・ぴよの札（スマホだけ） ---------- */"
+    },
+    {
+      "in": "<span><b>公式サイト</b><small>お知らせ・店舗情報</small></span><span class=\"arr\">↗</span>",
+      "out": "<span><b>公式サイト</b><small>お知らせ・店舗情報</small></span><span class=\"arr\">↗</span>"
+    },
+    {
+      "in": "// 返事の文を表示用にする（**太字** と URL のリンクだけ使える。[文字](URL) は文字をリンクにする）",
+      "out": "// 返事の文を表示用にする（**太字** と URL のリンクだけ使えるぴよ。[文字](URL) は文字をリンクにする）"
+    },
+    {
+      "in": "let t=`${late?'明日':'今日'}の名古屋は**${d.word}**、最高${d.max}℃・最低${d.min}℃${d.rain!=null?`、雨の確率は${d.rain}%`:''}だぴよ。`;",
+      "out": "let t=`${late?'明日':'今日'}の名古屋は**${d.word}**、最高${d.max}℃・最低${d.min}℃${d.rain!=null?`、雨の確率は${d.rain}%`:''}だぴよ。`;"
+    },
+    {
+      "in": "- 答えは短く2〜4文。並べるときだけ「・」の箇条書き。見出し・表は使わない。大事な日付や値段は **太字** にする（1つの答えに2か所まで）。",
+      "out": "- 答えは短く2〜4文。並べるときだけ「・」の箇条書き。見出し・表は使わない。大事な日付や値段は **太字** にする（1つの答えに2か所まで）。"
+    },
+    {
+      "in": "質問「〇〇ぴよりんはいつ買える？」→「〇〇ぴよりんは **〇月〇日〜〇日** に、ぴよりんshop（名古屋駅）で売るぴよ。1人2ぴよまでだから、早めに行くと安心だぴよ。」と書き、改行して [[参照:m〇,e〇]]（〇は使ったメモと予定の番号）",
+      "out": "質問「〇〇ぴよりんはいつ買える？」→「〇〇ぴよりんは **〇月〇日〜〇日** に、ぴよりんshop（名古屋駅）で売るぴよ。1人2ぴよまでだから、早めに行くと安心だぴよ。」と書き、改行して [[参照:m〇,e〇]]（〇は使ったメモと予定の番号）"
+    },
+    {
+      "in": "質問「〇〇はまだやってる？」（もう終わっていたとき）→「〇〇は **〇月〇日** で終わったぴよ…。次の予定が出たら、ここで教えるぴよ。」",
+      "out": "質問「〇〇はまだやってる？」（もう終わっていたとき）→「〇〇は **〇月〇日** で終わったぴよ…。次の予定が出たら、ここで教えるぴよ。」"
+    },
+    {
+      "in": "piyoMsg().say(fmt(`**${ev.title}**をカレンダーに入れるぴよ！いつ知らせるぴよ？`),m=>m.choices(alarms.map(a=>[label[a],()=>putCalendar(ev,a,info),a===alarms[0]]),{keep:true}).classList.add('wrap'));",
+      "out": "piyoMsg().say(fmt(`**${ev.title}**をカレンダーに入れるぴよ！いつ知らせるぴよ？`),m=>m.choices(alarms.map(a=>[label[a],()=>putCalendar(ev,a,info),a===alarms[0]]),{keep:true}).classList.add('wrap'));"
+    },
+    {
+      "in": "休みです。\n・発売しました。\n> 引用です。\n参考ページ: https://example.com/ です\n**12月3日** から売ります。ありません",
+      "out": "休みだぴよ。\n・発売しました。\n> 引用です。\n参考ページ: https://example.com/ です\n**12月3日** から売ります。ないぴよ"
+    }
+  ]
+}
