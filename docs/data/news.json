@@ -1177,7 +1177,7 @@
    "v": 1,
    "ok": true,
    "why": "題にぴよりん",
-   "t": "2026-12-03",
+   "t": "2026-12-04",
    "by": "rule"
   }
  },
@@ -1651,6 +1651,10 @@
    {
     "source": "福井新聞社",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kN2hsSUJfZkI4ZW9HZ3d6WkxTRU14TUc4UktWNXRBaHMxeHp1NXBGY21VOUxvc0Z2TWZFQzM0aUUxRmdCMUIyTzNFMUtFRUEyRzlXMXlVdG1RODdGTU9vR0pJN3JxMEgxSzY5bg?oc=5"
+   },
+   {
+    "source": "宮崎日日新聞DIGITAL",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mdFBRSWNjR0ZUb3JpRDJ3RXdZamh1RTlHRmp3VFpNUGpycWNDWlNJUU5USXF0UEh1RUh4V1ZrQmF0eXRmMXdVaEZJMnNqZ3M3d2IzLWtTX3FQNzZ4M3JvMQ?oc=5"
    }
   ],
   "merged_ids": [
