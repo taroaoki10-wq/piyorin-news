@@ -1150,6 +1150,23 @@
   }
  },
  {
+  "id": "n20261122-5af2ddee",
+  "date": "2026-11-22",
+  "cat": "media",
+  "title": "『ぴよりん』3店舗がクリスマスムードに",
+  "source": "産経ニュース",
+  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-03",
+   "by": "rule"
+  }
+ },
+ {
   "id": "n20261121-1e5aec85",
   "date": "2026-11-21",
   "cat": "media",
@@ -1313,6 +1330,10 @@
    {
     "source": "山形新聞",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GczdOT0JmOGNTbXZ0WWZVWHJ0QXlJZEpHSS1MbExWbE5yUWFwMWxacDMyQm5RNF8xMElYdU1uSl9IZEM4bHNXdUNmb2tNSl9sNmFPd1dELVdQWWNiSUtBcHV3c2Y?oc=5"
+   },
+   {
+    "source": "福井新聞社",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRc2FfNlBLS1hyT182TV91cHJwSENYakt1OWhOSHhCYlZfeG40b0g4bGJFSmFtbkJuZDBxRlVVMXI0bkdOWnRkNFhYNUVoQ2NjMUYwMFhLak0yYl9tak1IdlJzSTBxS1FGcXdmTA?oc=5"
    }
   ],
   "merged_ids": [
@@ -1607,6 +1628,10 @@
    {
     "source": "オリコンニュース",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02bU9yeHhuUVBjSDB6eGg3UUdLeDIxeDRTalZtZm11RThsVEtHamtvUlRfUUZRaktZUl9oUGlnSThFNThfNThreDhVcHFUN0lwVnozZzJMVGZEZw?oc=5"
+   },
+   {
+    "source": "秋田魁新報電子版",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RYjNVSUZaY2VKRXA2YmlmdnRkZFhyb3Jwb2kxMVV3V21mdDF2U3JWV1hsaEQ0V3BtbEFkYTF1VV9rN0lWRWlEcHhTRC1CTHZiNWlva05sRTJ0T3czUU5VeXR3?oc=5"
    }
   ],
   "merged_ids": [
@@ -9689,6 +9714,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNEprRzN2clNMeEhrNkZmN3RpMkNQV3VYOUt1bGl2SHpwZ0FTR1YtaEU5SkV0YktDZTBGZ0VzZWlYNE9KSU1CNHpEYjR3akJzc01NSE9KcHZjc05vaXp6MXY4a1MxUW1jVGRsUnJTME9OYnVKMG1EX1R5Uno4UUFmQ3FyU0ZxRnRkRF9SU0tmaGNrQXo2czk5aWFTeS1sekJ0QUF1bDVFUzY2WFVRb3hOU0hKWVBDbFNubXMtcDllTnVONTVNNzRleWM4c2o5QU5ld3pjTG9RNVFGdFNvZi1ONEhSdw?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SQzVIdF9rOENWaS1Td25CVFhzUGdQZzVrREpPaTBzWDcxV2I1ZC1kRDl3Ti1ZdUFVem5NTzZ5d1NQWUNveWdSbHRDMlk5RHJGQ1hCcE9ZaW41UjZqUktGbGdxdFpEdWtWU1RIV0tmTQ?oc=5"
    }
   ],
   "dv": 3,
@@ -11542,21 +11571,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりん配送ロボットのYouTube動画公開",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250601-02410fc7",
-  "date": "2025-06-01",
-  "cat": "press",
-  "title": "高速道路に【ぴよりん】初登場！！E1A 新東名高速道路 NEOPASA岡崎（集約）にて「ぴよりんおでかけセット」を販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000088.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "高速道路でのぴよりん新商品販売開始",
    "t": "2026-10-15"
   }
  }
