@@ -87,10 +87,23 @@ def x_page(text: str) -> str:
     except ValueError:
         published = ""
     title = x_title(body)
+    imgs = x_images(d)
     metas = "".join(f'<meta property="{k}" content="{html.escape(v)}">' for k, v in (
-        ("og:title", title), ("article:published_time", published)) if v)
+        ("og:title", title), ("og:image", imgs[0] if imgs else ""), ("article:published_time", published)) if v)
     lines = "".join(f"<p>{html.escape(ln.strip())}</p>" for ln in body.split("\n") if ln.strip())
-    return f"<html><head><title>{html.escape(title)}</title>{metas}</head><body><article>{lines}</article></body></html>"
+    # 投稿の写真（動画は表紙の絵）を本文の後ろに並べる。リーダーで画像も見られるように（2026-12-03）
+    pics = "".join(f'<img src="{html.escape(u)}">' for u in imgs)
+    return f"<html><head><title>{html.escape(title)}</title>{metas}</head><body><article>{lines}{pics}</article></body></html>"
+
+
+def x_images(d) -> list:
+    """公式 X の投稿データの写真（動画・GIF は表紙の絵）の住所。投稿の順に最大 4 枚。"""
+    out = []
+    for m in (d.get("mediaDetails") or []) if isinstance(d, dict) else []:
+        u = str((m or {}).get("media_url_https") or "")
+        if u.startswith("https://pbs.twimg.com/") and u not in out:
+            out.append(u)
+    return out[:4]
 
 
 # 見出しだけの行（「【お知らせ📢】」「＼新商品のお知らせ⛄／」）。この行だけでは何の話か分からないので次の行も使う

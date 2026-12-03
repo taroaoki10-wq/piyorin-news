@@ -22,7 +22,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
 
-from news_store import MSN_ARTICLE, nfkc, page_html, request_url
+from news_store import MSN_ARTICLE, X_STATUS, nfkc, page_html, request_url
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
@@ -33,7 +33,7 @@ OLD_FILE = DATA / "articles.json"
 JST = timezone(timedelta(hours=9))
 NEWS_DAYS = 120   # メディアの記事は、この日数以内の記事を対象にする（2026-12-02 に 45 から。公式・プレスリリースは日付を問わない）
 NEWS_MAX = 300    # メディアの記事の最大数（2026-12-02 に 120 から）
-READER_VERSION = 2  # 本文の取り出し方を変えたら上げる（公式・プレスリリースの本文を読み直す）
+READER_VERSION = 3  # 本文の取り出し方を変えたら上げる（公式・プレスリリースの本文を読み直す。3＝公式 X の投稿の写真を入れた 2026-12-03）
 P_MAX = 3000      # 段落 1 つの最大文字数（2026-12-02 に 600 から。長い段落が途中で切れていた）
 UA = "Mozilla/5.0 (piyorin-news-watch; +https://github.com/)"
 MAX_BLOCKS = 240
@@ -123,8 +123,8 @@ def has_article(url: str) -> bool:
         art = json.loads(f.read_text(encoding="utf-8"))
     except ValueError:
         return False
-    if art.get("mode") == "full" and art.get("rv", 1) < READER_VERSION:
-        return False  # 本文の取り出し方を変えた（段落を 600 字で切っていた）ので読み直す
+    if (art.get("mode") == "full" or X_STATUS.match(url)) and art.get("rv", 1) < READER_VERSION:
+        return False  # 本文の取り出し方を変えた（段落を 600 字で切っていた・公式 X の写真が無かった）ので読み直す
     return not MSN_ARTICLE.match(url) or bool(art.get("blocks"))
 
 
@@ -181,7 +181,7 @@ def main() -> int:
             art = parse(u, page) if mode == "full" else summary(u, page)
             art["mode"] = mode
             art["date"] = date
-            if mode == "full":
+            if mode == "full" or X_STATUS.match(u):
                 art["rv"] = READER_VERSION
             return u, art, None
         except Exception as e:
