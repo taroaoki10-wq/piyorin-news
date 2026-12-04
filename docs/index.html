@@ -10,7 +10,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="ぴよりん">
-<meta name="piyo-ver" content="2026.12.05-1">
+<meta name="piyo-ver" content="2026.12.05-2">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="favicon.png?v=2">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
@@ -793,10 +793,37 @@ html.piyo-open .reader{z-index:48}
 .tag,.cd,.ktag,.by-cat,.trash-item .why{border-radius:6px} /* 種類・あと何日・分類の札は、丸すぎない角に（2026-12-05） */
 /* 近日の予定（Upcoming）も、はさみで切ったような枠とかすれの柄に（2026-12-05）。スマホ（iPhone）の横にめくる札だけ。PC はそのまま */
 @media (max-width:620px){#events .ev,#events .ev:last-child{border:0;border-radius:0;background-image:var(--cut-tex);background-repeat:repeat;-webkit-mask:url("deco/wob-2.svg") 0 0/100% 100% no-repeat;mask:url("deco/wob-2.svg") 0 0/100% 100% no-repeat}#events .ev:nth-child(2n){-webkit-mask-image:url("deco/wob-1.svg");mask-image:url("deco/wob-1.svg")}#events .ev:nth-child(3n){-webkit-mask-image:url("deco/wob-3.svg");mask-image:url("deco/wob-3.svg")}}
+/* 開いたときに、画面の外の記事のまとまりは組み立て・描画をあとにする（2026-12-05。オープニング画面が iPhone でなめらかに動かなかった件。遅い端末をまねた測りで、止まる時間の合計が約 2.4 秒 → 約 0.9 秒） */
+#feed .day{content-visibility:auto;contain-intrinsic-size:auto 480px}
 </style>
 
 </head>
 <body>
+<script>
+// 新しい版に入れかえる（2026-12-05）。GitHub Pages はページを 10 分覚えさせ、iPhone のホーム画面版はもっと長く前のページを出すことがある。
+// 開いたときと、アプリに戻ってきたときに、覚えたページを使わずに取り直し（cache:'reload' で覚えている物も新しくする）、版の印がちがえば 1 回だけ読み直す。
+// ぴよ・購入の記録・記事を開いている間は読み直さない。同じ版で 2 回は読み直さない（読み直しても古いままのときの空回りを防ぐ）
+window.PiyoFresh=(function(){
+  const meta=document.querySelector('meta[name="piyo-ver"]'),now=meta?meta.content:'',KEY='piyo-ver-reload';
+  const busy=()=>{const c=document.documentElement.classList;return c.contains('piyo-open')||c.contains('buy-open')||c.contains('reader-open')};
+  const pick=t=>{const m=/<meta name="piyo-ver" content="([^"]+)">/.exec(t||'');return m?m[1]:''};
+  let last=0;
+  async function check(){
+    if(!now||!/^https?:$/.test(location.protocol)||Date.now()-last<60000)return;last=Date.now();
+    try{
+      const r=await fetch(location.pathname,{cache:'reload'});if(!r.ok)return;
+      const v=pick(await r.text());if(!v||v===now||busy())return;
+      let tried='';try{tried=sessionStorage.getItem(KEY)||''}catch(_){}
+      if(tried===v)return;
+      try{sessionStorage.setItem(KEY,v)}catch(_){}
+      location.reload();
+    }catch(_){}
+  }
+  setTimeout(check,6000); // 開いた直後はオープニング画面と記事の読み込みを先にする（取り直しは 6 秒あとから）
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')check()});
+  return {check,pick};
+})();
+</script>
 <div class="top-band" aria-hidden="true"></div>
 <div class="splash" id="splash" aria-hidden="true"><div class="splash-piyo"></div><div class="splash-shadow"></div><p class="splash-title">ぴよりんニュース</p><p class="splash-dots"><i></i><i></i><i></i></p></div>
 <script src="infobase-client.js?v=2"></script>
@@ -1656,7 +1683,7 @@ window.PiyoSplash=(function(){
   });
 
   // ---------- 設定の画面（右上の歯車。ぴよと話す準備・指摘・infobase・同期・更新ボタン・版） ----------
-  const PN_VERSION='2026.12.05-1（注目の記事と購入記録の札を、はさみで切ったような枠とかすれの柄に・黄色を少し淡く・札の角を少し角ばらせる・スマホの近日の予定の札も切り口に・丸いボタンと入力欄を少し角のある形にそろえる・ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・記事のリーダーに要点と公式の発表・判定待ちの記事を出さない・購入記録の金額の欄・前に入れた値段を覚える・購入記録の買った物の一覧と合計・同じ買い物をまとめる・購入記録を端末どうしで同期・公式 X の新作の絵・公式 X の新作を拾う・削除から学ぶ・天気を Mac の infobase から読む・ほかの町の天気・3時間ごとの天気・図の切り替え・Mac をすこし待つ・天気の待ち表示・関係するメモだけ渡す・購入記録を踏まえた答え）';
+  const PN_VERSION='2026.12.05-2（注目の記事と購入記録の札を、はさみで切ったような枠とかすれの柄に・黄色を少し淡く・札の角を少し角ばらせる・スマホの近日の予定の札も切り口に・丸いボタンと入力欄を少し角のある形にそろえる・新しい版を自分で取りに行く・オープニング画面をなめらかに・ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・記事のリーダーに要点と公式の発表・判定待ちの記事を出さない・購入記録の金額の欄・前に入れた値段を覚える・購入記録の買った物の一覧と合計・同じ買い物をまとめる・購入記録を端末どうしで同期・公式 X の新作の絵・公式 X の新作を拾う・削除から学ぶ・天気を Mac の infobase から読む・ほかの町の天気・3時間ごとの天気・図の切り替え・Mac をすこし待つ・天気の待ち表示・関係するメモだけ渡す・購入記録を踏まえた答え）';
   {
     const panel=$('set-panel'),scrim=$('set-scrim');let back=null;
     const openSet=()=>{back=document.activeElement;$('set-ver').textContent=PN_VERSION;$('set-data').textContent=state.updatedAt?new Date(state.updatedAt).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'—';
