@@ -2697,6 +2697,10 @@
    {
     "source": "朝日新聞",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTTFUUTBfNmhacWVVU19mUlcxcVdoYmZodnF1RGFGNFJobW5TVWtKUkxWYUJXZVAzdGpWQ05kVV9JVTBQMWRjWHFqSlltOXdrMGc1d0lXa1hNMGtLdmVNNzE0MWFYMUhPNk92WFZnRWVNQUMxWnJralBKOFBDV1RaV1dlbWZoVFJlOTZESmJqdw?oc=5"
+   },
+   {
+    "source": "朝日新聞",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTk5JZW0weFItVUFTNHo2VUJ3R0VpN3NTY2k5VGgyUkhteEg5cmdfZ3loQW5kSS1TVmNMV3VyMm43UmZPTVhaRUJsa1RDSEU1TDJzVm9SalF5MXBwOWVsNGNJdlBuenNId3RtSmhtVEZ3MlZCZXdIbUh0MmNtS2NWbkJkZGVyUHZCLTJyWnRMVQ?oc=5"
    }
   ],
   "jg": {
@@ -4449,10 +4453,15 @@
    {
     "source": "ぴよりん公式サイト",
     "url": "https://piyorin.com/news/p5746/"
+   },
+   {
+    "source": "ぴよりん公式X",
+    "url": "https://x.com/piyorin_nagoya/status/2114522404919640435"
    }
   ],
   "merged_ids": [
    "n20261025-293440f7",
+   "n20261026-00414907",
    "n20261026-381e5d3b",
    "n20261026-a51552e7",
    "n20261026-f1bbc8d0"
@@ -5558,6 +5567,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1acTNMUUY0UDBycTZlaUJpUVMyb1lNVnllcmRuY1BsNnA0T0lhcFhFQzBrdkVIb0JMMlViRUtrWU5PNVBDUTkzV3BxY3dsUWZrSF9ScWdRb25menl6aHNRRHJiNVdURjg?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UallZbm1jTnpybHQ1UGEzWThqcEltc0JnMFE1YkxlSnM1UGNFa2NQMTY5RnFkN3o3dUZZc1o4QWI5RFB1U1ZWcjluS3JGWE1UVmVhYTctakRqUQ?oc=5"
    }
   ],
   "dv": 3,
