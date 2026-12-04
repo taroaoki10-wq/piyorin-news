@@ -182,9 +182,9 @@ test('ちがうよ：submitFix は端末に記録したあとで送る。設定�
   cb.checked=true;handlers.change();assert.ok(!('piyo-report-off' in store));
 });
 
-test('版は 2026.12.03-1（meta・PN_VERSION）',()=>{
-  assert.match(html,/<meta name="piyo-ver" content="2026\.12\.03-1">/);
-  assert.match(html,/const PN_VERSION='2026\.12\.03-1（ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・/);
+test('版は 2026.12.05-1（meta・PN_VERSION）。ぴよりんニュースモデルの説明は残る',()=>{
+  assert.match(html,/<meta name="piyo-ver" content="2026\.12\.05-1">/);
+  assert.match(html,/const PN_VERSION='2026\.12\.05-1（[^']*ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・/);
 });
 
 // ---- 写し（piyo-model.js）が読めないとき（2026-12-03 確かめ役の指摘） ----
