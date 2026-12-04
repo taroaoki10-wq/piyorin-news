@@ -15,7 +15,12 @@
   "title": "制服姿の「クッピーラムネ」1日乗車券に 名古屋市交通局が販売",
   "source": "毎日新聞デジタル",
   "url": "https://mainichi.jp/articles/20261203/k00/00m/310/063000c",
-  "related": [],
+  "related": [
+   {
+    "source": "Infoseekニュース",
+    "url": "https://news.infoseek.co.jp/article/mainichi_20261203k0000m310063000c/"
+   }
+  ],
   "dv": 3,
   "jg": {
    "v": 1,
@@ -1182,6 +1187,23 @@
   }
  },
  {
+  "id": "n20261122-5af2ddee",
+  "date": "2026-11-22",
+  "cat": "media",
+  "title": "『ぴよりん』3店舗がクリスマスムードに",
+  "source": "産経ニュース",
+  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-05",
+   "by": "rule"
+  }
+ },
+ {
   "id": "n20261121-1e5aec85",
   "date": "2026-11-21",
   "cat": "media",
@@ -2030,33 +2052,21 @@
   "title": "名古屋駅のフード出店に新風 地下街「メイチカ」リニューアル、ぴよりんカフェやあんバター",
   "source": "日本経済新聞",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tMklUU0hmUmRDcXQ3RE9nbUJub0tkd29MZ2cxLUxHNXkzMTNlZG1DejN3bEVKZXQxN1ROUWppOU4yTDdHRVQwbXZ3eGpjRTdKMmZrbkR0TmdudDhrLV9JVHNQU0VFNHpxelNmeg?oc=5",
-  "related": [],
+  "related": [
+   {
+    "source": "日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOFD063HD0W6A101C2000000/"
+   }
+  ],
   "jg": {
    "v": 1,
    "ok": true,
    "why": "題にぴよりん",
    "t": "2026-12-01",
    "by": "rule"
-  }
- },
- {
-  "id": "n20261115-0f52a1dd",
-  "date": "2026-11-15",
-  "cat": "media",
-  "title": "名古屋駅のフード出店に新風 地下街リニューアル、ぴよりんカフェも",
-  "source": "日本経済新聞",
-  "url": "https://www.nikkei.com/article/DGXZQOFD063HD0W6A101C2000000/",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-11-28",
-   "by": "rule"
   },
   "merged_ids": [
-   "n20261116-6d5e9157"
+   "n20261115-0f52a1dd"
   ]
  },
  {
@@ -2683,7 +2693,12 @@
   "title": "スイーツ「ぴよりん」羽ばたき600万ぴよ 藤井名人も食し全国区に [愛知県]",
   "source": "朝日新聞",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMjZ0UHBoOUQwazgxTjFQMnlZc0gyc1Z6cllEVVdweWNGWC1wNVE3SWpYdncwa1RvdDhFNG5nLVIwa0ppcjUyVnpobGZ1Q0ZnZFFpRlpJRldPZ1VYNUVHOWNiSXN1MXM?oc=5",
-  "related": [],
+  "related": [
+   {
+    "source": "朝日新聞",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTTFUUTBfNmhacWVVU19mUlcxcVdoYmZodnF1RGFGNFJobW5TVWtKUkxWYUJXZVAzdGpWQ05kVV9JVTBQMWRjWHFqSlltOXdrMGc1d0lXa1hNMGtLdmVNNzE0MWFYMUhPNk92WFZnRWVNQUMxWnJralBKOFBDV1RaV1dlbWZoVFJlOTZESmJqdw?oc=5"
+   }
+  ],
   "jg": {
    "v": 1,
    "ok": true,
