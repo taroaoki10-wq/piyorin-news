@@ -31,3 +31,8 @@ test('種類・あと何日・分類の札は、丸すぎない角（6px）',()=
   assert.match(css,/\.tag,\.cd,\.ktag,\.by-cat,\.trash-item \.why\{border-radius:6px\}/);
   assert.ok(css.indexOf('.tag,.cd,.ktag,.by-cat,.trash-item .why{border-radius:6px}')>css.indexOf('.tag{'),'元の .tag より後ろで効く');
 });
+test('スマホの近日の予定の札も切り口と柄（PC はそのまま）',()=>{
+  assert.doesNotMatch(css,/#events\{padding:2px 16px/);
+  assert.match(css,/@media \(max-width:620px\)\{#events \.ev,#events \.ev:last-child\{border:0;border-radius:0;background-image:var\(--cut-tex\)/);
+  assert.ok(css.indexOf('#events .ev,#events .ev:last-child{border:0')>css.indexOf('.ev,.ev:last-child{flex:0 0 76%'),'スマホの元の札より後ろで効く');
+});

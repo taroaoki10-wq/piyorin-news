@@ -791,6 +791,8 @@ html.piyo-open .reader{z-index:48}
 #buy-list .by-card:nth-child(3n){-webkit-mask-image:url("deco/wob-3.svg");mask-image:url("deco/wob-3.svg")}
 .hero .feat:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--caramel)} /* 枠の外の線は切り口で消えるので、内側に出す */
 .tag,.cd,.ktag,.by-cat,.trash-item .why{border-radius:6px} /* 種類・あと何日・分類の札は、丸すぎない角に（2026-12-05） */
+/* 近日の予定（Upcoming）も、はさみで切ったような枠とかすれの柄に（2026-12-05）。スマホ（iPhone）の横にめくる札だけ。PC はそのまま */
+@media (max-width:620px){#events .ev,#events .ev:last-child{border:0;border-radius:0;background-image:var(--cut-tex);background-repeat:repeat;-webkit-mask:url("deco/wob-2.svg") 0 0/100% 100% no-repeat;mask:url("deco/wob-2.svg") 0 0/100% 100% no-repeat}#events .ev:nth-child(2n){-webkit-mask-image:url("deco/wob-1.svg");mask-image:url("deco/wob-1.svg")}#events .ev:nth-child(3n){-webkit-mask-image:url("deco/wob-3.svg");mask-image:url("deco/wob-3.svg")}}
 </style>
 
 </head>
@@ -1654,7 +1656,7 @@ window.PiyoSplash=(function(){
   });
 
   // ---------- 設定の画面（右上の歯車。ぴよと話す準備・指摘・infobase・同期・更新ボタン・版） ----------
-  const PN_VERSION='2026.12.05-1（注目の記事と購入記録の札を、はさみで切ったような枠とかすれの柄に・黄色を少し淡く・札の角を少し角ばらせる・ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・記事のリーダーに要点と公式の発表・判定待ちの記事を出さない・購入記録の金額の欄・前に入れた値段を覚える・購入記録の買った物の一覧と合計・同じ買い物をまとめる・購入記録を端末どうしで同期・公式 X の新作の絵・公式 X の新作を拾う・削除から学ぶ・天気を Mac の infobase から読む・ほかの町の天気・3時間ごとの天気・図の切り替え・Mac をすこし待つ・天気の待ち表示・関係するメモだけ渡す・購入記録を踏まえた答え）';
+  const PN_VERSION='2026.12.05-1（注目の記事と購入記録の札を、はさみで切ったような枠とかすれの柄に・黄色を少し淡く・札の角を少し角ばらせる・スマホの近日の予定の札も切り口に・ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・記事のリーダーに要点と公式の発表・判定待ちの記事を出さない・購入記録の金額の欄・前に入れた値段を覚える・購入記録の買った物の一覧と合計・同じ買い物をまとめる・購入記録を端末どうしで同期・公式 X の新作の絵・公式 X の新作を拾う・削除から学ぶ・天気を Mac の infobase から読む・ほかの町の天気・3時間ごとの天気・図の切り替え・Mac をすこし待つ・天気の待ち表示・関係するメモだけ渡す・購入記録を踏まえた答え）';
   {
     const panel=$('set-panel'),scrim=$('set-scrim');let back=null;
     const openSet=()=>{back=document.activeElement;$('set-ver').textContent=PN_VERSION;$('set-data').textContent=state.updatedAt?new Date(state.updatedAt).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'—';
