@@ -22,3 +22,12 @@ test('注目の記事（明るい・暗い）と購入記録の札に、切り�
 test('枠の外の線は切り口で消えるので、キーで選んだ印を内側に出す',()=>{
   assert.match(css,/\.hero \.feat:focus-visible\{outline:none;box-shadow:inset 0 0 0 2px var\(--caramel\)\}/);
 });
+test('黄色を少し淡く（#FBDB16 → #FCE14A）。星の色はそのまま',()=>{
+  assert.match(css,/--yolk:#FCE14A;/);assert.match(css,/--c-official:#FCE14A;/);assert.match(css,/--k-sale:#FCE14A;/);
+  assert.match(html,/<meta name="theme-color" content="#FCE14A">/);assert.match(css,/--star:#FBDB16;/);
+  assert.match(fs.readFileSync(path.join(DOCS,'manifest.webmanifest'),'utf8'),/"theme_color": "#FCE14A"/);
+});
+test('種類・あと何日・分類の札は、丸すぎない角（6px）',()=>{
+  assert.match(css,/\.tag,\.cd,\.ktag,\.by-cat,\.trash-item \.why\{border-radius:6px\}/);
+  assert.ok(css.indexOf('.tag,.cd,.ktag,.by-cat,.trash-item .why{border-radius:6px}')>css.indexOf('.tag{'),'元の .tag より後ろで効く');
+});

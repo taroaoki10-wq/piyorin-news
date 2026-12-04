@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="theme-color" media="(max-width:620px) and (prefers-color-scheme:dark)" content="#13120E">
 <meta name="theme-color" media="(max-width:620px)" content="#F3F2EE">
-<meta name="theme-color" content="#FBDB16"><!-- スマホの幅だけ地の色にして、iPhone が上の端のぼかしに黄色を混ぜないようにする -->
+<meta name="theme-color" content="#FCE14A"><!-- スマホの幅だけ地の色にして、iPhone が上の端のぼかしに黄色を混ぜないようにする -->
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -22,8 +22,8 @@
 <style>
 :root{
   --bg:#F3F2EE; --surface:#FFFFFF; --ink:#1E1B16; --muted:#6D675C; --line:#E3DFD5; --hover:#FFF6D6;
-  --yolk:#FBDB16; --yolk-ink:#2A2000; --caramel:#98581B;
-  --c-official:#FBDB16; --c-official-ink:#2A2000;
+  --yolk:#FCE14A; --yolk-ink:#2A2000; --caramel:#98581B;
+  --c-official:#FCE14A; --c-official-ink:#2A2000;
   --c-press:#DCE5FB; --c-press-ink:#23459E;
   --c-media:#DAF0E6; --c-media-ink:#1F6B4F;
   --shadow:0 1px 2px rgba(40,30,10,.05),0 8px 24px -12px rgba(40,30,10,.12);
@@ -149,7 +149,7 @@ details.rel li a:hover{color:var(--caramel)}
 .toolbar{top:env(safe-area-inset-top,0px)}
 
 /* ---------- calendar ---------- */
-:root{--k-sale:#FBDB16;--k-sale-ink:#2A2000;--k-event:#3D63D6;--k-event-ink:#FFFFFF;--k-campaign:#2E8B6A;--k-campaign-ink:#FFFFFF;--k-release:#FFFFFF;--k-release-ink:#98581B;--k-release-line:#E6B98A}
+:root{--k-sale:#FCE14A;--k-sale-ink:#2A2000;--k-event:#3D63D6;--k-event-ink:#FFFFFF;--k-campaign:#2E8B6A;--k-campaign-ink:#FFFFFF;--k-release:#FFFFFF;--k-release-ink:#98581B;--k-release-line:#E6B98A}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--k-event:#5C7FE8;--k-campaign:#3A9E7A;--k-release:#1C1A15;--k-release-ink:#E6A860;--k-release-line:#6B4A26}}
 :root[data-theme="dark"]{--k-event:#5C7FE8;--k-campaign:#3A9E7A;--k-release:#1C1A15;--k-release-ink:#E6A860;--k-release-line:#6B4A26}
 .cal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -790,6 +790,7 @@ html.piyo-open .reader{z-index:48}
 .hero .feat:nth-child(2n),#buy-list .by-card:nth-child(3n+2){-webkit-mask-image:url("deco/wob-1.svg");mask-image:url("deco/wob-1.svg")}
 #buy-list .by-card:nth-child(3n){-webkit-mask-image:url("deco/wob-3.svg");mask-image:url("deco/wob-3.svg")}
 .hero .feat:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--caramel)} /* 枠の外の線は切り口で消えるので、内側に出す */
+.tag,.cd,.ktag,.by-cat,.trash-item .why{border-radius:6px} /* 種類・あと何日・分類の札は、丸すぎない角に（2026-12-05） */
 </style>
 
 </head>
@@ -1653,7 +1654,7 @@ window.PiyoSplash=(function(){
   });
 
   // ---------- 設定の画面（右上の歯車。ぴよと話す準備・指摘・infobase・同期・更新ボタン・版） ----------
-  const PN_VERSION='2026.12.05-1（注目の記事と購入記録の札を、はさみで切ったような枠とかすれの柄に・ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・記事のリーダーに要点と公式の発表・判定待ちの記事を出さない・購入記録の金額の欄・前に入れた値段を覚える・購入記録の買った物の一覧と合計・同じ買い物をまとめる・購入記録を端末どうしで同期・公式 X の新作の絵・公式 X の新作を拾う・削除から学ぶ・天気を Mac の infobase から読む・ほかの町の天気・3時間ごとの天気・図の切り替え・Mac をすこし待つ・天気の待ち表示・関係するメモだけ渡す・購入記録を踏まえた答え）';
+  const PN_VERSION='2026.12.05-1（注目の記事と購入記録の札を、はさみで切ったような枠とかすれの柄に・黄色を少し淡く・札の角を少し角ばらせる・ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・記事のリーダーに要点と公式の発表・判定待ちの記事を出さない・購入記録の金額の欄・前に入れた値段を覚える・購入記録の買った物の一覧と合計・同じ買い物をまとめる・購入記録を端末どうしで同期・公式 X の新作の絵・公式 X の新作を拾う・削除から学ぶ・天気を Mac の infobase から読む・ほかの町の天気・3時間ごとの天気・図の切り替え・Mac をすこし待つ・天気の待ち表示・関係するメモだけ渡す・購入記録を踏まえた答え）';
   {
     const panel=$('set-panel'),scrim=$('set-scrim');let back=null;
     const openSet=()=>{back=document.activeElement;$('set-ver').textContent=PN_VERSION;$('set-data').textContent=state.updatedAt?new Date(state.updatedAt).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'—';
