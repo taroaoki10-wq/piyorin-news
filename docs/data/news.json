@@ -1176,6 +1176,23 @@
   }
  },
  {
+  "id": "n20261122-5af2ddee",
+  "date": "2026-11-22",
+  "cat": "media",
+  "title": "『ぴよりん』3店舗がクリスマスムードに",
+  "source": "産経ニュース",
+  "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/photo/VMOKJD6TEFNYPEMPN5DMOMQHJE/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-04",
+   "by": "rule"
+  }
+ },
+ {
   "id": "n20261121-1e5aec85",
   "date": "2026-11-21",
   "cat": "media",
@@ -1649,6 +1666,10 @@
    {
     "source": "宮崎日日新聞DIGITAL",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mdFBRSWNjR0ZUb3JpRDJ3RXdZamh1RTlHRmp3VFpNUGpycWNDWlNJUU5USXF0UEh1RUh4V1ZrQmF0eXRmMXdVaEZJMnNqZ3M3d2IzLWtTX3FQNzZ4M3JvMQ?oc=5"
+   },
+   {
+    "source": "福井新聞社",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlNjJRTl9nYngxUW5XLUQzMmVjY2ZWVVJPQXRtSzZYYjQ1c2RhQkJ2eFdLV3J1SHhYSS05b3Vhdm5iX1dZcG12X1NLajJkOUdXc3VERTVWZEQ2MUZadXg4Z2RIU0podw?oc=5"
    }
   ],
   "merged_ids": [
@@ -1657,7 +1678,8 @@
    "n20261121-010ec2cb",
    "n20261121-2bc1e77f",
    "n20261121-a58bd239",
-   "n20261203-974d8ef6"
+   "n20261203-974d8ef6",
+   "n20261204-bfe65120"
   ],
   "dv": 3,
   "jg": {
@@ -3368,6 +3390,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nWXlON3RTcFJ1Y1ByczBWMW1lT0N6STZpRUUtNzUtRDMzdGJZUVU3czZlbjhmb19wT1RoZ1BBSVRQbUVYSmhqMkt5WTRLR1luZkZlUk12bmU4QWtScml6VHlIb0JiOWVJNHpLcEdYbw?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aQkg5V3QwTmdRVUhzSU1BWDkwTW5xMEFGVFJOOGlXYzJTcENON1hZb00xQU94U0h1RnhIWGxiM1ZUWWJWc2ZUZ1Q1ekNYcGhfNjNtN05oQ3FFcXluWDRad09oQQ?oc=5"
    }
   ],
   "merged_ids": [
@@ -11565,21 +11591,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりん14年目の周年企画と限定キャンペーン",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250616-7b5a1069",
-  "date": "2025-06-16",
-  "cat": "press",
-  "title": "柚子の香り、雨の日も、心晴れやかに「ゆずぴよりん」登場！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000094.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの新商品『ゆずぴよりん』登場",
    "t": "2026-10-15"
   }
  }
