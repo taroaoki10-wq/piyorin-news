@@ -1136,7 +1136,7 @@ window.PiyoSplash=(function(){
       const d=PiyoNewsIdentity.deletion(n,dels);
       if(d)return d.on?{by:'user'}:null;
       const j=n.jg;
-      if(j&&j.ok===false&&n.cat!=='official')return {by:'ai',why:String(j.why||''),k:String(j.k||''),src:j.by==='source'}; // 公式の記事は判定の対象外。k は段（本題・ついで・無関係・迷う。2026-12-05）、src は掲載元の決まり
+      if(j&&j.ok===false&&n.cat!=='official')return {by:'ai',why:String(j.why||''),k:String(j.k||''),src:j.by==='source',sim:j.by==='rule'}; // 公式の記事は判定の対象外。k は段（本題・ついで・無関係・迷う。2026-12-05）、src は掲載元の決まり、sim は削除した記事に似ている
       if(PiyoNewsIdentity.pending(n))return {by:'wait',why:'AIの判定待ち'}; // 判定が済むまで出さない（元に戻すで出せる）
       const w=learnWhy(n);
       if(w)return {by:'learn',why:w};
@@ -1172,7 +1172,7 @@ window.PiyoSplash=(function(){
       $('feed').innerHTML=note+(list.length?`<div class="items">${list.map(it=>{
         const h=hideInfo(it)||{};
         return `<article class="item trash-item">
-<div class="row"><span class="tag ${esc(it.cat)}">${esc(CATS[it.cat]||it.cat)}</span><span class="dt" style="font-family:var(--f-mono)">${esc(it.date.replaceAll('-','.'))} ${wd(it.date)}</span><span class="why ${h.by==='ai'||h.by==='learn'||h.by==='wait'?'ai':''}">${h.by==='ai'?(h.src?'掲載元の決まりで隠した':h.k==='ついで'?'ぴよりんが主な話題でない':h.k==='迷う'?'AIが決めきれず隠した':'AIが関係なしと判定'):h.by==='wait'?'AIの判定待ち':h.by==='learn'?'削除から学んで隠した':'手動で削除'}</span></div>
+<div class="row"><span class="tag ${esc(it.cat)}">${esc(CATS[it.cat]||it.cat)}</span><span class="dt" style="font-family:var(--f-mono)">${esc(it.date.replaceAll('-','.'))} ${wd(it.date)}</span><span class="why ${h.by==='ai'||h.by==='learn'||h.by==='wait'?'ai':''}">${h.by==='ai'?(h.src?'掲載元の決まりで隠した':h.sim?'削除から学んで隠した':h.k==='ついで'?'ぴよりんが主な話題でない':h.k==='迷う'?'AIが決めきれず隠した':'AIが関係なしと判定'):h.by==='wait'?'AIの判定待ち':h.by==='learn'?'削除から学んで隠した':'手動で削除'}</span></div>
 <h3><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener" data-news="${esc(it.id)}">${esc(it.title)}</a></h3>
 <div class="row"><span class="src">${esc(it.source)}</span>${(h.by==='ai'||h.by==='learn')&&h.why?`<span>${esc(h.why)}</span>`:''}<button type="button" class="restore-btn" data-restore="${esc(it.id)}">元に戻す</button></div>
 </article>`}).join('')}</div>`:'<p class="empty">削除した記事はありません。</p>');

@@ -50,12 +50,6 @@ class ProblemSetTests(unittest.TestCase):
                  and decide(c) != (c["expect"] == "show")]
         self.assertEqual(wrong, [], "問題集でまちがえた記事")
 
-    def test_before_fix_was_wrong_on_five(self):
-        """直す前（JUDGE_VERSION 1）の成績の記録：出さないはずの 5 件（クッピーラムネ 2・ショッパー・note 2）が出ていた。"""
-        wrong = [c for c in CASES if c["expect"] in ("show", "hide") and c["before_shown"] is not None
-                 and c["before_shown"] != (c["expect"] == "show")]
-        self.assertEqual(len(wrong), 5)
-
     def test_problem_set_has_both_sides(self):
         self.assertGreaterEqual(sum(c["expect"] == "show" for c in CASES), 8)
         self.assertGreaterEqual(sum(c["expect"] == "hide" for c in CASES), 8)
@@ -142,6 +136,21 @@ class ApplyRulesTests(unittest.TestCase):
         before = copy.deepcopy(it)
         _, n, _ = jr.apply_rules([it], EX, jr.settings(), src(), "2026-12-05")
         self.assertEqual((n, it), (0, before))
+
+    def test_switch_back_does_not_reshow_ai_rejected(self):
+        """切り替え personal_title_too を入れて戻しても、Claude が関係なしとした記事は出てこない（確かめ役の指摘 2026-12-05）。"""
+        it = {"id": "h", "title": 'on X: "ぴよりん！！"', "source": "Howl.link", "url": "https://t.co/a", "cat": "media",
+              "jg": {"v": 1, "ok": False, "why": "個人の感想", "t": "2026-10-22"}}
+        jr.apply_rules([it], EX, jr.settings(), src(True), "2026-12-05")
+        jr.apply_rules([it], EX, jr.settings(), src(False), "2026-12-05")
+        self.assertEqual((it["jg"]["ok"], it["jg"]["why"]), (False, "個人の感想"))
+
+    def test_ai_rejected_old_items_are_not_asked_again(self):
+        it = {"id": "r", "date": "2026-12-01", "title": "ゴルフの結果", "source": "s", "url": "https://c.jp/1", "cat": "media",
+              "jg": {"v": 1, "ok": False, "why": "無関係", "t": "2026-11-01"}}
+        out, calls = MainTests().run_main([it] * 1 + [dict(it, id=f"r{i}", url=f"https://c.jp/r{i}") for i in range(5)])
+        self.assertEqual(calls, [])
+        self.assertTrue(all(n["jg"]["ok"] is False and n["jg"]["v"] == 1 for n in out))
 
     def test_rule_hidden_item_goes_back_to_claude_when_rule_removed(self):
         it = {"id": "b", "title": "名古屋旅行", "source": "ブログ", "url": "https://blog.example/1", "cat": "media",

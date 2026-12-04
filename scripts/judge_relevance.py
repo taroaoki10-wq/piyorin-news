@@ -317,8 +317,8 @@ def apply_rules(news: list[dict], ex: dict, cfg: dict, src: dict, today: str) ->
             rest.append(it)
             continue
         ok, why, k, by = r
-        if ok and jg and jg.get("ok") is False and jg.get("by") not in ("rule", "source"):
-            continue  # Claude が前に関係なしとした記事は、題の決まりで出し直さない
+        if jg and jg.get("ok") is False and jg.get("by") not in ("rule", "source"):
+            continue  # Claude が前に関係なしとした記事は、決まりで上書きしない（題の決まりで出し直さない・切り替えを戻しても出てこない）
         if jg and jg.get("ok") is True and ok:
             continue  # もう出している記事は書きかえない（差分を小さく）
         if jg and jg.get("ok") == ok and jg.get("by") == by and jg.get("why") == why:
@@ -359,8 +359,10 @@ def main() -> int:
     msg = [f"決まりで {ruled} 件を書きかえ（出さない {flagged} 件）"]
 
     # 2) 決まりで決まらない記事のうち、まだ今の基準で Claude に聞いていない物（新しい順。上限は Claude に聞く分だけ）
+    # Claude が前の基準で「関係なし」とした記事は聞き直さない（基準はきつくなる向きにしか変えていないので、答えは変わらない。回数を減らす）
     todo = [n for n in rest
-            if rejudge or not isinstance(n.get("jg"), dict) or n["jg"].get("v", 0) < JUDGE_VERSION][:MAX_PER_RUN]
+            if rejudge or not isinstance(n.get("jg"), dict)
+            or (n["jg"].get("v", 0) < JUDGE_VERSION and n["jg"].get("ok") is not False)][:MAX_PER_RUN]
     if sig:  # 削除の例が変わったら、最近 Claude が「関係あり」とした記事を、上限つきでもう一度判定する
         since = (now - timedelta(days=LEARN_DAYS)).strftime("%Y-%m-%d")
         seen = {id(n) for n in todo}
@@ -386,7 +388,7 @@ def main() -> int:
                        f"（いちばん古いもので {oldest_h:.1f} 時間）")
             ask = []
     elif ask:
-        msg.append(f"迷う記事 {len(ask)} 件は、Claude を使わない設定のため、判定が済むまで画面には出さない")
+        msg.append(f"迷う記事 {len(ask)} 件は、Claude を使わない設定のため判定しない（判定がまだの記事は画面に出さない。前の判定がある記事はそのまま）")
         ask = []
 
     t0 = time.time()
