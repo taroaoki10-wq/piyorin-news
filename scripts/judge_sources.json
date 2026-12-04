@@ -1,0 +1,30 @@
+{
+ "_説明": [
+  "掲載元（サイト）の決まり。scripts/judge_relevance.py が、Claude に聞く前に、公式でない全部の記事にかける（料金 0）。",
+  "ここで隠した記事は、画面の「削除済み」に理由つきで出て、「元に戻す」で一覧に戻せる。公式の記事（ぴよりん公式サイト・公式 X）にはかからない。",
+  "当て方：host は記事の URL のホスト名の終わりが一致すれば当たる（例 \"note.com\" は note.com と www.note.com に当たる）。source は掲載元の名前がそのまま一致すれば当たる（Google ニュース経由の記事は URL が news.google.com なので、名前で当てる）。",
+  "hide：題に「ぴよりん」があっても隠す掲載元。why は削除済みに出る理由。",
+  "personal：個人のブログ・SNS の投稿。題に「ぴよりん」が無ければ隠す。",
+  "personal_title_too：true にすると、題に「ぴよりん」がある個人のブログ・SNS も隠す（false なら出す）。",
+  "読み込みに失敗したときは、決まり無しとして動く（一覧が空にはならない）。"
+ ],
+ "hide": [],
+ "personal": [
+  {"host": "note.com", "why": "個人のブログ（note）"},
+  {"host": "ameblo.jp", "why": "個人のブログ（アメーバブログ）"},
+  {"host": "hatenablog.com", "why": "個人のブログ（はてな）"},
+  {"host": "hatenablog.jp", "why": "個人のブログ（はてな）"},
+  {"host": "hateblo.jp", "why": "個人のブログ（はてな）"},
+  {"host": "hatenadiary.jp", "why": "個人のブログ（はてな）"},
+  {"host": "blog.livedoor.jp", "why": "個人のブログ（livedoor）"},
+  {"host": "blog.fc2.com", "why": "個人のブログ（FC2）"},
+  {"host": "blog.jp", "why": "個人のブログ（ライブドアブログ）"},
+  {"host": "x.com", "why": "SNS の個人の投稿（X）"},
+  {"host": "twitter.com", "why": "SNS の個人の投稿（X）"},
+  {"host": "t.co", "why": "SNS の個人の投稿（X）"},
+  {"host": "instagram.com", "why": "SNS の個人の投稿（Instagram）"},
+  {"source": "Howl.link", "why": "SNS の個人の投稿（X）"},
+  {"source": "note", "why": "個人のブログ（note）"}
+ ],
+ "personal_title_too": false
+}

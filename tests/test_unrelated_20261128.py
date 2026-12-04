@@ -88,7 +88,7 @@ class WaitMarkTest(unittest.TestCase):
             with mock.patch.object(judge_relevance, "NEWS_FILE", nf), \
                     mock.patch.object(judge_relevance, "LEARN_FILE", Path(td) / "learn.json"), \
                     mock.patch.object(judge_relevance.claude_call, "api_key", return_value="cli"), \
-                    mock.patch.object(judge_relevance, "judge_batch", return_value=({0: (False, "無関係")}, {})):
+                    mock.patch.object(judge_relevance, "judge_batch", return_value=({0: ("無関係", "無関係")}, {})):
                 judge_relevance.main()
             out = json.loads(nf.read_text(encoding="utf-8"))
         self.assertIs(out[0]["jg"]["ok"], False)

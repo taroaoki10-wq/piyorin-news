@@ -63,9 +63,9 @@ class Haiku55Tests(unittest.TestCase):
         self.assertEqual(sent["max_tokens"], 600 + 350)
         self.assertEqual(found, {0: []})
         sent, (judged, _), _ = self.call(lambda: judge_relevance.judge_batch([{"title": "ぴよりんの新作"}], "fake-test-key"),
-                                         answer("save_judgments", {"judgments": [{"n": 0, "ok": True, "why": "ぴよりんの記事"}]}))
+                                         answer("save_judgments", {"judgments": [{"n": 0, "k": "本題", "why": "ぴよりんの記事"}]}))
         self.assertEqual(sent["max_tokens"], 400 + 120)
-        self.assertEqual(judged, {0: (True, "ぴよりんの記事")})
+        self.assertEqual(judged, {0: ("本題", "ぴよりんの記事")})
 
     def test_stopped_answers_are_logged_and_give_nothing(self):
         refused = {"content": [], "stop_reason": "refusal", "usage": {}}

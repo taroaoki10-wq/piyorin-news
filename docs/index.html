@@ -10,7 +10,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="ぴよりん">
-<meta name="piyo-ver" content="2026.12.05-2">
+<meta name="piyo-ver" content="2026.12.05-3">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="favicon.png?v=2">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
@@ -1136,7 +1136,7 @@ window.PiyoSplash=(function(){
       const d=PiyoNewsIdentity.deletion(n,dels);
       if(d)return d.on?{by:'user'}:null;
       const j=n.jg;
-      if(j&&j.ok===false&&n.cat!=='official')return {by:'ai',why:String(j.why||'')}; // 公式の記事は判定の対象外
+      if(j&&j.ok===false&&n.cat!=='official')return {by:'ai',why:String(j.why||''),k:String(j.k||''),src:j.by==='source'}; // 公式の記事は判定の対象外。k は段（本題・ついで・無関係・迷う。2026-12-05）、src は掲載元の決まり
       if(PiyoNewsIdentity.pending(n))return {by:'wait',why:'AIの判定待ち'}; // 判定が済むまで出さない（元に戻すで出せる）
       const w=learnWhy(n);
       if(w)return {by:'learn',why:w};
@@ -1168,11 +1168,11 @@ window.PiyoSplash=(function(){
     }
     function renderTrash(list){
       $('hero').hidden=true;$('hero').innerHTML='';
-      const note='<p class="trash-note">「ぴよりんと関係なさそう」とAIが判定した記事と、手動で削除した記事と、前の削除から学んで隠した記事と、題に「ぴよりん」が無くAIの判定を待っている記事です。タイトルを押すと読めます。元に戻すと「関係ある記事」として覚えます。</p>';
+      const note='<p class="trash-note">ぴよりんが主な話題でないとAIが判定した記事（決めきれない記事も）と、個人のブログ・SNS など掲載元の決まりで隠した記事と、手動で削除した記事と、前の削除から学んで隠した記事と、題に「ぴよりん」が無くAIの判定を待っている記事です。タイトルを押すと読めます。元に戻すと「関係ある記事」として覚えます。</p>';
       $('feed').innerHTML=note+(list.length?`<div class="items">${list.map(it=>{
         const h=hideInfo(it)||{};
         return `<article class="item trash-item">
-<div class="row"><span class="tag ${esc(it.cat)}">${esc(CATS[it.cat]||it.cat)}</span><span class="dt" style="font-family:var(--f-mono)">${esc(it.date.replaceAll('-','.'))} ${wd(it.date)}</span><span class="why ${h.by==='ai'||h.by==='learn'||h.by==='wait'?'ai':''}">${h.by==='ai'?'AIが関係なしと判定':h.by==='wait'?'AIの判定待ち':h.by==='learn'?'削除から学んで隠した':'手動で削除'}</span></div>
+<div class="row"><span class="tag ${esc(it.cat)}">${esc(CATS[it.cat]||it.cat)}</span><span class="dt" style="font-family:var(--f-mono)">${esc(it.date.replaceAll('-','.'))} ${wd(it.date)}</span><span class="why ${h.by==='ai'||h.by==='learn'||h.by==='wait'?'ai':''}">${h.by==='ai'?(h.src?'掲載元の決まりで隠した':h.k==='ついで'?'ぴよりんが主な話題でない':h.k==='迷う'?'AIが決めきれず隠した':'AIが関係なしと判定'):h.by==='wait'?'AIの判定待ち':h.by==='learn'?'削除から学んで隠した':'手動で削除'}</span></div>
 <h3><a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener" data-news="${esc(it.id)}">${esc(it.title)}</a></h3>
 <div class="row"><span class="src">${esc(it.source)}</span>${(h.by==='ai'||h.by==='learn')&&h.why?`<span>${esc(h.why)}</span>`:''}<button type="button" class="restore-btn" data-restore="${esc(it.id)}">元に戻す</button></div>
 </article>`}).join('')}</div>`:'<p class="empty">削除した記事はありません。</p>');
@@ -1683,7 +1683,7 @@ window.PiyoSplash=(function(){
   });
 
   // ---------- 設定の画面（右上の歯車。ぴよと話す準備・指摘・infobase・同期・更新ボタン・版） ----------
-  const PN_VERSION='2026.12.05-2（注目の記事と購入記録の札を、はさみで切ったような枠とかすれの柄に・黄色を少し淡く・札の角を少し角ばらせる・スマホの近日の予定の札も切り口に・丸いボタンと入力欄を少し角のある形にそろえる・新しい版を自分で取りに行く・オープニング画面をなめらかに・ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・記事のリーダーに要点と公式の発表・判定待ちの記事を出さない・購入記録の金額の欄・前に入れた値段を覚える・購入記録の買った物の一覧と合計・同じ買い物をまとめる・購入記録を端末どうしで同期・公式 X の新作の絵・公式 X の新作を拾う・削除から学ぶ・天気を Mac の infobase から読む・ほかの町の天気・3時間ごとの天気・図の切り替え・Mac をすこし待つ・天気の待ち表示・関係するメモだけ渡す・購入記録を踏まえた答え）';
+  const PN_VERSION='2026.12.05-3（ぴよりんが主な話題の記事だけを一覧に出す・削除済みに隠した理由を段ごとに出す・注目の記事と購入記録の札を、はさみで切ったような枠とかすれの柄に・黄色を少し淡く・札の角を少し角ばらせる・スマホの近日の予定の札も切り口に・丸いボタンと入力欄を少し角のある形にそろえる・新しい版を自分で取りに行く・オープニング画面をなめらかに・ぴよりんニュースモデル・ちがうよを Mac のぴよに送る・記事のリーダーに要点と公式の発表・判定待ちの記事を出さない・購入記録の金額の欄・前に入れた値段を覚える・購入記録の買った物の一覧と合計・同じ買い物をまとめる・購入記録を端末どうしで同期・公式 X の新作の絵・公式 X の新作を拾う・削除から学ぶ・天気を Mac の infobase から読む・ほかの町の天気・3時間ごとの天気・図の切り替え・Mac をすこし待つ・天気の待ち表示・関係するメモだけ渡す・購入記録を踏まえた答え）';
   {
     const panel=$('set-panel'),scrim=$('set-scrim');let back=null;
     const openSet=()=>{back=document.activeElement;$('set-ver').textContent=PN_VERSION;$('set-data').textContent=state.updatedAt?new Date(state.updatedAt).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'—';

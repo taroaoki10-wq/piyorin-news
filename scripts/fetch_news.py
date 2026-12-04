@@ -29,7 +29,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import parse_qs, quote, urlencode, urljoin, urlparse
+from urllib.parse import parse_qs, parse_qsl, quote, urlencode, urljoin, urlparse
 from news_store import X_STATUS, page_html, read_news, request_url, write_news, x_posted, x_title, x_text
 
 JST = timezone(timedelta(hours=9))
@@ -167,7 +167,19 @@ def article_key(url: str) -> str:
         "www.fashion-press.net": r"/news/(?:gallery/)?(\d+)(?:/\d+)?/?",
     }
     m = re.fullmatch(patterns.get(host, r"(?!)"), p.path)
-    return host + ":" + m.group(1) if m else url
+    return host + ":" + m.group(1) if m else canon_url(url)
+
+
+# 比べるときだけ外す引数（言語の切りかえ・追跡用）。記事の番号を引数に持つサイトがあるので、引数を全部は外さない。
+# 保存する url（＝記事 ID の元）は変えない（2026-12-05：note の記事が ?hl=en つきで別の記事として入っていた）。
+DROP_PARAM = re.compile(r"^(?:hl|gl|ceid|lang|utm_[a-z_]+|fbclid|gclid|igshid|mc_cid|mc_eid|ref_src|ref_url)$", re.I)
+
+
+def canon_url(url: str) -> str:
+    """同じ記事の写し（言語ちがい・追跡用の引数つき）を同じ鍵にする。"""
+    p = urlparse(url)
+    q = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if not DROP_PARAM.match(k)]
+    return p._replace(query=urlencode(q), fragment="").geturl()
 
 
 def article_keys(item: dict) -> set[str]:
@@ -195,14 +207,15 @@ def absorb(first: dict, other: dict) -> None:
     aliases.discard(first["id"])
     if aliases:
         first["merged_ids"] = sorted(aliases)
-    seen = {first["url"]} | {r["url"] for r in first.get("related", [])}
+    seen = {canon_url(first["url"])} | {canon_url(r["url"]) for r in first.get("related", [])}
     links = [other] + other.get("related", [])
     direct = direct_sources(first, links)
     for r in links:
         # 同じ媒体の元記事があるときは、Googleニュース経由の同じ記事を「ほか◯件」に足さない
-        if r["url"] not in seen and not (is_relay(r["url"]) and r["source"] in direct):
+        # 言語ちがい・追跡用の引数だけがちがう写しも足さない（canon_url）
+        if canon_url(r["url"]) not in seen and not (is_relay(r["url"]) and r["source"] in direct):
             first.setdefault("related", []).append({"source": r["source"], "url": r["url"]})
-            seen.add(r["url"])
+            seen.add(canon_url(r["url"]))
     # 公式の記事は関連判定の対象外なので、まとめた記事の判定で隠さない
     if "jg" not in first and "jg" in other and first.get("cat") != "official":
         first["jg"] = copy.deepcopy(other["jg"])
@@ -507,6 +520,7 @@ def dedupe(existing: list[dict]) -> list[dict]:
         # 元からある通常記事を優先。同一URLの見出し違いは長い見出しを残す。
         group.sort(key=lambda n: (order.get(n["cat"], 9),
                    bool(re.search(r"/(?:image_detail|photo|comment)/", n["url"])),
+                   canon_url(n["url"]) != n["url"],  # 言語ちがい・追跡用の引数つきの写しより、元の URL の記事を残す
                    n["date"], -len(n["title"])))
         first = group[0]
         if truncated(first["title"]):

@@ -1,0 +1,343 @@
+{
+ "_説明": [
+  "関連判定の問題集（2026-12-05）。表の 11 件（一覧に出ていた題にぴよりんが無い記事）と、関係ある記事・関係ない記事の見本。",
+  "expect：show＝出す／hide＝出さない／unscored＝本人に確かめる（ゴジラ時報・アスティ静岡 3 件・合併 2 件。答えが決まったら書きかえる）。",
+  "ai は、新しい指示（JUDGE_VERSION 2）で本物の定額の Claude に 2 回かけた答えの記録。tests/test_judge_20261205.py は Claude を呼ばずに、決まり＋この記録で採点する。",
+  "before_shown は直す前（JUDGE_VERSION 1）に一覧に出ていたか。指示を変えたら、ai をかけ直して記録しなおす。"
+ ],
+ "cases": [
+  {
+   "title": "制服姿の「クッピーラムネ」1日乗車券に 名古屋市交通局が販売",
+   "source": "毎日新聞デジタル",
+   "url": "https://mainichi.jp/articles/20261203/k00/00m/310/063000c",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": true,
+   "ai": {
+    "k": "ついで",
+    "why": "クッピーラムネ乗車券が中心。ぴよりんは前の企画として触れるだけ"
+   }
+  },
+  {
+   "title": "「クッピーラムネ」一日乗車券に 名古屋市交通局 ／愛知",
+   "source": "毎日新聞",
+   "url": "https://mainichi.jp/articles/20261203/ddl/k23/040/087000c",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": true,
+   "ai": {
+    "k": "ついで",
+    "why": "クッピーラムネ乗車券が中心。ぴよりんは前作として言及のみ"
+   }
+  },
+  {
+   "title": "4周年ビジュアルをあしらったショッパーとカプセルトイ企画の景品の一部",
+   "source": "名駅経済新聞",
+   "url": "https://meieki.keizai.biz/photoflash/6605/",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": true,
+   "ai": {
+    "k": "迷う",
+    "why": "名鉄商店の4周年企画。ぴよりんへの言及が題と説明に見当たらない"
+   }
+  },
+  {
+   "title": "JR東海リテイリング・プラスとジェイアール東海フードサービスが合併へ",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/ce367b7c1e9a9057d70dabadc1b42b3c2ec2b746",
+   "cat": "media",
+   "expect": "unscored",
+   "before_shown": true,
+   "ai": {
+    "k": "ついで",
+    "why": "合併が中心。ぴよりんは販売方針の一部として出てくるだけ"
+   }
+  },
+  {
+   "title": "JR東海リテイリング・プラスとフードサービス、2027年4月に合併予定",
+   "source": "news.dellows.jp",
+   "url": "https://news.dellows.jp/1272482/",
+   "cat": "media",
+   "expect": "unscored",
+   "before_shown": true,
+   "ai": {
+    "k": "ついで",
+    "why": "合併が中心。ぴよりん関連は一部の説明にとどまる"
+   }
+  },
+  {
+   "title": "黄金の怪獣が頭上に迫る3つの時報演出！スカイメディア金山 映画『ゴジラ-0.0』特別タイアップ放映",
+   "source": "dtimes",
+   "url": "https://dtimes.jp/post-1452738/",
+   "cat": "media",
+   "expect": "unscored",
+   "before_shown": true,
+   "ai": {
+    "k": "迷う",
+    "why": "ゴジラ映画のタイアップが中心。ぴよりんゴジラは3演出の1つ"
+   }
+  },
+  {
+   "title": "アスティ静岡35周年記念",
+   "source": "news.3rd-in",
+   "url": "https://news.3rd-in.co.jp/article/f4ac6a8a-d339-11f1-8448-9ca3ba09c411",
+   "cat": "media",
+   "expect": "unscored",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "静岡みかんぴよりんおでかけセットの販売企画が中心"
+   }
+  },
+  {
+   "title": "アスティ静岡35周年セール",
+   "source": "news.3rd-in",
+   "url": "https://news.3rd-in.co.jp/article/6afabdde-d33c-11f1-a10e-9ca3ba09c411",
+   "cat": "media",
+   "expect": "unscored",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "特製ぴよりんおでかけセットの2日間限定販売が中心"
+   }
+  },
+  {
+   "title": "アスティ静岡開業35周年&リニューアルオープン記念特別販売",
+   "source": "産経ニュース",
+   "url": "https://www.sankei.com/pressrelease/prtimes/DEP3UJRBYBNBPH4MQFR5NIASN4/",
+   "cat": "media",
+   "expect": "unscored",
+   "before_shown": true,
+   "ai": {
+    "k": "迷う",
+    "why": "開業35周年の特別販売。説明にぴよりんの記載がなく中心か不明"
+   }
+  },
+  {
+   "title": "26日にダブル世界戦",
+   "source": "名駅経済新聞",
+   "url": "https://meieki.keizai.biz/gpnews/1779309/",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": false,
+   "ai": {
+    "k": "無関係",
+    "why": "プロボクシングの世界戦の記事"
+   }
+  },
+  {
+   "title": "スパーンが優勝 男子ゴルフ",
+   "source": "名駅経済新聞",
+   "url": "https://meieki.keizai.biz/gpnews/1779257/",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": false,
+   "ai": {
+    "k": "無関係",
+    "why": "男子ゴルフの大会結果の記事"
+   }
+  },
+  {
+   "title": "「パスの軌道とかも分かるのがとても楽しかった」AIで変わる体育 ドローンで体育を“個別最適化”!高校生が挑む新しい授業【こどものミライ】",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/d3d82b870b68be34816b7fb3f7236549ece26b11",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": false,
+   "ai": {
+    "k": "無関係",
+    "why": "AIとドローンを使った体育の記事"
+   }
+  },
+  {
+   "title": "SCA「Best New Product Award 2026」受賞。お気に入りのレシピを再現できる次世代コーヒーマシン、Varia「ORBI PRO」を11月30日より国内予約販売開始",
+   "source": "名駅経済新聞",
+   "url": "https://meieki.keizai.biz/release/693386/",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": false,
+   "ai": {
+    "k": "無関係",
+    "why": "ぴよりんに触れないコーヒーマシンの記事"
+   }
+  },
+  {
+   "title": "最大400種類のパンが集結 名古屋に新スポット誕生 NY発やフランスの老舗など6ブランド",
+   "source": "shizuoka-life",
+   "url": "https://www.shizuoka-life.jp/post-15911/",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": false,
+   "ai": {
+    "k": "無関係",
+    "why": "名古屋駅のパン売場の記事で、ぴよりんの話題なし"
+   }
+  },
+  {
+   "title": "ドイツで北海道誘客セミナー",
+   "source": "名駅経済新聞",
+   "url": "https://meieki.keizai.biz/gpnews/1779297/",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": false,
+   "ai": {
+    "k": "無関係",
+    "why": "ドイツでの北海道誘客セミナーの記事"
+   }
+  },
+  {
+   "title": "JR名古屋駅などの『ぴよりん』3店舗がクリスマスムードに クリスマス限定の「クッキー缶」も登場",
+   "source": "産経ニュース",
+   "url": "https://www.sankei.com/article/20261122-ONL62TWZAZPTZP5C2QFF74XDXU/?outputType=theme_oriconnews",
+   "cat": "media",
+   "expect": "show",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "ぴよりん3店舗のクリスマス装飾とクッキー缶の記事"
+   }
+  },
+  {
+   "title": "ツリーを割ると「ぴよりん」がひょっこり！ クリスマス限定クッキーアソートが名駅「ぴよりんvillage」で販売（おとなの週末）",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.yahoo.co.jp/articles/60e15c8726d11a64149307d0cba27c401cefd2c3",
+   "cat": "media",
+   "expect": "show",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "ぴよりんvillage限定のクリスマスクッキー缶（コラボ商品）の記事"
+   }
+  },
+  {
+   "title": "ぴよりんvillage・ぴよりんshop・ぴよりんshopアトリエ店がクリスマス仕様でお出迎え！",
+   "source": "PR TIMES",
+   "url": "https://prtimes.jp/main/html/rd/p/000000267.000124425.html",
+   "cat": "media",
+   "expect": "show",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "ぴよりん3店舗のクリスマス仕様を伝える記事"
+   }
+  },
+  {
+   "title": "Yogibo、ぴよりん・イコちゃんのスクイーズを製作へ クラファンの返礼品として",
+   "source": "TRAICY（トライシー）",
+   "url": "https://www.traicy.com/posts/20261129389871/",
+   "cat": "media",
+   "expect": "show",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "ぴよりんのスクイーズ製作（グッズ・クラファン返礼品）の記事"
+   }
+  },
+  {
+   "title": "サンタ姿のぴよりんが可愛すぎる！Xmas限定プレートにいちごたっぷりパフェも12/1〜",
+   "source": "ライブドアニュース",
+   "url": "https://news.livedoor.com/article/detail/32932056/",
+   "cat": "media",
+   "expect": "show",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "ぴよりんvillageのクリスマスメニューとプレートの記事"
+   }
+  },
+  {
+   "title": "ぴよりん×ゴジラのコラボがかわいい！でも販売期間短すぎん？",
+   "source": "note",
+   "url": "https://note.com/fair_parrot3656/n/n1540a471bc68",
+   "cat": "media",
+   "expect": "show",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "ぴよりん×ゴジラのコラボ商品が中心。個人投稿だが話題はぴよりん"
+   }
+  },
+  {
+   "title": "名古屋名物「ぴよりん」クリスマス限定3種発売！サンタ・トナカイ・雪だるま各580円",
+   "source": "いこーよニュース",
+   "url": "https://report.iko-yo.net/articles/35974",
+   "cat": "media",
+   "expect": "show",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "クリスマス限定のぴよりん3種の販売を伝える記事"
+   }
+  },
+  {
+   "title": "【ぴよりん】JR名古屋駅などの『ぴよりん』3店舗がクリスマスムードに クリスマス限定の「クッキー缶」も登場（オリコン）",
+   "source": "ORICON NEWS",
+   "url": "https://www.oricon.co.jp/news/2494384/full/",
+   "cat": "media",
+   "expect": "show",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "ぴよりん3店舗のクリスマス装飾・クッキー缶の記事（オリコン版）"
+   }
+  },
+  {
+   "title": "母が買ってきた名古屋土産の「ぴよりん」を開けたら→「どうした？？」　“あと一歩”の中身に「惜しかった」「ほぼ成功です！」（1/3） | ライフスタイル ねとらぼ",
+   "source": "ねとらぼ",
+   "url": "https://nlab.itmedia.co.jp/cont/articles/4097060/",
+   "cat": "media",
+   "expect": "show",
+   "before_shown": true,
+   "ai": {
+    "k": "本題",
+    "why": "名古屋土産のぴよりんの状態が話題になった記事。ぴよりんが主題"
+   }
+  },
+  {
+   "title": "ウミネコもキーウィも鳥です。12/12,4/4 on X: \"ぴよりん！！！！！\"",
+   "source": "Howl.link",
+   "url": "https://t.co/2hWB41jEyi",
+   "cat": "media",
+   "expect": "unscored",
+   "before_shown": false,
+   "old_jg": {
+    "v": 1,
+    "ok": false,
+    "why": "個人の感想ツイート、ぴよりん商品情報なし",
+    "t": "2026-10-22"
+   },
+   "ai": null
+  },
+  {
+   "title": "おっさん、朝から悶絶する。",
+   "source": "note",
+   "url": "https://note.com/hei_project/n/n61181084fcbb",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": true,
+   "old_jg": {
+    "v": 1,
+    "ok": true,
+    "why": "ぴよりんVillageへの訪問体験とぴよりん商品購入に関する記事。ぴよりん本体の",
+    "t": "2026-10-16"
+   },
+   "ai": null
+  },
+  {
+   "title": "A middle-aged man, agonizing from the morning.",
+   "source": "note",
+   "url": "https://note.com/hei_project/n/n61181084fcbb?hl=en",
+   "cat": "media",
+   "expect": "hide",
+   "before_shown": true,
+   "old_jg": {
+    "v": 1,
+    "ok": true,
+    "why": "記事n=1の英語版。ぴよりんVillageとぴよりん商品に関する内容。",
+    "t": "2026-10-16"
+   },
+   "ai": null
+  }
+ ]
+}
