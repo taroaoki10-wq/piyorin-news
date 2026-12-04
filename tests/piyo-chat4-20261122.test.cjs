@@ -475,9 +475,9 @@ test('入力欄：写真のボタン（label と隠した file。capture なし�
 test('見た目：ボタンは 34px の丸・当たりは 44px 相当・見出し絵は高さ 56px の角丸。明るい・暗い画面の色は変数だけ',()=>{
   const css=html.slice(html.indexOf('<style>'),html.indexOf('</style>'));
   const rules=css.split('\n').filter(l=>/piyo-tool|piyo-photo-prev|piyo-ph\b|piyo-thumb/.test(l)).join('\n');
-  assert.match(rules,/\.piyo-tool\{[^}]*width:34px;height:34px[^}]*border-radius:50%/);
+  assert.match(rules,/\.piyo-tool\{[^}]*width:34px;height:34px[^}]*border-radius:6px/); // 2026-12-05 から少し角のある形（大きさは 34px のまま）
   assert.match(rules,/\.piyo-tool::after\{[^}]*inset:-5px/);
-  assert.match(rules,/\.piyo-photo-prev img\{[^}]*height:56px;[^}]*border-radius:12px/);
+  assert.match(rules,/\.piyo-photo-prev img\{[^}]*height:56px;[^}]*border-radius:8px/); // 2026-12-05 から角を 8px に
   assert.match(rules,/\.piyo-photo-prev button::after\{[^}]*inset:-11px/);
   assert.match(rules,/\.piyo-tool\[aria-pressed="true"\]\{[^}]*var\(--yolk\)/);
   assert.match(rules,/\.piyo-tool\[hidden\]\{display:none\}/);

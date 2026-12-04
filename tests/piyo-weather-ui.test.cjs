@@ -317,7 +317,7 @@ test('CSS：横スクロール・スナップ・漏れ止め・縦は邪魔し�
   for(const p of ['display:flex','overflow-x:auto','scroll-snap-type:x mandatory','scrollbar-width:none','-webkit-overflow-scrolling:touch','overscroll-behavior-x:contain','touch-action:pan-x pan-y'])assert.ok(pages.includes(p),p);
   assert.ok(html.includes('.piyo-wx-pages::-webkit-scrollbar{display:none}'));
   const page=rule('.piyo-wx-page');assert.ok(page.includes('flex:0 0 100%')&&page.includes('scroll-snap-align:start'));
-  const tab=rule('.piyo-wx-tab');assert.match(tab,/min-height:32px/);assert.match(tab,/min-width:32px/);assert.match(tab,/border-radius:99px/);
+  const tab=rule('.piyo-wx-tab');assert.match(tab,/min-height:32px/);assert.match(tab,/min-width:32px/);assert.match(tab,/border-radius:6px/); // 2026-12-05 から、はさみで切ったような枠になじむ少し角のある形
   assert.match(rule('.piyo-wx-tab.on'),/var\(--/);assert.ok(rule('.piyo-wx-hr').includes('flex'));
   assert.match(html,/\.piyo-wx-page \.piyo-wx\{[^}]*margin-top:0/);
 });

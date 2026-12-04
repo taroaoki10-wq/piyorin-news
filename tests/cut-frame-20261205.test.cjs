@@ -36,3 +36,9 @@ test('スマホの近日の予定の札も切り口と柄（PC はそのまま�
   assert.match(css,/@media \(max-width:620px\)\{#events \.ev,#events \.ev:last-child\{border:0;border-radius:0;background-image:var\(--cut-tex\)/);
   assert.ok(css.indexOf('#events .ev,#events .ev:last-child{border:0')>css.indexOf('.ev,.ev:last-child{flex:0 0 76%'),'スマホの元の札より後ろで効く');
 });
+test('丸いボタン・入力欄が残らない（押す物・札は 6px、面は 8px。点・線・アイコンの丸だけ残す）',()=>{
+  const left=[...css.matchAll(/([^{}]+)\{[^{}]*border-radius:(99px|999px|50%)/g)].map(m=>m[1].trim().split('\n').pop());
+  const ok=/\.yolk|\.stamp i|sync-dot|splash|ptr-ball|fresh-bar i|fresh-tag::before|\.bar\.thin|\.legend i|piyo-wx-bar|scrollbar/;
+  assert.deepEqual(left.filter(s=>!ok.test(s)),[]);
+  assert.match(css,/\.run-modal\{[^}]*border-radius:8px/);assert.match(css,/\.piyo-bar\{[^}]*border-radius:6px/);assert.match(css,/\.seg button\{[^}]*border-radius:6px/);
+});
