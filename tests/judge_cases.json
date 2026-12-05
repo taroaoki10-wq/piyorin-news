@@ -1,7 +1,7 @@
 {
  "_説明": [
   "関連判定の問題集（2026-12-05）。表の 11 件（一覧に出ていた題にぴよりんが無い記事）と、関係ある記事・関係ない記事の見本。",
-  "expect：show＝出す／hide＝出さない／unscored＝本人に確かめる（ゴジラ時報・アスティ静岡 3 件・合併 2 件。答えが決まったら書きかえる）。",
+  "expect：show＝出す／hide＝出さない／unscored＝決めていない。合併 2 件・ゴジラ時報・アスティ静岡（産経）は 2026-12-05 に本人が「隠したままでよい」と決めた。",
   "ai は、新しい指示（JUDGE_VERSION 2）で本物の定額の Claude に 2 回かけた答えの記録。tests/test_judge_20261205.py は Claude を呼ばずに、決まり＋この記録で採点する。",
   "before_shown は直す前（JUDGE_VERSION 1）に一覧に出ていたか。指示を変えたら、ai をかけ直して記録しなおす。"
  ],
@@ -47,7 +47,7 @@
    "source": "Yahoo!ニュース",
    "url": "https://news.yahoo.co.jp/articles/ce367b7c1e9a9057d70dabadc1b42b3c2ec2b746",
    "cat": "media",
-   "expect": "unscored",
+   "expect": "hide",
    "before_shown": true,
    "ai": {
     "k": "ついで",
@@ -59,7 +59,7 @@
    "source": "news.dellows.jp",
    "url": "https://news.dellows.jp/1272482/",
    "cat": "media",
-   "expect": "unscored",
+   "expect": "hide",
    "before_shown": true,
    "ai": {
     "k": "ついで",
@@ -71,7 +71,7 @@
    "source": "dtimes",
    "url": "https://dtimes.jp/post-1452738/",
    "cat": "media",
-   "expect": "unscored",
+   "expect": "hide",
    "before_shown": true,
    "ai": {
     "k": "迷う",
@@ -107,7 +107,7 @@
    "source": "産経ニュース",
    "url": "https://www.sankei.com/pressrelease/prtimes/DEP3UJRBYBNBPH4MQFR5NIASN4/",
    "cat": "media",
-   "expect": "unscored",
+   "expect": "hide",
    "before_shown": true,
    "ai": {
     "k": "迷う",
