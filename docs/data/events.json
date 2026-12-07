@@ -674,6 +674,17 @@
   "auto": true
  },
  {
+  "id": "auto-n2026120759d18856",
+  "title": "アトリエ店 営業時間延長・ぴよりんDX販売休止",
+  "start": "2026-12-19",
+  "end": "2026-12-25",
+  "place": "ぴよりんshopアトリエ店（JR勝川駅）",
+  "kind": "event",
+  "url": "https://x.com/piyorin_nagoya/status/2129769112230576419",
+  "src": "n20261207-59d18856",
+  "auto": true
+ },
+ {
   "id": "auto-officialp5673",
   "title": "dancyu祭2027 in 京都 ぴよりん おでかけセット販売（1月23日）",
   "start": "2027-01-23",
