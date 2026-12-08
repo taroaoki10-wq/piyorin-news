@@ -100,7 +100,14 @@
   "url": "https://news.livedoor.com/topics/detail/33003857/",
   "related": [],
   "dv": 3,
-  "jw": "2026-12-08T23:46:50+09:00"
+  "jg": {
+   "v": 2,
+   "ok": false,
+   "why": "丸亀製麺×鬼滅の刃の記事でぴよりんへの言及なし",
+   "t": "2026-12-09",
+   "k": "無関係",
+   "lv": "393a75ac55"
+  }
  },
  {
   "id": "n20261207-59d18856",
@@ -3595,6 +3602,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53S1RjYmFqTGp4djBxOWlOb0xQSjBvRG1lNklKd0xuM0V6Tl9McklNNHotZG5pUjRieE5QenRBbTRYNXRUTmlTSjlwWmIwb0EyQ25lVk04N3FkRDI1N21DdlgzXzlhZUpJbDVOaEhR?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PTGMzVzVWdmVIcGdRZnhxWVVkTDYxNjVRa0ZzSE8xRkRPWjh5Nkh0Y2xWbUxKa0RBZUowZEM4RGZCYWl2TEh5OEh6bE15SWxEa2pqV2hxNDdJV0NQZlFhcndENEZzQXk3SmxDR1BjalhNU21kNGVuVA?oc=5"
    }
   ],
   "merged_ids": [
