@@ -34,6 +34,42 @@
   ]
  },
  {
+  "id": "n20261208-1b562c31",
+  "date": "2026-12-08",
+  "cat": "media",
+  "title": "名古屋名物「ぴよりん」と『旅するマメしばシリーズ』のコラボ商品「プリントクッキー」「クリームサンド」「プリントショコラ",
+  "source": "ニコニコニュース",
+  "url": "https://news.nicovideo.jp/watch/nw20100980?news_ref=20_20",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-08",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261208-47aabde0",
+  "date": "2026-12-08",
+  "cat": "media",
+  "title": "ぴよりん (@nyanyunyochan) on X",
+  "source": "Howl.Link",
+  "url": "https://t.co/YOtRdfQTKL",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-08",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261207-59d18856",
   "date": "2026-12-07",
   "cat": "official",
@@ -11665,35 +11701,5 @@
   "merged_ids": [
    "n20250729-e71e11ef"
   ]
- },
- {
-  "id": "n20250715-aeb5bbbe",
-  "date": "2025-07-15",
-  "cat": "press",
-  "title": "「ぴよりんSTATION カフェジャンシアーヌ 」閉店・15年のご愛顧に感謝を込めて「ありがとうジャンシアーヌ Premiumぴよりん」販売!!",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000098.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんSTATION閉店と関連限定商品販売",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250710-abdbe902",
-  "date": "2025-07-10",
-  "cat": "press",
-  "title": "【福井県×ぴよりん】驚きのコラボが再び実現！進化した可愛さで「恐竜ぴよりん」第2弾登場！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000099.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "福井県とのぴよりんコラボ商品『恐竜ぴよりん』第2弾",
-   "t": "2026-10-15"
-  }
  }
 ]
