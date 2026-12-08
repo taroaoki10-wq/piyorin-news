@@ -641,6 +641,17 @@
   "auto": true
  },
  {
+  "id": "auto-n20261208bc5d5f64",
+  "title": "旅するマメしばシリーズ",
+  "start": "2026-12-12",
+  "end": "2026-12-12",
+  "place": "プリントショコラサンドクッキー",
+  "kind": "release",
+  "url": "https://prtimes.jp/main/html/rd/p/000000751.000026530.html",
+  "auto": true,
+  "src": "n20261208-bc5d5f64"
+ },
+ {
   "id": "auto-n20261126e4a3eafa",
   "title": "クリスマス限定 雪だるまぴよりん販売開始",
   "start": "2026-12-14",
