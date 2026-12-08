@@ -8,14 +8,14 @@ UID:auto-n20261208bc5d5f64@piyorin-news
 DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:旅するマメしばシリーズ
-LOCATION:プリントショコラサンドクッキー
+SUMMARY:ぴよりん×マメしば 3種 新発売
+LOCATION:東海エリアの高速道路SA・PA、各土産店舗など
 URL:https://prtimes.jp/main/html/rd/p/000000751.000026530.html
 DESCRIPTION:ぴよりんニュースより\nhttps://prtimes.jp/main/html/rd
  /p/000000751.000026530.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:旅するマメしばシリーズ
+DESCRIPTION:ぴよりん×マメしば 3種 新発売
 TRIGGER:PT540M
 END:VALARM
 END:VEVENT
