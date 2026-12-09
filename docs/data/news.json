@@ -1,5 +1,62 @@
 [
  {
+  "id": "n20261209-a918f38d",
+  "date": "2026-12-09",
+  "cat": "press",
+  "title": "ふわふわ、もこもこ！ぴよりんがそのままポーチになって新登場！",
+  "source": "PR TIMES",
+  "url": "https://prtimes.jp/main/html/rd/p/000000273.000124425.html",
+  "related": [
+   {
+    "source": "Koubo",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yYVFHMVFLWG5JWEhOOW40SmJQcEJCeEhWRjJaVVZwV3NnX0hvSi1ISTBpYkZSTi1XNENxYjh2V1dBWXpqMDEwa1pla1M2Y1FJQXVzYlFzOEk1X29Zd21FZA?oc=5"
+   },
+   {
+    "source": "Excite エキサイト",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84TVF3QXFGcHpkaDUwZ2lYU2ppQmlvVVhrY0tUZ2hJemtPRjFtSFhmN1VKaXJQaUJmTE9oTmVjbFBBazkyLURhZkJURkFrcEdwa1VOQTlaXzJZZHd4cHRNcGlBTEthbE1HY1NQOVZIOUwzMnU4d2c?oc=5"
+   },
+   {
+    "source": "アニメ！アニメ！",
+    "url": "https://animeanime.jp/release/prtimes/20261209/332899.html"
+   }
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-09",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261209-86268ca8",
+  "date": "2026-12-09",
+  "cat": "media",
+  "title": "ふわふわ、もこもこのひよこ姿！ぴよりん「ぴよりんふわもこポーチ（ぴよりん型）」",
+  "source": "Dtimes",
+  "url": "https://dtimes.jp/post-1494251/",
+  "related": [
+   {
+    "source": "dtimes",
+    "url": "https://dtimes.jp/post-1494251/"
+   }
+  ],
+  "merged_ids": [
+   "n20261209-892e5117"
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-09",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261208-bc5d5f64",
   "date": "2026-12-08",
   "cat": "press",
@@ -1060,6 +1117,24 @@
    "why": "題にぴよりん",
    "t": "2026-11-26",
    "by": "rule"
+  }
+ },
+ {
+  "id": "n20261209-b636207a",
+  "date": "2026-11-24",
+  "cat": "media",
+  "title": "ぴよりんとシェ・シバタのクリスマス限定クッキー缶、12月1日発売",
+  "source": "Dellows News",
+  "url": "https://news.dellows.jp/1312647/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-09",
+   "by": "rule",
+   "k": "本題"
   }
  },
  {
@@ -11664,51 +11739,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりん公式サイトのリニューアル",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250821-e16c585f",
-  "date": "2025-08-21",
-  "cat": "press",
-  "title": "【ぴよりん】が新幹線で岡山におでかけ！岡山の桃を使用した「桃太郎ぴよりん」を限定販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000107.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの地域限定コラボ商品",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250820-c11c75f8",
-  "date": "2025-08-20",
-  "cat": "press",
-  "title": "香り高いコーヒーの極上体験！「ドトールコーヒーぴよりん」超貴重な「3日間限定」販売！！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000108.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんとドトールのコラボ商品の限定販売企画",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250819-6375b5e5",
-  "date": "2025-08-19",
-  "cat": "press",
-  "title": "「ぴよりん」がブランケットになって登場！収納しても広げても「ぴよりん」な「ひんやりブランケット」発売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000105.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんグッズ（ひんやりブランケット）の発売情報",
    "t": "2026-10-15"
   }
  }

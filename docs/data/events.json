@@ -641,6 +641,28 @@
   "auto": true
  },
  {
+  "id": "auto-n20261209a918f38d",
+  "title": "ぴよりんふわもこポーチ 販売開始",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "place": "",
+  "kind": "release",
+  "url": "https://prtimes.jp/main/html/rd/p/000000273.000124425.html",
+  "src": "n20261209-a918f38d",
+  "auto": true
+ },
+ {
+  "id": "auto-n20261209a918f38d-2",
+  "title": "ぴよりんホリデーギフトセット 販売",
+  "start": "2026-12-11",
+  "end": "2026-12-22",
+  "place": "",
+  "kind": "sale",
+  "url": "https://prtimes.jp/main/html/rd/p/000000273.000124425.html",
+  "src": "n20261209-a918f38d",
+  "auto": true
+ },
+ {
   "id": "auto-n20261208bc5d5f64",
   "title": "ぴよりん×マメしば 3種 新発売",
   "start": "2026-12-12",
