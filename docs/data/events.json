@@ -652,17 +652,6 @@
   "auto": true
  },
  {
-  "id": "auto-n202612105a89227b",
-  "title": "ぴよりんMARKET(ECサイト)限定で、",
-  "start": "2026-12-11",
-  "end": "2026-12-11",
-  "place": "ぴよりんMARKET",
-  "kind": "sale",
-  "url": "https://x.com/piyorin_nagoya/status/2130837493121704157",
-  "auto": true,
-  "src": "n20261210-5a89227b"
- },
- {
   "id": "auto-n20261209a918f38d-2",
   "title": "ぴよりんホリデーギフトセット 販売",
   "start": "2026-12-11",
@@ -671,6 +660,17 @@
   "kind": "sale",
   "url": "https://prtimes.jp/main/html/rd/p/000000273.000124425.html",
   "src": "n20261209-a918f38d",
+  "auto": true
+ },
+ {
+  "id": "auto-n202612105a89227b",
+  "title": "ぴよりんふわもこポーチ入りホリデーギフトセット販売（ぴよりんMARKET）",
+  "start": "2026-12-11",
+  "end": "2026-12-22",
+  "place": "ぴよりんMARKET（ECサイト）",
+  "kind": "sale",
+  "url": "https://x.com/piyorin_nagoya/status/2130837493121704157",
+  "src": "n20261210-5a89227b",
   "auto": true
  },
  {
