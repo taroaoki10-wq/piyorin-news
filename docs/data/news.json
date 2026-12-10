@@ -1,5 +1,14 @@
 [
  {
+  "id": "n20261210-5a89227b",
+  "date": "2026-12-10",
+  "cat": "official",
+  "title": "ぴよりんMARKET(ECサイト)限定で、",
+  "source": "ぴよりん公式X",
+  "url": "https://x.com/piyorin_nagoya/status/2130837493121704157",
+  "related": []
+ },
+ {
   "id": "n20261209-a903255e",
   "date": "2026-12-09",
   "cat": "official",
@@ -1724,6 +1733,10 @@
    {
     "source": "オリコンニュース",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40MWxUbXVDVzJVY0UxN3dYMWNJSldHaDJEZkRTUGFxQ1ZCTVdZOEpkaVhSRWZLaTZSVFhrREZNY25feFJXUWdWNk1sUjZHYU5YY2w3a2JqS2tYQQ?oc=5"
+   },
+   {
+    "source": "オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yWmhzREtLckVXOGNKMW5iVHhUS0hPb2dkMXpxTDl0dDBzc1BvZmJfbXlWVzh2d0lzb3RNSXdwN0I4cnJldFRUVW03T3RyY2R1eV9ZOHRheDZFdw?oc=5"
    }
   ],
   "merged_ids": [
@@ -3062,6 +3075,10 @@
    {
     "source": "朝日新聞",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTk5JZW0weFItVUFTNHo2VUJ3R0VpN3NTY2k5VGgyUkhteEg5cmdfZ3loQW5kSS1TVmNMV3VyMm43UmZPTVhaRUJsa1RDSEU1TDJzVm9SalF5MXBwOWVsNGNJdlBuenNId3RtSmhtVEZ3MlZCZXdIbUh0MmNtS2NWbkJkZGVyUHZCLTJyWnRMVQ?oc=5"
+   },
+   {
+    "source": "朝日新聞",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY1Y0Q1ZCOHotTmZIaFVOZ3haYUNRazlSRXVEWmFvbVg3Sld0eklJa0pOTVdqRUc1emNJcUtmWDg4TDRacHUxZ0VLeF9vR1pKN0ZyczdBNjZOd0ZiSHNfWG9SNUI0VEZxbDd1bTdtSHZoakpQU1liY2FvWjVIMUE3cFJDcGZFN3lvMTcxU1hn?oc=5"
    }
   ],
   "jg": {
@@ -11762,21 +11779,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりんの季節限定商品（栗ぴよりん）",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250909-4926c168",
-  "date": "2025-09-09",
-  "cat": "press",
-  "title": "【ぴよりん】が埼玉県・川越におでかけ！まるひろ川越店「秋の全国うまいもの市」にて「ぴよりんおでかけセット」を実演販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000112.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんのイベント出店・販売",
    "t": "2026-10-15"
   }
  }
