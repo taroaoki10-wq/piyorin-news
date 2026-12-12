@@ -5747,6 +5747,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yQ251aGlxaUhKQ0tTUEdSWEJJbFNRYlRieXNVZ0wtNm82WlRfelN5LXh5NXpHb2hVNHUzYTBPd3lZamFVUkhqOTJIdVdTS1VUMFRCbEZkSVo1SnpyUXFrWXIxY0FFODQ?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNbTlvNGZxc1NqTnE0dTNuQkpFbE1wTXV4cnkyVXQzZ3NtVWFWdjNWUWp0X2JjV05IUE9rZ3RlSXZKWUxXSFk1T2VoMDNnTnVTd3B6dGNHWWJtanladWdiRFpJMWxnNHlMbGFVVngzTQ?oc=5"
    }
   ],
   "dv": 3,
@@ -11791,18 +11795,18 @@
   }
  },
  {
-  "id": "n20250927-1f146e4f",
+  "id": "n20250927-ab8ca95a",
   "date": "2025-09-27",
-  "cat": "press",
-  "title": "【花咲かタイムズ×ぴよりん】東海地方の人気テレビ番組と夢の共演！ららぽーと愛知東郷・ららぽーと安城でコラボぴよりんを限定販売！！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000121.000124425.html",
+  "cat": "media",
+  "title": "ひよこ型スイーツ「ぴよりん」の“型ぬき”ガトーショコラ ...",
+  "source": "FASHOIN PRESS",
+  "url": "https://www.fashion-press.net/news/127413",
   "related": [],
   "jg": {
    "v": 1,
    "ok": true,
-   "why": "テレビ番組とのコラボぴよりん限定販売",
-   "t": "2026-10-15"
+   "why": "ぴよりんを使ったガトーショコラの商品記事でぴよりん自体の話題",
+   "t": "2026-11-16"
   }
  }
 ]
