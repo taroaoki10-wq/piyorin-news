@@ -1,5 +1,23 @@
 [
  {
+  "id": "n20261212-b3fde46a",
+  "date": "2026-12-12",
+  "cat": "media",
+  "title": "アイシン＆ミツカン＆ぴよりんvillage【サバンナのわが社の星】",
+  "source": "Locipo(ロキポ)",
+  "url": "https://locipo.jp/creative/ff5301f5-18e0-4520-8439-a2348c0eac80",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-13",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261211-9c7643d0",
   "date": "2026-12-11",
   "cat": "official",
@@ -1794,6 +1812,10 @@
    {
     "source": "オリコンニュース",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yWmhzREtLckVXOGNKMW5iVHhUS0hPb2dkMXpxTDl0dDBzc1BvZmJfbXlWVzh2d0lzb3RNSXdwN0I4cnJldFRUVW03T3RyY2R1eV9ZOHRheDZFdw?oc=5"
+   },
+   {
+    "source": "オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KYURIWElVVXdCWlBQZDJCbmhlX0QyM2hPaWdSdmV2SzJtQzJxaHlkN3VmODFobEVoR2VpMVVpdXJaZUt1dmIxSmE1VVdIa3ROT0gyUXNYNGwzdw?oc=5"
    }
   ],
   "merged_ids": [
@@ -11794,21 +11816,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりんの新グッズ商品",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20250930-672561d7",
-  "date": "2025-09-30",
-  "cat": "press",
-  "title": "2026年 ぴよりんカレンダー『ぴよりんと名古屋さんぽ』ポストカード付き、10/1『ぴよりんMARKET』にて先行販売開始！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000113.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりンカレンダーとイベント販売",
    "t": "2026-10-15"
   }
  }
