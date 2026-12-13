@@ -24,7 +24,16 @@
   "title": "【名駅構内】ぴよりんがサンタクロースの姿に！ 「ぴよりん village」にクリスマス限定メニューが登場",
   "source": "マイナビウーマン",
   "url": "https://woman.mynavi.jp/article/261213-3_1160320-2/",
-  "related": [],
+  "related": [
+   {
+    "source": "モデルプレス",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9iaXh2a1lUS3NXUHYzc3dtQzQ0NFM2RWh4NmVJLTBXeXh4UXcycm5IZ05mYVFqdTF0R1FSb3EwVkFpaXc?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.livedoor.com/article/detail/33048892/"
+   }
+  ],
   "dv": 3,
   "jg": {
    "v": 2,
@@ -33,25 +42,11 @@
    "t": "2026-12-13",
    "by": "rule",
    "k": "本題"
-  }
- },
- {
-  "id": "n20261213-6ac4fb0d",
-  "date": "2026-12-13",
-  "cat": "media",
-  "title": "サンタクロースの姿になった「サンタぴよりん」も",
-  "source": "マイナビウーマン",
-  "url": "https://woman.mynavi.jp/article/261213-3_1160320-2/",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 2,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-13",
-   "by": "rule",
-   "k": "本題"
-  }
+  },
+  "merged_ids": [
+   "n20261213-6ac4fb0d",
+   "n20261213-7a5ae049"
+  ]
  },
  {
   "id": "n20261212-b3fde46a",
@@ -11831,6 +11826,21 @@
    "ok": true,
    "why": "ぴよりんの新商品（クッキー缶）の紹介",
    "t": "2026-10-22"
+  }
+ },
+ {
+  "id": "n20251014-6de82523",
+  "date": "2025-10-14",
+  "cat": "press",
+  "title": "【イッチー×ぴよりん】東海テレビ公式キャラクターとのコラボふたたび！「東海テレビ 1チャンまつり」にて、イッチー風ぴよりん＆オリジナルグッズを限定販売！",
+  "source": "PR TIMES",
+  "url": "https://prtimes.jp/main/html/rd/p/000000123.000124425.html",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "ぴよりんとキャラクターのコラボ企画・グッズ販売",
+   "t": "2026-10-15"
   }
  }
 ]
