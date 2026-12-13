@@ -32,6 +32,10 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.livedoor.com/article/detail/33048892/"
+   },
+   {
+    "source": "アメーバニュース",
+    "url": "https://news.ameba.jp/entry/20261213-61424590/"
    }
   ],
   "dv": 3,
@@ -45,7 +49,8 @@
   },
   "merged_ids": [
    "n20261213-6ac4fb0d",
-   "n20261213-7a5ae049"
+   "n20261213-7a5ae049",
+   "n20261213-f0bb7ebb"
   ]
  },
  {
