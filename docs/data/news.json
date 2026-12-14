@@ -118,10 +118,15 @@
    {
     "source": "ニコニコニュース",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2R0p2MzZwRXJzdDB3TnRVb2NFLUcxOUNaSmpIVzRlOGlyM0NSVFczdWlXMmxLZGpHY2FtamFpMUc3aXBsMTNqSE15eHdhZ2JCbFNkb3E2aElQb0hKY21faVljTWtUaFVL?oc=5"
+   },
+   {
+    "source": "産経ニュース",
+    "url": "https://www.sankei.com/pressrelease/prtimes/UMP22HKJ25ILNM77LGZJLRDZH4/"
    }
   ],
   "merged_ids": [
-   "n20261214-3a3e47d0"
+   "n20261214-3a3e47d0",
+   "n20261214-a7b5fba0"
   ],
   "dv": 3,
   "jg": {
