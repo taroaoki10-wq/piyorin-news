@@ -70,6 +70,16 @@
   "time": "10:00",
   "timed": false
  },
+ "auto-n20261214b29f6a91": {
+  "alarms": [
+   "eve",
+   "morning",
+   "none"
+  ],
+  "f": "auto-n20261214b29f6a91",
+  "time": "",
+  "timed": false
+ },
  "auto-officialp5661": {
   "alarms": [
    "eve",

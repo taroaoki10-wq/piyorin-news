@@ -729,6 +729,17 @@
   "auto": true
  },
  {
+  "id": "auto-n20261214b29f6a91",
+  "title": "絵本『ぴよりんとえがおのたまご』発売",
+  "start": "2026-12-24",
+  "end": "2026-12-24",
+  "place": "未来屋書店・ぴよりんvillage・ぴよりんshop アトリエ店",
+  "kind": "release",
+  "url": "https://prtimes.jp/main/html/rd/p/000000492.000035751.html",
+  "src": "n20261214-b29f6a91",
+  "auto": true
+ },
+ {
   "id": "auto-officialp5673",
   "title": "dancyu祭2027 in 京都 ぴよりん おでかけセット販売（1月23日）",
   "start": "2027-01-23",
