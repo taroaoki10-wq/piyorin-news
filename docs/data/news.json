@@ -1,5 +1,23 @@
 [
  {
+  "id": "n20261214-086622c9",
+  "date": "2026-12-14",
+  "cat": "media",
+  "title": "ぴよりん初のオリジナル絵本、12月24日発売へ",
+  "source": "Dellows News",
+  "url": "https://news.dellows.jp/1653177/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-14",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261213-385294ed",
   "date": "2026-12-13",
   "cat": "media",
@@ -52,6 +70,32 @@
    "n20261213-7a5ae049",
    "n20261213-f0bb7ebb"
   ]
+ },
+ {
+  "id": "n20261213-84c7da01",
+  "date": "2026-12-13",
+  "cat": "media",
+  "title": "【名古屋の新名物「ぴよりん」が待望の絵本化！】『ぴよりんとえがおのたまご』が12月24日（木）より未来屋書店および「ぴ",
+  "source": "アニメ！アニメ！",
+  "url": "https://animeanime.jp/release/prtimes/20261214/334086.html",
+  "related": [
+   {
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2R0p2MzZwRXJzdDB3TnRVb2NFLUcxOUNaSmpIVzRlOGlyM0NSVFczdWlXMmxLZGpHY2FtamFpMUc3aXBsMTNqSE15eHdhZ2JCbFNkb3E2aElQb0hKY21faVljTWtUaFVL?oc=5"
+   }
+  ],
+  "merged_ids": [
+   "n20261214-3a3e47d0"
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-14",
+   "by": "rule",
+   "k": "本題"
+  }
  },
  {
   "id": "n20261212-b3fde46a",
@@ -11824,36 +11868,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりんアトリエのハロウィン限定商品の紹介",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20251017-3acfe8d4",
-  "date": "2025-10-17",
-  "cat": "media",
-  "title": "ぴよりん「クッキー缶」に新作ハロウィン。見た目もかわいい7種入り、240箱限定",
-  "source": "トラベル Watch",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUajRhYW5ZcHJ3VlBsT1RWc3ZlTWRqeHZrZzBTSGc2VVF3MXotM2JLZEktT29UTkctdkFPYnRUUWdndnRnTVhocGN2emxFcnhJRjZLbkEzS3hyX2RKRHVFZVU5dkZaVGFx?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの新商品（クッキー缶）の紹介",
-   "t": "2026-10-22"
-  }
- },
- {
-  "id": "n20251014-6de82523",
-  "date": "2025-10-14",
-  "cat": "press",
-  "title": "【イッチー×ぴよりん】東海テレビ公式キャラクターとのコラボふたたび！「東海テレビ 1チャンまつり」にて、イッチー風ぴよりん＆オリジナルグッズを限定販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000123.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんとキャラクターのコラボ企画・グッズ販売",
    "t": "2026-10-15"
   }
  }
