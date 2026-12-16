@@ -54,7 +54,12 @@
   "title": "【名古屋の新名物「ぴよりん」が待望の絵本化！】『ぴよりんとえがおのたまご』が12月24日（木）より未来屋書店および「ぴよりんvillage」「ぴよりんshop アトリエ店」にて発売決定。",
   "source": "PR TIMES",
   "url": "https://prtimes.jp/main/html/rd/p/000000492.000035751.html",
-  "related": [],
+  "related": [
+   {
+    "source": "ぴよりん公式X",
+    "url": "https://x.com/piyorin_nagoya/status/2133109892978225625"
+   }
+  ],
   "dv": 3,
   "jg": {
    "v": 2,
@@ -63,7 +68,10 @@
    "t": "2026-12-14",
    "by": "rule",
    "k": "本題"
-  }
+  },
+  "merged_ids": [
+   "n20261216-74e19b0c"
+  ]
  },
  {
   "id": "n20261214-b635f6c8",
