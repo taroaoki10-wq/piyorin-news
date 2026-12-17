@@ -1,5 +1,14 @@
 [
  {
+  "id": "n20261217-e687128e",
+  "date": "2026-12-17",
+  "cat": "official",
+  "title": "🎄ぴよりんクリスマスケーキ受取場所について",
+  "source": "ぴよりん公式X",
+  "url": "https://x.com/piyorin_nagoya/status/2133488622141833477",
+  "related": []
+ },
+ {
   "id": "n20261217-c9f74f5d",
   "date": "2026-12-17",
   "cat": "media",
@@ -13,7 +22,14 @@
    }
   ],
   "dv": 3,
-  "jw": "2026-12-17T12:17:09+09:00"
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "ぴよりんとマメしばのコラボ土産の発売が中心の記事",
+   "t": "2026-12-17",
+   "k": "本題",
+   "lv": "393a75ac55"
+  }
  },
  {
   "id": "n20261216-e0cc6c00",
@@ -6384,6 +6400,10 @@
    {
     "source": "AERA dot. (アエラドット)",
     "url": "https://dot.asahi.com/articles/-/295698?page=1"
+   },
+   {
+    "source": "朝日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3ZjlNTGJMMVlrLXZFZVhMZ2JDdExhWk9TaG9PZmhGa0N0eTZXM1ZaOTJUbFN0UkdvSUxqMnZ1cjVRLXk0RkFOc3EtOHRYbzVlaW5TRmVTcE1HNEE?oc=5"
    }
   ],
   "dv": 3,
@@ -11894,21 +11914,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりんの限定コラボ商品販売",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20251112-6057106c",
-  "date": "2025-11-12",
-  "cat": "press",
-  "title": "イオンモール大高に【ぴよりん】がおでかけ！ぴよりんの世界を楽しめるパネル展、フォトスポットも！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000132.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんのイベント出店・パネル展",
    "t": "2026-10-15"
   }
  }
