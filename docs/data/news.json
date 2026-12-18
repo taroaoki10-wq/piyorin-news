@@ -38,9 +38,19 @@
   "title": "「ぴよりんあん巻き」発売2周年。豊橋産うずら卵の使用数が累計35万個に",
   "source": "PR TIMES",
   "url": "https://prtimes.jp/main/html/rd/p/000000316.000074986.html",
-  "related": [],
+  "related": [
+   {
+    "source": "毎日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsMVdsS2RUUUI1M1VlWnlrSHhUSTM2VFZSNzdCbTdsai1hOTJldXZod0tTNmxTNzZaZU1oZW50NlUwQXoydVdZaHJrM0ZSbDR5NTRnZjFGUnVvT1U0MzhtcFpNb2R6ZzBw?oc=5"
+   },
+   {
+    "source": "時事ドットコム",
+    "url": "https://www.jiji.com/jc/article?k=000000316.000074986&g=prt"
+   }
+  ],
   "merged_ids": [
-   "n20261216-77ac8a06"
+   "n20261216-77ac8a06",
+   "n20261218-8e6292e0"
   ],
   "dv": 3,
   "jg": {
