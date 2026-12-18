@@ -2374,6 +2374,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtczdnejdaN01zaXlnYnFGeDNlUTM4Nll0VTFxaF9pQWZDLWFKZ1o0WEc0V2Vibm1SLUc0S21UbGdWcmJvNzN1SzRicV9DeHg5dUpxdi1WMnc?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qbWRTeVBfNG5Ra0FvcFl6OE1UdEI2OG0zMTRlbEg3QUdPWmxDd3FWTm0wMXJNNjZUQVRYM0RfT3pYU2xBMFpGcjhDdUpvLWFTZTRBM2U3N2hkb1BCZDhBbXB3QQ?oc=5"
    }
   ],
   "merged_ids": [
@@ -2383,7 +2387,8 @@
    "n20261121-2bc1e77f",
    "n20261121-a58bd239",
    "n20261203-974d8ef6",
-   "n20261204-bfe65120"
+   "n20261204-bfe65120",
+   "n20261217-adf8086e"
   ],
   "dv": 3,
   "jg": {
@@ -2858,6 +2863,10 @@
    {
     "source": "北海道新聞デジタル",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb3NqQW5ybHVvbkc1LW5vQ1BfdmJlNkdrdTNselRZZVZ2OHo1Y0wzbXl2c3J4cnAzVy1WbjY0ZUp1UGFOOTloRVhyaU04ZmdBWjBBRWZ6d3J2YmxRZXlEYW5laW81emQ0aWhqank4WmZDRTY4bWFYT0I4MFNEVXRHY2t0cGpQWnJv?oc=5"
+   },
+   {
+    "source": "北海道新聞デジタル",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnEweVlCR29uNC1jdHlfM1ZUdm56aWZQY1dMYk9DQUhhWFAzRFd2TnpHV2JUWnhsREltOHVuZG9HMFVoR2p4Y2FscDU3ejhHLTQ0NjltQ1lhR1hfamJzUlZacHNsb3JYUGFJcHlnODhRRGRabjVDVnAwX0p4T3VUMW4xWXdNVmdo?oc=5"
    }
   ],
   "dv": 3,
@@ -9956,23 +9965,6 @@
   "dv": 3
  },
  {
-  "id": "n20260821-16ed5a01",
-  "date": "2026-08-21",
-  "cat": "media",
-  "title": "ぴよりん×バーミキュラ 初の「鍋ぴよりん」体験教室 名古屋市（2026年8月21日掲載）",
-  "source": "日テレNEWS NNN",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzlHTnFLNEw4ejc0R1FmTjFYOXdzUm9DNVFxXzEtTUN0TVlmeG5XTWZiczk2OE5xa0g5X18xQVdhVVpEWWx6X2NwMjdRNEhTdmN6X2czOG5UeXFpZVhQUnU3TTdTUWV2TWs5ZC0zSEdzMWxZUnBXTTVkVmtaQS1tWUVKYw?oc=5",
-  "related": [],
-  "jg": {
-   "v": 2,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-18",
-   "by": "rule",
-   "k": "本題"
-  }
- },
- {
   "id": "n20260818-406ed6b0",
   "date": "2026-08-18",
   "cat": "press",
@@ -11912,6 +11904,21 @@
    "ok": true,
    "why": "ぴよりんアトリエのクリスマス限定商品",
    "t": "2026-10-15"
+  }
+ },
+ {
+  "id": "n20251127-c3c2353b",
+  "date": "2025-11-27",
+  "cat": "media",
+  "title": "「ぴよりん」の累計販売数が500万ぴよ達成へ。特別仕様を3日間限定発売",
+  "source": "トラベル Watch",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QVjRPdEdsd1RDSzNUZ3hkdE44ek11aWN5ZzktSGhRSGpSYXduMmJfYllSd0lIRmV4NTcycXBhbmlFQ0FjNVg3U1VrQThsWlgzU2VKVkw3NWRVYlpaZnNPdGNUWDZEYkVP?oc=5",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "ぴよりんの販売数達成と特別仕様販売の企画",
+   "t": "2026-10-22"
   }
  },
  {
