@@ -9956,6 +9956,23 @@
   "dv": 3
  },
  {
+  "id": "n20260821-16ed5a01",
+  "date": "2026-08-21",
+  "cat": "media",
+  "title": "ぴよりん×バーミキュラ 初の「鍋ぴよりん」体験教室 名古屋市（2026年8月21日掲載）",
+  "source": "日テレNEWS NNN",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzlHTnFLNEw4ejc0R1FmTjFYOXdzUm9DNVFxXzEtTUN0TVlmeG5XTWZiczk2OE5xa0g5X18xQVdhVVpEWWx6X2NwMjdRNEhTdmN6X2czOG5UeXFpZVhQUnU3TTdTUWV2TWs5ZC0zSEdzMWxZUnBXTTVkVmtaQS1tWUVKYw?oc=5",
+  "related": [],
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-18",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20260818-406ed6b0",
   "date": "2026-08-18",
   "cat": "press",
@@ -10479,6 +10496,24 @@
    "ok": true,
    "why": "シェ・シバタとのコラボぴよりんクッキー",
    "t": "2026-10-15"
+  }
+ },
+ {
+  "id": "n20260703-78f035de",
+  "date": "2026-07-03",
+  "cat": "media",
+  "title": "「ぴよりん」が誕生15周年 直径13センチ、「ちょっと大きい」限定商品販売も",
+  "source": "名駅経済新聞",
+  "url": "https://meieki.keizai.biz/headline/3780/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-18",
+   "by": "rule",
+   "k": "本題"
   }
  },
  {
@@ -11891,36 +11926,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりん累計販売達成と感謝企画",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20251127-c3c2353b",
-  "date": "2025-11-27",
-  "cat": "media",
-  "title": "「ぴよりん」の累計販売数が500万ぴよ達成へ。特別仕様を3日間限定発売",
-  "source": "トラベル Watch",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QVjRPdEdsd1RDSzNUZ3hkdE44ek11aWN5ZzktSGhRSGpSYXduMmJfYllSd0lIRmV4NTcycXBhbmlFQ0FjNVg3U1VrQThsWlgzU2VKVkw3NWRVYlpaZnNPdGNUWDZEYkVP?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの販売数達成と特別仕様販売の企画",
-   "t": "2026-10-22"
-  }
- },
- {
-  "id": "n20251113-dbf674a0",
-  "date": "2025-11-13",
-  "cat": "press",
-  "title": "【ぴよりん】が岐阜県・中津川におでかけ！JR中津川駅にて「中津川栗きんとんぴよりん」を限定販売！初日のみ一部在来線で運搬！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000131.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの限定コラボ商品販売",
    "t": "2026-10-15"
   }
  }
