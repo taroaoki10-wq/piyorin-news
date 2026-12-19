@@ -58,6 +58,10 @@
    {
     "source": "朝日新聞デジタル",
     "url": "https://www.asahi.com/and/pressrelease/17145959"
+   },
+   {
+    "source": "CLASSY.[クラッシィ]",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0aTg4ZnRGVktFYWc3UGU0VGZjNHUyS0liUEVhajBXeW9DYmQ5R25KN2p6QVpKdUxoZHRYQlJZcjRRQXlDMW83WjFkNTEyZGFXcnU5TGpPbk4?oc=5"
    }
   ],
   "merged_ids": [
@@ -2085,12 +2089,17 @@
    {
     "source": "オリコンニュース",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KYURIWElVVXdCWlBQZDJCbmhlX0QyM2hPaWdSdmV2SzJtQzJxaHlkN3VmODFobEVoR2VpMVVpdXJaZUt1dmIxSmE1VVdIa3ROT0gyUXNYNGwzdw?oc=5"
+   },
+   {
+    "source": "nishispo.nishinippon",
+    "url": "https://nishispo.nishinippon.co.jp/article/1059480"
    }
   ],
   "merged_ids": [
    "n20261122-1d64d942",
    "n20261122-4bf9e5ed",
    "n20261122-5a77d7a0",
+   "n20261122-6a1f1ef4",
    "n20261122-7ec7aa9a"
   ],
   "dv": 3,
