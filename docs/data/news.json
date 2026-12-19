@@ -2175,10 +2175,15 @@
    {
     "source": "Mantan Web",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbzM2Y1pDTlFfb3dGVjMzVkloLXM5NTlLdTBxb2tlOGVQUF92SXFKOHVURHprOVgxWWdpMDh2c3cwVll2YzdwRVZtOFg1Yl9WRXhScUx1cERORGNOQ190MWJTdktOQUNFcXhpTW8ta3MwWHhwMFRJOWRrTm56Vy00TDF3NHJoSFhu?oc=5"
+   },
+   {
+    "source": "ストレートプレス",
+    "url": "https://straightpress.jp/company_news/detail?pr=000000267.000124425"
    }
   ],
   "merged_ids": [
    "n20261120-0821b830",
+   "n20261120-2a5bbe63",
    "n20261120-3d386534",
    "n20261120-b5f14b9d"
   ],
@@ -4157,6 +4162,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc0lJQ3lQbW1Gb3Nkc2JjTGt3M090MVV3cXRKcGJYNzN1akVwZEx5YVRmbmlvbm9RVlE1enEyaUNVU0QxV1YxWkJXLU8tZVdfeVVuNVJKWEJUYXM3R053ZEY2VkdNeTJET3NsVDNOZVJQRVZOVHQ2ZFZSaS1FdVRuVjk2Q2hFZUNZOHJSckNnSW81Y3NYcnl1XzhTbElQaS1ES09WTUhwM3ZzcXUzdDllbTlucTlENUtjNm5vMkg2TzYyVnp1eGpMSmNfcWtFMGc1eG1WZVBfcGFjVUVBdFN6Y3ZPT0M?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10SDVVcHdJYmVsNkczYWpIMUx2OFIxRWRXOW85V2JNd2kzRlluaUxOdmdfM3hfZ0pINGtkeE1TSzY3S3psLWdmUm9FeTB6MnpncjFnc2hHWFJrRGxoU0RsVGZLM002RTBrWnJFa2Y3RlJzUQ?oc=5"
    }
   ],
   "merged_ids": [
@@ -10000,23 +10009,6 @@
   "dv": 3
  },
  {
-  "id": "n20260821-16ed5a01",
-  "date": "2026-08-21",
-  "cat": "media",
-  "title": "ぴよりん×バーミキュラ 初の「鍋ぴよりん」体験教室 名古屋市（2026年8月21日掲載）",
-  "source": "日テレNEWS NNN",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzlHTnFLNEw4ejc0R1FmTjFYOXdzUm9DNVFxXzEtTUN0TVlmeG5XTWZiczk2OE5xa0g5X18xQVdhVVpEWWx6X2NwMjdRNEhTdmN6X2czOG5UeXFpZVhQUnU3TTdTUWV2TWs5ZC0zSEdzMWxZUnBXTTVkVmtaQS1tWUVKYw?oc=5",
-  "related": [],
-  "jg": {
-   "v": 2,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-19",
-   "by": "rule",
-   "k": "本題"
-  }
- },
- {
   "id": "n20260818-406ed6b0",
   "date": "2026-08-18",
   "cat": "press",
@@ -11955,6 +11947,21 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりんアトリエのクリスマス限定商品",
+   "t": "2026-10-15"
+  }
+ },
+ {
+  "id": "n20251127-54c54405",
+  "date": "2025-11-27",
+  "cat": "press",
+  "title": "累計販売数【500万ぴよ】達成間近！感謝の気持ちを込めた「500万ぴよ・ありがとうぴよりん」販売！",
+  "source": "PR TIMES",
+  "url": "https://prtimes.jp/main/html/rd/p/000000136.000124425.html",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "ぴよりん累計販売達成と感謝企画",
    "t": "2026-10-15"
   }
  },
