@@ -1,23 +1,5 @@
 [
  {
-  "id": "n20261218-1fa6516f",
-  "date": "2027-01-07",
-  "cat": "media",
-  "title": "祝・TOICA導入20周年＆ぴよりん誕生15周年！「ぴよりんTOICA」デザインのグッズを新発売",
-  "source": "紀伊民報",
-  "url": "https://www.agara.co.jp/article/694165",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 2,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-19",
-   "by": "rule",
-   "k": "本題"
-  }
- },
- {
   "id": "n20261217-e687128e",
   "date": "2026-12-17",
   "cat": "official",
@@ -72,6 +54,10 @@
    {
     "source": "毎日新聞デジタル",
     "url": "https://mainichi.jp/articles/20261218/pr2/00m/020/951000c"
+   },
+   {
+    "source": "朝日新聞デジタル",
+    "url": "https://www.asahi.com/and/pressrelease/17145959"
    }
   ],
   "merged_ids": [
@@ -200,6 +186,10 @@
    {
     "source": "ニコニコニュース",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zSHJLWGVVbVNKSVJDMDR4YWxQLVV1VFRqdWN3U2FlX0ZfQS1NQ3hLUXdlZnlfMExTRGs3enU1OE5LblVmWmFQOEp1TC13aDRqczRUUA?oc=5"
+   },
+   {
+    "source": "TRILL",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5id1RTRmFjRmdHTk14WlZnWjAzdFhSRGJtbEZyOTJVSXRXeElrVnRWTGJCeEZ3ekw5WG5LdjBuazEybk9Ea1RNMFRQMW5DWkE?oc=5"
    }
   ],
   "dv": 3,
@@ -7388,6 +7378,10 @@
    {
     "source": "時事通信ニュース",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84LXBVUVJ1RHoza1VQckNyeFhkc0VoNTVXT2FSdFBHcmF4VXlaZnlBU19leExha0xHSnpLOGthZk5CbmE3M2pRX05wZXdLYlF5ZTJ0UUhZSXBxNU42RGc?oc=5"
+   },
+   {
+    "source": "時事通信ニュース",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EU05iQjRWZURYSnQ4eG5yUDFHRnM0T29VNWFOS2dlVjF3RDhwRl9PTXpCWU9DNHJ1VWYzZzNjRmc0dmROMjFsUDZBcjRYSzFadlNsdA?oc=5"
    }
   ],
   "dv": 3,
@@ -7777,50 +7771,6 @@
   ]
  },
  {
-  "id": "n20261002-07538369",
-  "date": "2026-10-02",
-  "cat": "media",
-  "title": "人気スイーツ「ぴよりん」 春日井市で初「特別住民」として認定 市内の製造工房が誕生（テレビ愛知）",
-  "source": "Yahoo!ニュース",
-  "url": "https://news.yahoo.co.jp/articles/c79a2440e40a385019623604541960b16c7c3754",
-  "related": [
-   {
-    "source": "Excite エキサイト",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NY1RxWWw2X3lxRDF5RW5Tbmo1Qjl5cVdkdjJNZHRzdGtBYjROQ3p2ZW93Y2piWHZTN055ZlJWWG1zOEVsTzVvMmJhZjVvSFRtV2QyTlpGUnA4QUpyaTFjTXBGb1FNUG9UVmVYdjdrS2FaNWc?oc=5"
-   },
-   {
-    "source": "locipo.jp",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tTWZLNXNqQWYwQXhrWk5EbUVobEVnOEd5MGpuOU5GTGotTW5lbzZfSU95QWM4SXNIQ1lETXE1N0FENjJKQk9ZRUlXLS10N0hfUXFvUFlpb19DcTFVeVVDTWpLbmVnNHF1WTBDckROZEM?oc=5"
-   },
-   {
-    "source": "news.yahoo.co.jp",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1WjVOQ194MzVnWXJuc1BNVVk3YWFYVk9aanFoc1RWS0hEQWtITXp2V3ZKeEg2UkRzZjVsNTNJTmhzYkJndnNxRVhuTVpyNXdmOTJsTFZLOXd3b1Z6SUdPdVFxcndaNlZ1aUJQMldPLXVZd1loTmhESEdmWlBiTTQ?oc=5"
-   },
-   {
-    "source": "愛知のニュース",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoLXhtdU90WXlmVmdHcUlkQ1drSl95LUNFMGlFeG5QNWxxc1JYdkZlcUJCRDA4TjdYaS00TlNyd0hvdmdXNjhURGppd05Qc3NMdWRMejBfdW9NdDA?oc=5"
-   },
-   {
-    "source": "愛知のニュース（テレビ愛知） on MSN",
-    "url": "https://www.msn.com/ja-jp/news/other/%E4%BA%BA%E6%B0%97%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84-%E3%81%B4%E3%82%88%E3%82%8A%E3%82%93-%E6%98%A5%E6%97%A5%E4%BA%95%E5%B8%82%E3%81%A7%E5%88%9D-%E7%89%B9%E5%88%A5%E4%BD%8F%E6%B0%91-%E3%81%A8%E3%81%97%E3%81%A6%E8%AA%8D%E5%AE%9A-%E5%B8%82%E5%86%85%E3%81%AE%E8%A3%BD%E9%80%A0%E5%B7%A5%E6%88%BF%E3%81%8C%E8%AA%95%E7%94%9F/ar-AA2dpirI"
-   },
-   {
-    "source": "dメニューニュース",
-    "url": "https://topics.smt.docomo.ne.jp/article/tvaichi/region/tvaichi-20261002-1857-10321"
-   }
-  ],
-  "dv": 3,
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんが春日井市の特別住民として認定される記事",
-   "t": "2026-10-15"
-  },
-  "merged_ids": [
-   "n20261002-3678c59e"
-  ]
- },
- {
   "id": "n20261002-057baf1c",
   "date": "2026-10-02",
   "cat": "media",
@@ -7871,6 +7821,10 @@
    {
     "source": "新潟日報デジタルプラス",
     "url": "https://www.niigata-nippo.co.jp/articles/-/917414"
+   },
+   {
+    "source": "紀伊民報",
+    "url": "https://www.agara.co.jp/article/694165"
    }
   ],
   "dv": 3,
@@ -7882,7 +7836,52 @@
   },
   "merged_ids": [
    "n20261002-0cacb64f",
-   "n20261002-bd2fc107"
+   "n20261002-bd2fc107",
+   "n20261218-1fa6516f"
+  ]
+ },
+ {
+  "id": "n20261002-07538369",
+  "date": "2026-10-02",
+  "cat": "media",
+  "title": "人気スイーツ「ぴよりん」 春日井市で初「特別住民」として認定 市内の製造工房が誕生（テレビ愛知）",
+  "source": "Yahoo!ニュース",
+  "url": "https://news.yahoo.co.jp/articles/c79a2440e40a385019623604541960b16c7c3754",
+  "related": [
+   {
+    "source": "Excite エキサイト",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NY1RxWWw2X3lxRDF5RW5Tbmo1Qjl5cVdkdjJNZHRzdGtBYjROQ3p2ZW93Y2piWHZTN055ZlJWWG1zOEVsTzVvMmJhZjVvSFRtV2QyTlpGUnA4QUpyaTFjTXBGb1FNUG9UVmVYdjdrS2FaNWc?oc=5"
+   },
+   {
+    "source": "locipo.jp",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tTWZLNXNqQWYwQXhrWk5EbUVobEVnOEd5MGpuOU5GTGotTW5lbzZfSU95QWM4SXNIQ1lETXE1N0FENjJKQk9ZRUlXLS10N0hfUXFvUFlpb19DcTFVeVVDTWpLbmVnNHF1WTBDckROZEM?oc=5"
+   },
+   {
+    "source": "news.yahoo.co.jp",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1WjVOQ194MzVnWXJuc1BNVVk3YWFYVk9aanFoc1RWS0hEQWtITXp2V3ZKeEg2UkRzZjVsNTNJTmhzYkJndnNxRVhuTVpyNXdmOTJsTFZLOXd3b1Z6SUdPdVFxcndaNlZ1aUJQMldPLXVZd1loTmhESEdmWlBiTTQ?oc=5"
+   },
+   {
+    "source": "愛知のニュース",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoLXhtdU90WXlmVmdHcUlkQ1drSl95LUNFMGlFeG5QNWxxc1JYdkZlcUJCRDA4TjdYaS00TlNyd0hvdmdXNjhURGppd05Qc3NMdWRMejBfdW9NdDA?oc=5"
+   },
+   {
+    "source": "愛知のニュース（テレビ愛知） on MSN",
+    "url": "https://www.msn.com/ja-jp/news/other/%E4%BA%BA%E6%B0%97%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84-%E3%81%B4%E3%82%88%E3%82%8A%E3%82%93-%E6%98%A5%E6%97%A5%E4%BA%95%E5%B8%82%E3%81%A7%E5%88%9D-%E7%89%B9%E5%88%A5%E4%BD%8F%E6%B0%91-%E3%81%A8%E3%81%97%E3%81%A6%E8%AA%8D%E5%AE%9A-%E5%B8%82%E5%86%85%E3%81%AE%E8%A3%BD%E9%80%A0%E5%B7%A5%E6%88%BF%E3%81%8C%E8%AA%95%E7%94%9F/ar-AA2dpirI"
+   },
+   {
+    "source": "dメニューニュース",
+    "url": "https://topics.smt.docomo.ne.jp/article/tvaichi/region/tvaichi-20261002-1857-10321"
+   }
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "ぴよりんが春日井市の特別住民として認定される記事",
+   "t": "2026-10-15"
+  },
+  "merged_ids": [
+   "n20261002-3678c59e"
   ]
  },
  {
@@ -10001,6 +10000,23 @@
   "dv": 3
  },
  {
+  "id": "n20260821-16ed5a01",
+  "date": "2026-08-21",
+  "cat": "media",
+  "title": "ぴよりん×バーミキュラ 初の「鍋ぴよりん」体験教室 名古屋市（2026年8月21日掲載）",
+  "source": "日テレNEWS NNN",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzlHTnFLNEw4ejc0R1FmTjFYOXdzUm9DNVFxXzEtTUN0TVlmeG5XTWZiczk2OE5xa0g5X18xQVdhVVpEWWx6X2NwMjdRNEhTdmN6X2czOG5UeXFpZVhQUnU3TTdTUWV2TWs5ZC0zSEdzMWxZUnBXTTVkVmtaQS1tWUVKYw?oc=5",
+  "related": [],
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-19",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20260818-406ed6b0",
   "date": "2026-08-18",
   "cat": "press",
@@ -11943,18 +11959,18 @@
   }
  },
  {
-  "id": "n20251127-54c54405",
+  "id": "n20251127-c3c2353b",
   "date": "2025-11-27",
-  "cat": "press",
-  "title": "累計販売数【500万ぴよ】達成間近！感謝の気持ちを込めた「500万ぴよ・ありがとうぴよりん」販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000136.000124425.html",
+  "cat": "media",
+  "title": "「ぴよりん」の累計販売数が500万ぴよ達成へ。特別仕様を3日間限定発売",
+  "source": "トラベル Watch",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QVjRPdEdsd1RDSzNUZ3hkdE44ek11aWN5ZzktSGhRSGpSYXduMmJfYllSd0lIRmV4NTcycXBhbmlFQ0FjNVg3U1VrQThsWlgzU2VKVkw3NWRVYlpaZnNPdGNUWDZEYkVP?oc=5",
   "related": [],
   "jg": {
    "v": 1,
    "ok": true,
-   "why": "ぴよりん累計販売達成と感謝企画",
-   "t": "2026-10-15"
+   "why": "ぴよりんの販売数達成と特別仕様販売の企画",
+   "t": "2026-10-22"
   }
  }
 ]
