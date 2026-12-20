@@ -10053,23 +10053,6 @@
   "dv": 3
  },
  {
-  "id": "n20260821-16ed5a01",
-  "date": "2026-08-21",
-  "cat": "media",
-  "title": "ぴよりん×バーミキュラ 初の「鍋ぴよりん」体験教室 名古屋市（2026年8月21日掲載）",
-  "source": "日テレNEWS NNN",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzlHTnFLNEw4ejc0R1FmTjFYOXdzUm9DNVFxXzEtTUN0TVlmeG5XTWZiczk2OE5xa0g5X18xQVdhVVpEWWx6X2NwMjdRNEhTdmN6X2czOG5UeXFpZVhQUnU3TTdTUWV2TWs5ZC0zSEdzMWxZUnBXTTVkVmtaQS1tWUVKYw?oc=5",
-  "related": [],
-  "jg": {
-   "v": 2,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-21",
-   "by": "rule",
-   "k": "本題"
-  }
- },
- {
   "id": "n20260818-406ed6b0",
   "date": "2026-08-18",
   "cat": "press",
@@ -10140,6 +10123,10 @@
    {
     "source": "MANTANWEB（まんたんウェブ）",
     "url": "https://mantan-web.jp/prtimes/article/20260817prt00m200000627a.html"
+   },
+   {
+    "source": "prtimes.com",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hbEh2OHFWNGEwa0RQNlgxTUlwLWVIS3lHUDlWNElheGY5WW9MR1dva1JKNDdQZ0RNemdIWHB2ZmktWS14bXVVSGY4akxBM0owekNfU0p4em0ybHBzRmR4LXdWcU1nQkVTbXMw?oc=5"
    }
   ],
   "jg": {
@@ -12012,6 +11999,21 @@
    "t": "2026-12-12",
    "by": "rule",
    "k": "本題"
+  }
+ },
+ {
+  "id": "n20251204-91979b86",
+  "date": "2025-12-04",
+  "cat": "press",
+  "title": "「ぴよりんアトリエ」手作りの人気クッキー缶にクリスマス限定版が登場！名古屋駅でも購入可能！",
+  "source": "PR TIMES",
+  "url": "https://prtimes.jp/main/html/rd/p/000000137.000124425.html",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "ぴよりんアトリエのクリスマス限定商品",
+   "t": "2026-10-15"
   }
  }
 ]
