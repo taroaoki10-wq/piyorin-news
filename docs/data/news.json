@@ -1,5 +1,23 @@
 [
  {
+  "id": "n20261220-a7af5ed2",
+  "date": "2026-12-20",
+  "cat": "media",
+  "title": "浜乙女 ぴよりんふりかけ（ユーザー登録）クチコミ1件・評価5.0/7点",
+  "source": "もぐナビ",
+  "url": "https://mognavi.jp/product/1430939",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-20",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261217-e687128e",
   "date": "2026-12-17",
   "cat": "official",
@@ -11989,21 +12007,6 @@
    "ok": true,
    "why": "ぴよりん累計販売達成と感謝企画",
    "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20251127-c3c2353b",
-  "date": "2025-11-27",
-  "cat": "media",
-  "title": "「ぴよりん」の累計販売数が500万ぴよ達成へ。特別仕様を3日間限定発売",
-  "source": "トラベル Watch",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QVjRPdEdsd1RDSzNUZ3hkdE44ek11aWN5ZzktSGhRSGpSYXduMmJfYllSd0lIRmV4NTcycXBhbmlFQ0FjNVg3U1VrQThsWlgzU2VKVkw3NWRVYlpaZnNPdGNUWDZEYkVP?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの販売数達成と特別仕様販売の企画",
-   "t": "2026-10-22"
   }
  }
 ]
