@@ -88,6 +88,10 @@
    {
     "source": "ORICON NEWS",
     "url": "https://www.oricon.co.jp/pressrelease/3142652/"
+   },
+   {
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vd0dwa1kyYmxFSEJnWmR5QS1ieHhFVWM4WWRmc1lEX3JmekMzX0JCYVhEeTh0OXJxT1FwWV9Ebm1YcWtJcmNfdXpyeXlIaEpNVXJDdQ?oc=5"
    }
   ],
   "merged_ids": [
@@ -3577,6 +3581,10 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tMVNTYUxzN1kxUnB0SEY0RmZVMkZ5dUNhM0N2THg2WVNLVHlWZWE4MzJTUHBCdnNEeTJRWUloc21VUnVsbW9EN1RaSXF0ckY1NnNiMEc2eUFRZGZMNTJCWkZn?oc=5"
+   },
+   {
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GdGtXWXZ2UDFxOWFVaFE0U1cxMkRjNFRHUkFJQzZFaVhXVUZoVXVmODlLWDc3OFpocEt6cG9xZFJoOXNIQnRZSnhQMDJuaHk4MU9jNHZIR1N4YzRWOThOeFk4X3RnU0w1M3VB?oc=5"
    }
   ],
   "dv": 3,
@@ -11036,6 +11044,24 @@
   }
  },
  {
+  "id": "n20260522-b49a3fd3",
+  "date": "2026-05-22",
+  "cat": "press",
+  "title": "【ＪＲ東海】ぴよりん１５周年記念企画の実施について～「ぴよりんＴＯＩＣＡ」を発売します！～",
+  "source": "PR TIMES",
+  "url": "https://prtimes.com/main/html/rd/p/000000060.000160429.html",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-21",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20260515-c9dc4c39",
   "date": "2026-05-15",
   "cat": "press",
@@ -11999,21 +12025,6 @@
    "t": "2026-12-12",
    "by": "rule",
    "k": "本題"
-  }
- },
- {
-  "id": "n20251204-91979b86",
-  "date": "2025-12-04",
-  "cat": "press",
-  "title": "「ぴよりんアトリエ」手作りの人気クッキー缶にクリスマス限定版が登場！名古屋駅でも購入可能！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000137.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんアトリエのクリスマス限定商品",
-   "t": "2026-10-15"
   }
  }
 ]
