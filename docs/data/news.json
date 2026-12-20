@@ -62,11 +62,20 @@
    {
     "source": "CLASSY.[クラッシィ]",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0aTg4ZnRGVktFYWc3UGU0VGZjNHUyS0liUEVhajBXeW9DYmQ5R25KN2p6QVpKdUxoZHRYQlJZcjRRQXlDMW83WjFkNTEyZGFXcnU5TGpPbk4?oc=5"
+   },
+   {
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ycF92ZXIta0d3SGo2ZXBIWTEwVFJkNnhKSnhoRXZPVXVDWHd2QWJRYk1sWS16THA0Y2ZNZ1pqcE9QUl8zTWZQeGdBSWNLWHRaTjFRMEdZZF8xa1FrdHlqdlotT1VfUDlG?oc=5"
+   },
+   {
+    "source": "ORICON NEWS",
+    "url": "https://www.oricon.co.jp/pressrelease/3142652/"
    }
   ],
   "merged_ids": [
    "n20261216-77ac8a06",
-   "n20261218-8e6292e0"
+   "n20261218-8e6292e0",
+   "n20261218-b8926541"
   ],
   "dv": 3,
   "jg": {
@@ -116,6 +125,10 @@
    {
     "source": "ぴよりん公式X",
     "url": "https://x.com/piyorin_nagoya/status/2133109892978225625"
+   },
+   {
+    "source": "Koubo",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ockE4eUp2SWVWX2hhYTItd3E0ajNwNHhoOGpmY3A0ZzVpUGJLR29IWGVOaDRjZDQ1QW02azUwN2FQdlgwU3R1VVoxMXhkN25LUGQ4WUhhbnhoZXU1Vko0?oc=5"
    }
   ],
   "dv": 3,
