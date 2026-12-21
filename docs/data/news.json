@@ -2168,6 +2168,14 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kb3NWVkVOOE5qZURwU05McGl0eGpnU0NfRzRuMGJ6QU9MTlhxRnVXejB1UUt4VVhnRGN2QjlxMkV0QTR0cF94YmxmX012Ump0MGY4V0NaYUI5S2JRaWVidnlRd3NhRkE?oc=5"
+   },
+   {
+    "source": "佐賀新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TVhwQ3cxbEVvajRxY21WTlRXMTdvYmZZZEhYQmJzeXNKbWhpa2FMYWdlcUM3YS1EOHpDeVZyTGtXX2VYd29tT0txRlZPWm9PeXAzQjV5bFRVUVZUTGNLSzV4RjU?oc=5"
+   },
+   {
+    "source": "福島民報",
+    "url": "https://www.minpo.jp/articles/-/281195"
    }
   ],
   "merged_ids": [
@@ -2175,7 +2183,8 @@
    "n20261122-4bf9e5ed",
    "n20261122-5a77d7a0",
    "n20261122-6a1f1ef4",
-   "n20261122-7ec7aa9a"
+   "n20261122-7ec7aa9a",
+   "n20261122-f7f60d46"
   ],
   "dv": 3,
   "jg": {
@@ -9999,7 +10008,12 @@
   "title": "ぴよりん×SKE48が夢のコラボ！アイドル衣装をイメージした限定ぴよりんがテレビ愛知「10チャンあたりま縁日 IN大須」に登場！！",
   "source": "ORICON NEWS",
   "url": "https://www.oricon.co.jp/pressrelease/2953494/",
-  "related": [],
+  "related": [
+   {
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuQ2hfZXdoc3RtOEFZd1F3cFoycHlBVmljTnNMaUF1TjEyanNKZnRaRjI4bFNPU3dTNkRfZEFKeHA5dEdMUWRBUi1yc3dBNFZrQmZ5SXVmTHQybzhmcFFOV1NkWGpMalh4dl9v?oc=5"
+   }
+  ],
   "jg": {
    "v": 1,
    "ok": true,
