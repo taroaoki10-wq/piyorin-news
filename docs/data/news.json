@@ -128,10 +128,15 @@
    {
     "source": "ニコニコニュース",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vd0dwa1kyYmxFSEJnWmR5QS1ieHhFVWM4WWRmc1lEX3JmekMzX0JCYVhEeTh0OXJxT1FwWV9Ebm1YcWtJcmNfdXpyeXlIaEpNVXJDdQ?oc=5"
+   },
+   {
+    "source": "産経ニュース",
+    "url": "https://www.sankei.com/pressrelease/prtimes/QDQ3AL43MRJFPIC55BXWNVKWG4/"
    }
   ],
   "merged_ids": [
    "n20261216-77ac8a06",
+   "n20261216-e3827397",
    "n20261218-8e6292e0",
    "n20261218-b8926541"
   ],
