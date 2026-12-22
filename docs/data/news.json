@@ -10156,6 +10156,23 @@
   "dv": 3
  },
  {
+  "id": "n20260821-16ed5a01",
+  "date": "2026-08-21",
+  "cat": "media",
+  "title": "ぴよりん×バーミキュラ 初の「鍋ぴよりん」体験教室 名古屋市（2026年8月21日掲載）",
+  "source": "日テレNEWS NNN",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzlHTnFLNEw4ejc0R1FmTjFYOXdzUm9DNVFxXzEtTUN0TVlmeG5XTWZiczk2OE5xa0g5X18xQVdhVVpEWWx6X2NwMjdRNEhTdmN6X2czOG5UeXFpZVhQUnU3TTdTUWV2TWs5ZC0zSEdzMWxZUnBXTTVkVmtaQS1tWUVKYw?oc=5",
+  "related": [],
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-22",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20260818-406ed6b0",
   "date": "2026-08-18",
   "cat": "press",
@@ -12015,6 +12032,24 @@
   }
  },
  {
+  "id": "n20260120-078e27ea",
+  "date": "2026-01-20",
+  "cat": "media",
+  "title": "JR東海「TOICA」ぴよりんデザインが登場。名古屋駅のイートイン店舗は夏に復活",
+  "source": "トラベル Watch",
+  "url": "https://travel.watch.impress.co.jp/docs/news/2079074.html",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-22",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20260116-5a5457cd",
   "date": "2026-01-16",
   "cat": "media",
@@ -12027,36 +12062,6 @@
    "ok": true,
    "why": "ぴよりんの15周年施策と大河ドラマコラボでぴよりンの企画",
    "t": "2026-10-22"
-  }
- },
- {
-  "id": "n20260115-753829a1",
-  "date": "2026-01-15",
-  "cat": "press",
-  "title": "「ぴよりん15thアニバーサリー」始動！15年の感謝と、これからの“ご縁”にありがとう！テーマは「いちごいちえん（15一縁）」",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000145.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりん15周年アニバーサリー企画の記事",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20251225-35b951d2",
-  "date": "2025-12-25",
-  "cat": "press",
-  "title": "新年のごほうびにぴよりんを。お正月限定「賀正ぴよりん」登場！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000144.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの限定商品「賀正ぴよりん」",
-   "t": "2026-10-15"
   }
  }
 ]
