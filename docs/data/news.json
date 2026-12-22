@@ -10161,23 +10161,6 @@
   "dv": 3
  },
  {
-  "id": "n20260821-16ed5a01",
-  "date": "2026-08-21",
-  "cat": "media",
-  "title": "ぴよりん×バーミキュラ 初の「鍋ぴよりん」体験教室 名古屋市（2026年8月21日掲載）",
-  "source": "日テレNEWS NNN",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzlHTnFLNEw4ejc0R1FmTjFYOXdzUm9DNVFxXzEtTUN0TVlmeG5XTWZiczk2OE5xa0g5X18xQVdhVVpEWWx6X2NwMjdRNEhTdmN6X2czOG5UeXFpZVhQUnU3TTdTUWV2TWs5ZC0zSEdzMWxZUnBXTTVkVmtaQS1tWUVKYw?oc=5",
-  "related": [],
-  "jg": {
-   "v": 2,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-23",
-   "by": "rule",
-   "k": "本題"
-  }
- },
- {
   "id": "n20260818-406ed6b0",
   "date": "2026-08-18",
   "cat": "press",
@@ -12075,6 +12058,21 @@
    "t": "2026-12-22",
    "by": "rule",
    "k": "本題"
+  }
+ },
+ {
+  "id": "n20260116-5a5457cd",
+  "date": "2026-01-16",
+  "cat": "media",
+  "title": "愛知名物「ぴよりん」が15周年施策を発表 大河『豊臣兄弟！』とのコラボ商品も",
+  "source": "AdverTimes.（アドタイ） by 宣伝会議",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94VlVxUW9iQUhJOWNpSnB6MHVqNUR1aXFRX0RSOWc3QzRpS3NmUUFUdEJpMFg4TmRpazV0SVZBcW9sNG82dzRtSXNpb3RtRksyS29EaDY4ZE9KbGtralUw?oc=5",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "ぴよりんの15周年施策と大河ドラマコラボでぴよりンの企画",
+   "t": "2026-10-22"
   }
  }
 ]
