@@ -10156,23 +10156,6 @@
   "dv": 3
  },
  {
-  "id": "n20260821-16ed5a01",
-  "date": "2026-08-21",
-  "cat": "media",
-  "title": "ぴよりん×バーミキュラ 初の「鍋ぴよりん」体験教室 名古屋市（2026年8月21日掲載）",
-  "source": "日テレNEWS NNN",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzlHTnFLNEw4ejc0R1FmTjFYOXdzUm9DNVFxXzEtTUN0TVlmeG5XTWZiczk2OE5xa0g5X18xQVdhVVpEWWx6X2NwMjdRNEhTdmN6X2czOG5UeXFpZVhQUnU3TTdTUWV2TWs5ZC0zSEdzMWxZUnBXTTVkVmtaQS1tWUVKYw?oc=5",
-  "related": [],
-  "jg": {
-   "v": 2,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-22",
-   "by": "rule",
-   "k": "本題"
-  }
- },
- {
   "id": "n20260818-406ed6b0",
   "date": "2026-08-18",
   "cat": "press",
@@ -10469,7 +10452,12 @@
   "title": "【新商品】名古屋の人気スイーツ「ぴよりん」デザインの折り畳み傘が新登場！",
   "source": "PR TIMES",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IYXdiVThNV3MwbXZYQ3RvZG1jbDlRYWxXeFE2REpXQzNzRHVOZ3hUWTBxcUU5UVhnRGtDNVdPWFROS2xjME4yQTZlSjBOVTFOTmg4b2FCWW9kbmM2RTcyLTVydVBYUlROd3c?oc=5",
-  "related": [],
+  "related": [
+   {
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2cm5JMDQzUDBaMGtLd3dWUjlvakdzRmtUZjZsaldPRmc0RThWUGtIaWxLNmNJZlZmSkVBRGpKREZxWTRCNm1XT0tEMEc0aEE0TmFSQ2dkNzkyc0ZJWWgyM3I3djIxekdNZ213?oc=5"
+   }
+  ],
   "jg": {
    "v": 1,
    "ok": true,
@@ -11080,6 +11068,24 @@
    "why": "題にぴよりん",
    "t": "2026-11-24",
    "by": "rule"
+  }
+ },
+ {
+  "id": "n20260610-91ac4a7e",
+  "date": "2026-06-10",
+  "cat": "press",
+  "title": "【ＪＲ東海】「ぴよりん」１５周年記念企画 「ぴよりん」が生まれるまちの玄関口である勝川駅を装飾し、皆様をお出迎えします！",
+  "source": "PR TIMES",
+  "url": "https://prtimes.com/main/html/rd/p/000000066.000160429.html",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-22",
+   "by": "rule",
+   "k": "本題"
   }
  },
  {
