@@ -39,27 +39,6 @@
   "time": "",
   "timed": false
  },
- "auto-n20261209a918f38d-2": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-n20261209a918f38d-2",
-  "time": "",
-  "timed": false
- },
- "auto-n202612105a89227b": {
-  "alarms": [
-   "eve",
-   "morning",
-   "hour",
-   "none"
-  ],
-  "f": "auto-n202612105a89227b",
-  "time": "10:00",
-  "timed": false
- },
  "auto-n20261214b29f6a91": {
   "alarms": [
    "eve",
