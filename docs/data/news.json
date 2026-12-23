@@ -14,6 +14,14 @@
    {
     "source": "Excite エキサイト",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSVVJYUGJrSmI0S2ljeEFVbXd2Tll1MkRpUlVfNHJBeDNORE5MMlNWYWxORVNUOWZYT0pqTy1udk9UcUtvUnNpWXZsTjhwUTBrQ0RITC1IclNkOE5FN1pqM1g2OXZ5bVBVS2EyOGdqQUpPaG9xaWc?oc=5"
+   },
+   {
+    "source": "インサイド",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8ySVRORDEwUVI4cjlzcmtOTVJ2cU9haE5Ya1VjekwyU1gyQVE3UzBFSkh3dFROX1NGdHNzbEZwbUluR1V0amdDRmlETmZIQzA1V0ZhcHJDREJpVEdzRUtWeGNKcHdwaTBJdnFSVVNmaDdiUQ?oc=5"
+   },
+   {
+    "source": "アニメ！アニメ！",
+    "url": "https://animeanime.jp/release/prtimes/20261223/336786.html"
    }
   ]
  },
@@ -30,6 +38,50 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TbHVkTjFnV1hRY3FUTzVoZ2RPWEdacV9Rdk12WFp2ZnpVOXVHZFVCOXpNTWR5Zzh4VkU2MVdWbGxkcFFKVGRiUUMtcmJ0WkZJbFFiVmJHbkNMSENMMVRN?oc=5"
    }
   ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-23",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261223-7628ed90",
+  "date": "2026-12-23",
+  "cat": "media",
+  "title": "ぴよりんのころころとした立体チャームに新色のいちご、チョコ、オーロラが追加",
+  "source": "ナタリー",
+  "url": "https://natalie.mu/chara/news/704320",
+  "related": [
+   {
+    "source": "ナタリー",
+    "url": "https://natalie.mu/chara/news/704320"
+   }
+  ],
+  "merged_ids": [
+   "n20261223-9eda66a9"
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-23",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261223-cd45b43b",
+  "date": "2026-12-23",
+  "cat": "media",
+  "title": "プレスリリース：ころころぴよりん立体チャームに新色が仲間入り ＋ リニューアル！（PR TIMES）",
+  "source": "毎日新聞",
+  "url": "https://mainichi.jp/articles/20261223/pr2/00m/020/188000c",
+  "related": [],
   "dv": 3,
   "jg": {
    "v": 2,
@@ -12058,36 +12110,6 @@
    "v": 1,
    "ok": true,
    "why": "こぐまくんとぴよりんの初コラボ",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260128-43dc3781",
-  "date": "2026-01-28",
-  "cat": "press",
-  "title": "つくって楽しい、食べておいしい！「ぴよりん」手づくり体験をイオンモール大高で開催",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000150.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりん手づくり体験イベント開催",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260127-90d6b61f",
-  "date": "2026-01-27",
-  "cat": "press",
-  "title": "想いを彩る、ときめくバレンタインぴよりん",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000147.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "バレンタインぴよりんの季節限定商品",
    "t": "2026-10-15"
   }
  }

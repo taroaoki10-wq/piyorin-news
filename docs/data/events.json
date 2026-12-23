@@ -752,14 +752,14 @@
  },
  {
   "id": "auto-officialp5760",
-  "title": "ころころぴよりん立体チャームに新色が仲間入り ＋ リニューアル！",
+  "title": "ころころぴよりん立体チャーム新色 販売開始",
   "start": "2026-12-24",
   "end": "2026-12-24",
-  "place": "ぴよりんMARKET",
+  "place": "",
   "kind": "release",
   "url": "https://piyorin.com/news/p5760/",
-  "auto": true,
-  "src": "official-p5760"
+  "src": "official-p5760",
+  "auto": true
  },
  {
   "id": "auto-officialp5673",
