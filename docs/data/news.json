@@ -1,5 +1,46 @@
 [
  {
+  "id": "official-p5760",
+  "date": "2026-12-23",
+  "cat": "official",
+  "title": "ころころぴよりん立体チャームに新色が仲間入り ＋ リニューアル！",
+  "source": "ぴよりん公式サイト",
+  "url": "https://piyorin.com/news/p5760/",
+  "related": [
+   {
+    "source": "PR TIMES",
+    "url": "https://prtimes.jp/main/html/rd/p/000000277.000124425.html"
+   },
+   {
+    "source": "Excite エキサイト",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSVVJYUGJrSmI0S2ljeEFVbXd2Tll1MkRpUlVfNHJBeDNORE5MMlNWYWxORVNUOWZYT0pqTy1udk9UcUtvUnNpWXZsTjhwUTBrQ0RITC1IclNkOE5FN1pqM1g2OXZ5bVBVS2EyOGdqQUpPaG9xaWc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "n20261223-8c22d792",
+  "date": "2026-12-23",
+  "cat": "media",
+  "title": "「ころころぴよりん立体チャーム」｜いちご・チョコ・オーロラの新色とナスカン仕様",
+  "source": "Dtimes",
+  "url": "https://dtimes.jp/post-1517479/",
+  "related": [
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TbHVkTjFnV1hRY3FUTzVoZ2RPWEdacV9Rdk12WFp2ZnpVOXVHZFVCOXpNTWR5Zzh4VkU2MVdWbGxkcFFKVGRiUUMtcmJ0WkZJbFFiVmJHbkNMSENMMVRN?oc=5"
+   }
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-23",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261222-b4f68a23",
   "date": "2026-12-22",
   "cat": "media",
@@ -12048,39 +12089,6 @@
    "ok": true,
    "why": "バレンタインぴよりんの季節限定商品",
    "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260120-078e27ea",
-  "date": "2026-01-20",
-  "cat": "media",
-  "title": "JR東海「TOICA」ぴよりんデザインが登場。名古屋駅のイートイン店舗は夏に復活",
-  "source": "トラベル Watch",
-  "url": "https://travel.watch.impress.co.jp/docs/news/2079074.html",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 2,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-22",
-   "by": "rule",
-   "k": "本題"
-  }
- },
- {
-  "id": "n20260116-5a5457cd",
-  "date": "2026-01-16",
-  "cat": "media",
-  "title": "愛知名物「ぴよりん」が15周年施策を発表 大河『豊臣兄弟！』とのコラボ商品も",
-  "source": "AdverTimes.（アドタイ） by 宣伝会議",
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94VlVxUW9iQUhJOWNpSnB6MHVqNUR1aXFRX0RSOWc3QzRpS3NmUUFUdEJpMFg4TmRpazV0SVZBcW9sNG82dzRtSXNpb3RtRksyS29EaDY4ZE9KbGtralUw?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの15周年施策と大河ドラマコラボでぴよりンの企画",
-   "t": "2026-10-22"
   }
  }
 ]
