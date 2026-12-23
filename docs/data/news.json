@@ -136,6 +136,24 @@
   }
  },
  {
+  "id": "n20261223-df7d28c9",
+  "date": "2026-12-23",
+  "cat": "media",
+  "title": "ころころぴよりん立体チャームに3色追加、12月24日発売",
+  "source": "Dellows News",
+  "url": "https://news.dellows.jp/1806173/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-24",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261222-b4f68a23",
   "date": "2026-12-22",
   "cat": "media",
@@ -12132,21 +12150,6 @@
    "ok": true,
    "why": "ぴよりんの温泉旅フェアイベント",
    "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260130-6f16b3c3",
-  "date": "2026-01-30",
-  "cat": "media",
-  "title": "期間限定「バレンタインぴよりん」名古屋駅で販売。7種の季節限定クッキーも",
-  "source": "トラベル Watch",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhSGg2YS12elNnZTRpRXgxMmd2ZVZSaDdhLWY3TmV2bU1ial9SZkp1Y2JndmFoWGhvZkdYRVRxaGVoN1Z3UDlsaTZtdUIyM3lybVB6eWZwOVl4ODdtT19BNDMtalRWUzha?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "バレンタイン限定商品など、ぴよりんの季節限定販売の記事",
-   "t": "2026-10-26"
   }
  }
 ]
