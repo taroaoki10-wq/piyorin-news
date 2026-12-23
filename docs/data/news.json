@@ -22,6 +22,10 @@
    {
     "source": "アニメ！アニメ！",
     "url": "https://animeanime.jp/release/prtimes/20261223/336786.html"
+   },
+   {
+    "source": "Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XZVFqMUxnU3dQcW1zR2FXRS15c1hwY2hWSGt1UTdJYmQxUzR0VlFEcFhfcTJBYk9BcTdzY1loSDJTelhTVDNzVW16M1V2YUhlVUppR1cwTHFPZXhtRVlmQ0gyRUJHMTV3Qkt4THVhY181Zw?oc=5"
    }
   ]
  },
@@ -81,6 +85,24 @@
   "title": "プレスリリース：ころころぴよりん立体チャームに新色が仲間入り ＋ リニューアル！（PR TIMES）",
   "source": "毎日新聞",
   "url": "https://mainichi.jp/articles/20261223/pr2/00m/020/188000c",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-23",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261223-0d0808ff",
+  "date": "2026-12-23",
+  "cat": "media",
+  "title": "【ぴよりん】ふわふわ、もこもこ！ ぴよりんがそのままポーチになって新登場",
+  "source": "マイナビウーマン",
+  "url": "https://woman.mynavi.jp/article/261223-2_1160320-2/",
   "related": [],
   "dv": 3,
   "jg": {
@@ -178,6 +200,24 @@
    "ok": true,
    "why": "題にぴよりん",
    "t": "2026-12-20",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261218-9f8d7b0f",
+  "date": "2026-12-18",
+  "cat": "media",
+  "title": "【カフェ】崩れない新ぴよりん！ カフェ ジャンシアーヌ JR名古屋駅店",
+  "source": "locipo.jp",
+  "url": "https://locipo.jp/location-map/pages/5bdb13e7-170f-470c-aa0f-230b18abcfa1",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-23",
    "by": "rule",
    "k": "本題"
   }
@@ -12080,36 +12120,6 @@
    "v": 1,
    "ok": true,
    "why": "みちまるくんとぴよりんの限定コラボ販売",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260130-6f16b3c3",
-  "date": "2026-01-30",
-  "cat": "media",
-  "title": "期間限定「バレンタインぴよりん」名古屋駅で販売。7種の季節限定クッキーも",
-  "source": "トラベル Watch",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhSGg2YS12elNnZTRpRXgxMmd2ZVZSaDdhLWY3TmV2bU1ial9SZkp1Y2JndmFoWGhvZkdYRVRxaGVoN1Z3UDlsaTZtdUIyM3lybVB6eWZwOVl4ODdtT19BNDMtalRWUzha?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "バレンタイン限定商品など、ぴよりんの季節限定販売の記事",
-   "t": "2026-10-26"
-  }
- },
- {
-  "id": "n20260129-6107a997",
-  "date": "2026-01-29",
-  "cat": "press",
-  "title": "【ぴよりん×こぐまくん】名古屋生まれの人気者が夢の共演！スイーツとぬいぐるみで初コラボ！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000146.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "こぐまくんとぴよりんの初コラボ",
    "t": "2026-10-15"
   }
  }
