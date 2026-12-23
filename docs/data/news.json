@@ -40,6 +40,18 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TbHVkTjFnV1hRY3FUTzVoZ2RPWEdacV9Rdk12WFp2ZnpVOXVHZFVCOXpNTWR5Zzh4VkU2MVdWbGxkcFFKVGRiUUMtcmJ0WkZJbFFiVmJHbkNMSENMMVRN?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KRVhsSWhwcG93cVBtZGo0dlVMaGNicDlPenhVQjQyNlkxZ2NqRlNKVThYcHE5eFRTT25MVHFXc3N3X0M0U1RpVm5ORDVnbnlqLW8zVVVmLWRicEJCZ0s1a2hUdGhnU0Njalg0ZWZvWDVQdzFVUTRhVms0LVo?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Tekt6T0xhTDJWbVZ0dUhOZzFyQzMwN0pNZVpQYTRseDBRYW1uZW8yQVphTUp6b0g0U1hNSWE5UVBmMFJiZUh4VnpIc083eEYtX25EdExGNnM1dW5YckVNTU5QVy1FaWgzaWtGSV9fTnV5cUgzbVJSZ1RwSUc?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jbjFpT3hMd19KYmJ1RDdWc3ZSeXAtZkJ6cHNaNms4OWRqMnRETmEwMGZMQUR2STQ2Y3NZNzZGdzAyYW1hbXJiOHJ5ZHlkc1RCMVRTOW9IY2lCdFJsbW90UTNDemF2blM5TEJPNkVkSDdlQWFQbFBkYmNlcUg?oc=5"
    }
   ],
   "dv": 3,
@@ -12119,18 +12131,18 @@
   }
  },
  {
-  "id": "n20260130-6f16b3c3",
+  "id": "n20260130-cd2e4380",
   "date": "2026-01-30",
-  "cat": "media",
-  "title": "期間限定「バレンタインぴよりん」名古屋駅で販売。7種の季節限定クッキーも",
-  "source": "トラベル Watch",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhSGg2YS12elNnZTRpRXgxMmd2ZVZSaDdhLWY3TmV2bU1ial9SZkp1Y2JndmFoWGhvZkdYRVRxaGVoN1Z3UDlsaTZtdUIyM3lybVB6eWZwOVl4ODdtT19BNDMtalRWUzha?oc=5",
+  "cat": "press",
+  "title": "【みちまるくん×ぴよりん】E1A 新東名高速道路 NEOPASA岡崎（集約）にて「みちまるくんぴよりん」を限定販売！",
+  "source": "PR TIMES",
+  "url": "https://prtimes.jp/main/html/rd/p/000000148.000124425.html",
   "related": [],
   "jg": {
    "v": 1,
    "ok": true,
-   "why": "バレンタイン限定商品など、ぴよりんの季節限定販売の記事",
-   "t": "2026-10-26"
+   "why": "みちまるくんとぴよりんの限定コラボ販売",
+   "t": "2026-10-15"
   }
  }
 ]
