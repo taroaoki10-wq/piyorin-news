@@ -30,6 +30,10 @@
    {
     "source": "Infoseek",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vdS1GcFRmTXV0ODZwNV9HZUM3T0xwMXZOT0QxMVVKUjYtc291cjJVSDdsbVRrd1dfNnpaWHVmVTZMX2RvejJWOVo4aldaVzB3eEJYSlJDQkVwXzY5c0tPdTFXejV1dHU2NHVPeFVUMkhidw?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLanVjYXRxVWhnZjlIV3VqRGtGWDBSUnJEWVVfdHJGRE4xb2pzcEoybFZHeTBNQm51Uy1HOTFhUkUwd0hjVlZLYTlEX2JLVnNGXzVyOTNPU3VPM1FiNnVzdTI2QUkzLTI5ZVlMU3VuOGpFaWVyZUFOS3lkRGY?oc=5"
    }
   ],
   "merged_ids": [
@@ -78,6 +82,10 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQZXZHSl9rYW1XRWxOODNWRVc1Ym4teURubkVMU1RfQ0FiMGNweFJNTWNJMGYyTzlnWHQ2Nm4yNml2WW5sNW9hTjBpRVBIelBQbkFmaHRNYkhHU25UUEczMC1KdnlSS1ZfNTBQeVJzNFA3eW0yeHBJdDhnbkE?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tV0JGa0xYMjhuR2otSUtCaEE2Ukd5OEVfZlZTZFFZRHdabFpmM0dRQWgzVzAxVG5UR0NjcGwtYVEtT3A4bXNMM3l4TlVySEg1cm1lRUVRVHFkM05hNlE4OTAzc0x0ZjMzeUFJUTlIM1F1aEZvTzdvZ0JNQk0?oc=5"
    }
   ],
   "dv": 3,
@@ -202,12 +210,17 @@
    {
     "source": "時事ドットコム",
     "url": "https://www.jiji.com/jc/article?k=000000111.000160429&g=prt"
+   },
+   {
+    "source": "インサイド",
+    "url": "https://www.inside-games.jp/release/prtimes/20261224/326298.html"
    }
   ],
   "dv": 3,
   "jw": "2026-12-24T18:35:37+09:00",
   "merged_ids": [
-   "n20261224-37eb6b47"
+   "n20261224-37eb6b47",
+   "n20261224-f9ad31ec"
   ]
  },
  {
@@ -12253,6 +12266,21 @@
   }
  },
  {
+  "id": "n20260224-4216c738",
+  "date": "2026-02-24",
+  "cat": "media",
+  "title": "ひよこ型スイーツ「ひなまつりぴよりん」“お内裏様＆お雛様”モチーフ、桃ジュレ×ホワイトチョコプリン",
+  "source": "FASHOIN PRESS",
+  "url": "https://www.fashion-press.net/news/143661",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "ひなまつりぴよりんの紹介記事",
+   "t": "2026-10-15"
+  }
+ },
+ {
   "id": "n20260224-649610d6",
   "date": "2026-02-24",
   "cat": "media",
@@ -12265,21 +12293,6 @@
    "ok": true,
    "why": "「ひなまつりぴよりん」の復活販売でぴよりンの新商品",
    "t": "2026-10-22"
-  }
- },
- {
-  "id": "n20260224-00979aa4",
-  "date": "2026-02-24",
-  "cat": "press",
-  "title": "パティシエの想いが実現。5年ぶりのひなまつりぴよりん",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000162.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ひなまつり限定ぴよりン商品",
-   "t": "2026-10-15"
   }
  }
 ]
