@@ -101,6 +101,84 @@
   }
  },
  {
+  "id": "n20261224-03dead2a",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "「賀正ぴよりん」12月31日～1月3日に4日間限定販売、干支「未」のチョコをトッピング（食品産業新聞社ニュースWEB）",
+  "source": "Yahoo!ニュース",
+  "url": "https://news.yahoo.co.jp/articles/364acfdbbb4a50bc309a43a2729591ea757af47d",
+  "related": [
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96QURLbDBFWDZjbXdQNmU1aVlPS0RkaVdrV08xWGQyWEFpQkx0U29FZ3JUT3kydXhIUjJzX3U3TGdMeF85azV1LUdLVDNwaVV4a0ZnY3F2aVBOVHFuNHc?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKOUtkclNfZ1dVSGNPMHRoclJ4VnNVOFlaZ3Flc0JUVnRHbU8zVHJMQlVVelR4N2VibjB1MmJrZ05fNjNPc3lfOHFhQzUyN0FKTDFFdUZYOUdsSkNXLUNBVHhHYW1pUXotWFI0SWdVb19lMkZIT0hQcQ?oc=5"
+   },
+   {
+    "source": "食品産業新聞社ニュースWEB",
+    "url": "https://www.ssnp.co.jp/snack/718304/"
+   }
+  ],
+  "merged_ids": [
+   "n20261224-c8a66e02"
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-24",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261224-e4674f04",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "ゴジラとぴよりん・イコちゃんのスクイージボー追加",
+  "source": "Dellows News",
+  "url": "https://news.dellows.jp/1841917/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-24",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261224-c8d411b7",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "ぴよりんの27年正月限定“紅白ひよこ”スイーツ、甘酸っぱいいちごジュレ＆濃厚プリン入り",
+  "source": "ファッションプレス",
+  "url": "https://www.fashion-press.net/news/155135",
+  "related": [
+   {
+    "source": "ファッションプレス",
+    "url": "https://www.fashion-press.net/news/155135"
+   }
+  ],
+  "merged_ids": [
+   "n20261224-d230396b"
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-24",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "official-p5760",
   "date": "2026-12-23",
   "cat": "official",
@@ -12160,53 +12238,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりんが長野県に展開する販売情報",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260609-b5ee5652",
-  "date": "2026-02-16",
-  "cat": "media",
-  "title": "ひよこ型スイーツ「春節ぴよりん」“神奈川限定”中華風お団子ヘア＆桃ジュレ入り杏仁フレーバー",
-  "source": "FASHOIN PRESS",
-  "url": "https://www.fashion-press.net/news/143383",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-11-28",
-   "by": "rule"
-  }
- },
- {
-  "id": "n20260216-eed7eeda",
-  "date": "2026-02-16",
-  "cat": "press",
-  "title": "【神奈川県初の限定ぴよりん】キュービックプラザ新横浜にて「横浜春節祭ぴよりん」販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000155.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "神奈川県限定ぴよりンの販売",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260212-a6df4ee9",
-  "date": "2026-02-12",
-  "cat": "press",
-  "title": "【ぴよりん】が鹿児島初登場！山形屋鹿児島にて「ぴよりんおでかけセット」を販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000152.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "鹿児島限定ぴよりンの販売開始",
    "t": "2026-10-15"
   }
  }
