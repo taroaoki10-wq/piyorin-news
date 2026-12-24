@@ -236,9 +236,14 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.livedoor.com/article/detail/33147485/"
+   },
+   {
+    "source": "cocotte on MSN",
+    "url": "https://www.msn.com/ja-jp/food-and-drink/recipes/%E3%81%B4%E3%82%88%E3%82%8A%E3%82%93%E3%81%A7%E6%96%B0%E5%B9%B4%E3%82%92%E3%81%8A%E7%A5%9D%E3%81%84-%E8%B3%80%E6%AD%A3%E3%81%B4%E3%82%88%E3%82%8A%E3%82%93-%E3%81%8C12%E6%9C%8831%E6%97%A5%E3%81%8B%E3%82%894%E6%97%A5%E9%96%93%E9%99%90%E5%AE%9A%E3%81%A7%E8%B2%A9%E5%A3%B2/ar-AA2kgEwJ"
    }
   ],
   "merged_ids": [
+   "n20261224-02cf5cfe",
    "n20261224-1f18b65e"
   ],
   "dv": 3,
@@ -12248,6 +12253,21 @@
   }
  },
  {
+  "id": "n20260224-649610d6",
+  "date": "2026-02-24",
+  "cat": "media",
+  "title": "5年ぶりに復活「ひなまつりぴよりん」2月27日から販売。お内裏様・お雛様の単品2種類",
+  "source": "トラベル Watch",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtWEZRZ2N3VHVUWGI0ZDRzZGJlbDVhN1hNaUIwc0FkLVhOOHRCR3NHZldWOXo2cVRCZVIyTWFISUJIQVJyQnhOUDZCREx6M0hhckw3bkx0a2s4TGViVGtFOVNuUmNtay1Q?oc=5",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "「ひなまつりぴよりん」の復活販売でぴよりンの新商品",
+   "t": "2026-10-22"
+  }
+ },
+ {
   "id": "n20260224-00979aa4",
   "date": "2026-02-24",
   "cat": "press",
@@ -12259,21 +12279,6 @@
    "v": 1,
    "ok": true,
    "why": "ひなまつり限定ぴよりン商品",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260224-4216c738",
-  "date": "2026-02-24",
-  "cat": "media",
-  "title": "ひよこ型スイーツ「ひなまつりぴよりん」“お内裏様＆お雛様”モチーフ、桃ジュレ×ホワイトチョコプリン",
-  "source": "FASHOIN PRESS",
-  "url": "https://www.fashion-press.net/news/143661",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ひなまつりぴよりんの紹介記事",
    "t": "2026-10-15"
   }
  }
