@@ -34,10 +34,15 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLanVjYXRxVWhnZjlIV3VqRGtGWDBSUnJEWVVfdHJGRE4xb2pzcEoybFZHeTBNQm51Uy1HOTFhUkUwd0hjVlZLYTlEX2JLVnNGXzVyOTNPU3VPM1FiNnVzdTI2QUkzLTI5ZVlMU3VuOGpFaWVyZUFOS3lkRGY?oc=5"
+   },
+   {
+    "source": "AERA dot. (アエラドット)",
+    "url": "https://dot.asahi.com/articles/-/301059?page=1"
    }
   ],
   "merged_ids": [
-   "n20261223-e3b6a8cf"
+   "n20261223-e3b6a8cf",
+   "n20261224-0eaa7379"
   ]
  },
  {
@@ -86,6 +91,18 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tV0JGa0xYMjhuR2otSUtCaEE2Ukd5OEVfZlZTZFFZRHdabFpmM0dRQWgzVzAxVG5UR0NjcGwtYVEtT3A4bXNMM3l4TlVySEg1cm1lRUVRVHFkM05hNlE4OTAzc0x0ZjMzeUFJUTlIM1F1aEZvTzdvZ0JNQk0?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SN09aTUhocXVhVGRIMnZPZnlFdV91cGQ3dWxlbVVIbmdaODd5M1JvNi1wYkxUMjFqQUMyd0hIMDlRRFlUdXo3Z2RDbTBkYjlaaTNnRGxIRkpiZ01vU0ptRFVmN0pJYVdZNzl1eUVxcGV4UXczZjMxMlE0TEM?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UaXRQWnI4Z2lEYTFoakh0R1hVbk1zYkk0SmFMVXFhbmEyWm5hRWJzcldDQ2NhYUs4NEVlaFhMRWpuMEYyX1IyLXdnUTlzQzVPSm5OR2lFS0lJSjNnTG5sQ3htZlhNUUFxZ29xT2Fla2FhVkdRSVpzUlJUQnA?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hcjkzSkJFNEpnYnNTRDZVenFnUll6ZzQ4SzJEQzVWRGlpXzFEc3dqbFhDMER1d09FVm9YLVhjLVpiZzlQUnc5bzhlcS11ZHN4aWpaUTJvNkJidWF6S1VWRG5tM1RkZHM2UWJjeldPR2tmMDZXby1ob3RDQkQ?oc=5"
    }
   ],
   "dv": 3,
@@ -139,6 +156,10 @@
    {
     "source": "エキサイト",
     "url": "https://www.excite.co.jp/news/article/Ssnp_718304/"
+   },
+   {
+    "source": "Excite エキサイト",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ycnR2VTJkcTVNbTVmUWItZHpqZ1hELXZPQkVIWk5DbFVmd1Y3VlJBdkMyejhpbG9hZXVMOUN6UVpxSW01V3JtSm5mM1dlemZ2R2dnLUtrZEpZSlNKMWpjcVJxeTZtRndHbUE?oc=5"
    }
   ],
   "merged_ids": [
@@ -217,11 +238,18 @@
    }
   ],
   "dv": 3,
-  "jw": "2026-12-24T18:35:37+09:00",
   "merged_ids": [
    "n20261224-37eb6b47",
    "n20261224-f9ad31ec"
-  ]
+  ],
+  "jg": {
+   "v": 2,
+   "ok": false,
+   "why": "ぴよりんのコラボにゴジラ版が加わる内容だが、中心はゴジラ・Yogibo商品",
+   "t": "2026-12-25",
+   "k": "迷う",
+   "lv": "393a75ac55"
+  }
  },
  {
   "id": "n20261224-f47142b1",
@@ -232,7 +260,14 @@
   "url": "https://resemom.jp/release/prtimes/20261224/243965.html",
   "related": [],
   "dv": 3,
-  "jw": "2026-12-24T18:35:37+09:00"
+  "jg": {
+   "v": 2,
+   "ok": false,
+   "why": "JR東海とYogiboのクラファン記事。説明文にぴよりんの記載なし",
+   "t": "2026-12-25",
+   "k": "迷う",
+   "lv": "393a75ac55"
+  }
  },
  {
   "id": "n20261224-917f8b81",
@@ -7031,6 +7066,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGxBb1MzUHZHMGR2aGNZUll0UExPUDFHcWlKWFdWZy1yWUhKYll4TXlZcGpyVmFSN0YzdVBMWGRrM3UtUktKVEg4dFFzNEV1cGVBMFZJUFIxS2ttcnZYNzFOd0FiSGFEeEl0UUozX2Z4LWoxRVh2cXAxLUNvMjJtdXZwR28?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03NHZFNjdTWmtRYXpPWG1CUmVrNzJzWE14clZQdXA1YXpXaWlrMzdUOW1pdE45VUZkZkQ1Q1pILUVnSVZiRnlLdUhiN1BWdWdkS3ZaY2g3c0dGY1ZkNjJIWnVOWWVxZlU?oc=5"
    }
   ],
   "dv": 3,
@@ -12266,6 +12305,21 @@
   }
  },
  {
+  "id": "n20260224-00979aa4",
+  "date": "2026-02-24",
+  "cat": "press",
+  "title": "パティシエの想いが実現。5年ぶりのひなまつりぴよりん",
+  "source": "PR TIMES",
+  "url": "https://prtimes.jp/main/html/rd/p/000000162.000124425.html",
+  "related": [],
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "ひなまつり限定ぴよりン商品",
+   "t": "2026-10-15"
+  }
+ },
+ {
   "id": "n20260224-4216c738",
   "date": "2026-02-24",
   "cat": "media",
@@ -12278,21 +12332,6 @@
    "ok": true,
    "why": "ひなまつりぴよりんの紹介記事",
    "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260224-649610d6",
-  "date": "2026-02-24",
-  "cat": "media",
-  "title": "5年ぶりに復活「ひなまつりぴよりん」2月27日から販売。お内裏様・お雛様の単品2種類",
-  "source": "トラベル Watch",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtWEZRZ2N3VHVUWGI0ZDRzZGJlbDVhN1hNaUIwc0FkLVhOOHRCR3NHZldWOXo2cVRCZVIyTWFISUJIQVJyQnhOUDZCREx6M0hhckw3bkx0a2s4TGViVGtFOVNuUmNtay1Q?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "「ひなまつりぴよりん」の復活販売でぴよりンの新商品",
-   "t": "2026-10-22"
   }
  }
 ]
