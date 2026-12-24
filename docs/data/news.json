@@ -26,6 +26,10 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lc0N2cGt4Y21Ed2FCU1JBVFBFTHd3ak13bnVReVNmc0o2Zkp0MXVlcEF6WC1ua2MydUJfMF9nc3piN1RYT2RueUFaRU9STVJJTUhsaVhPMnk5TXZHR1FxWWx3?oc=5"
+   },
+   {
+    "source": "Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vdS1GcFRmTXV0ODZwNV9HZUM3T0xwMXZOT0QxMVVKUjYtc291cjJVSDdsbVRrd1dfNnpaWHVmVTZMX2RvejJWOVo4aldaVzB3eEJYSlJDQkVwXzY5c0tPdTFXejV1dHU2NHVPeFVUMkhidw?oc=5"
    }
   ],
   "merged_ids": [
@@ -119,9 +123,14 @@
    {
     "source": "食品産業新聞社ニュースWEB",
     "url": "https://www.ssnp.co.jp/snack/718304/"
+   },
+   {
+    "source": "エキサイト",
+    "url": "https://www.excite.co.jp/news/article/Ssnp_718304/"
    }
   ],
   "merged_ids": [
+   "n20261224-5e3456a0",
    "n20261224-c8a66e02"
   ],
   "dv": 3,
@@ -177,6 +186,28 @@
    "by": "rule",
    "k": "本題"
   }
+ },
+ {
+  "id": "n20261224-ddbf208e",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "【JR東海】大ヒット公開中の映画『ゴジラ-0.0』コラボが緊急参戦！～「スクイージーボー」にゴジラ版が新登場＆大好評につきクラウドファンディング期間延長～",
+  "source": "アニメ！アニメ！",
+  "url": "https://animeanime.jp/release/prtimes/20261224/337419.html",
+  "related": [],
+  "dv": 3,
+  "jw": "2026-12-24T18:35:37+09:00"
+ },
+ {
+  "id": "n20261224-f47142b1",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "大ヒット公開中の映画『ゴジラ-0.0』コラボが緊急参戦！～「スクイージボー」にゴジラ版が新登場＆大好評につきクラウドファンディング期間延長～",
+  "source": "リセマム",
+  "url": "https://resemom.jp/release/prtimes/20261224/243965.html",
+  "related": [],
+  "dv": 3,
+  "jw": "2026-12-24T18:35:37+09:00"
  },
  {
   "id": "official-p5760",
@@ -255,6 +286,10 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xNDJoSmpvQ1Q1aS1oeUlnMVlrODMxTUg3Wk40RmdCcHRQRk1femZKb0hzOEdLVG9ELU11ZVdvNGgyRjB2bWs5dWFJMUowbW9HemVrbzFzUF92SWZfOGhGaUthU0VuanFDV1lkVmNqTDRjRHh3NS1JUFFUcjY?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IYVJDRW9FMWl5bHRaNXVaTXA4aUJRTWh3VjJwWGJfdm9vRnd6ZXdCMzVEeHRXQWhLaS04cHpZRWFsVzdRd0tHdFZrOWhIMnY3RlpsLVNfQkRCV3JVU0NFd19oWjYwek9vMmtDTU5sc3NGVldHZXFhQWQ3ako?oc=5"
    }
   ],
   "dv": 3,
@@ -12209,36 +12244,6 @@
    "ok": true,
    "why": "「ひなまつりぴよりん」の復活販売でぴよりンの新商品",
    "t": "2026-10-22"
-  }
- },
- {
-  "id": "n20260221-8a5a5dc8",
-  "date": "2026-02-21",
-  "cat": "media",
-  "title": "【2月26日限定】名古屋で話題の「ぴよりん」が静岡駅に上陸！温泉バージョンの特別セットは絶対に見逃せない",
-  "source": "アットエス",
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LWUVZS3B4WHh5b1luRDhBejRxWHRuRlM0a2dOdkRSeFRlLU9IcFBDMXlOeEpkMUZITHVMUG9Yc0YwTjV2QS1pMzJoU29YR2VoRkVndUl3NkJFUHRWSDJv?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんが静岡駅に登場する限定販売でぴよりンのイベント出店",
-   "t": "2026-10-22"
-  }
- },
- {
-  "id": "n20260220-c3544a01",
-  "date": "2026-02-20",
-  "cat": "press",
-  "title": "【ぴよりん】が長野県に初めておでかけ！ながの東急百貨店にて「ぴよりんおでかけセット」販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000157.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんが長野県に展開する販売情報",
-   "t": "2026-10-15"
   }
  }
 ]
