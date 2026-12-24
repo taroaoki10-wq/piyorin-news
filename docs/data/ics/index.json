@@ -129,6 +129,16 @@
   "time": "",
   "timed": false
  },
+ "auto-officialp5754": {
+  "alarms": [
+   "eve",
+   "morning",
+   "none"
+  ],
+  "f": "auto-officialp5754",
+  "time": "",
+  "timed": false
+ },
  "auto-officialp5760": {
   "alarms": [
    "eve",

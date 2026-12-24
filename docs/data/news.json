@@ -1,5 +1,102 @@
 [
  {
+  "id": "official-p5754",
+  "date": "2026-12-24",
+  "cat": "official",
+  "title": "新年の幕開けを華やかに！お正月限定「賀正ぴよりん」が今年も登場！",
+  "source": "ぴよりん公式サイト",
+  "url": "https://piyorin.com/news/p5754/",
+  "related": [
+   {
+    "source": "PR TIMES",
+    "url": "https://prtimes.jp/main/html/rd/p/000000275.000124425.html"
+   },
+   {
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KUDdNdmpxTFNVNkd2N2xGZ1V1Q1k3MnVMNjhtWkJMOHVDWXFEODRvYXNybmhpcWJVOHRIamdXeTAtZlVqd3ZScFNCanYzQ0hiMEpQVTA5RDdwQkVMTF84TE85aVcyT2s5OUpsR3gwNFU3MDJFYlQwNjhYSQ?oc=5"
+   },
+   {
+    "source": "産経ニュース",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVFg2MkFsbmhLR1ZycW83dmlJMk5xcWE3dm43bEZjY2dMZnVQdTRadS1FVkdDajZVNTRLamJaekhLbUtWbVlnNVd0RDM2Y295VV9HaGFncGVZelB6dF94LS1tZkw1QXk4OFctRzdqZ2hSWG4wZjlVTlc5Zw?oc=5"
+   },
+   {
+    "source": "とれまがニュース",
+    "url": "https://news.toremaga.com/gourmet/sweets/4427510.html"
+   }
+  ],
+  "merged_ids": [
+   "n20261223-e3b6a8cf"
+  ]
+ },
+ {
+  "id": "official-p5763",
+  "date": "2026-12-24",
+  "cat": "official",
+  "title": "年末年始の営業時間についてのお知らせ",
+  "source": "ぴよりん公式サイト",
+  "url": "https://piyorin.com/news/p5763/",
+  "related": []
+ },
+ {
+  "id": "n20261224-ed950c95",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "紅白の賀正ぴよりんが580円で登場！名古屋駅などで12月31日〜1月3日の4日間だけ販売",
+  "source": "いこーよニュース",
+  "url": "https://report.iko-yo.net/articles/36669",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-24",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261224-28be24d4",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "「賀正ぴよりん」｜紅白のトサカと羽にひつじを飾る名古屋の新春スイーツ",
+  "source": "Dtimes",
+  "url": "https://dtimes.jp/post-1520138/",
+  "related": [
+   {
+    "source": "dtimes",
+    "url": "https://dtimes.jp/post-1520138/"
+   }
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-24",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261224-470640db",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "賀正ぴよりん、2026年12月31日から4日間限定販売",
+  "source": "Dellows News",
+  "url": "https://news.dellows.jp/1828826/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-24",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "official-p5760",
   "date": "2026-12-23",
   "cat": "official",
@@ -38,6 +135,10 @@
    {
     "source": "産経ニュース",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQR20wYTNRdzdsYnVNbEtTcUx3UkpzczF4NnI0bUY3R0lKQ1JtOVN1T2NDRlpTU0RnUFhncUhOdmpaOV9VUG9jaUVGRjdUQ0EyUVVxX2lDVmE4QlBHMndnTWh6NHdLU2RLb0oyaFpqV0Jmd2xidEc2a1UtUQ?oc=5"
+   },
+   {
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JalRzd3A5dFppNDRacWo2cVBoeGRHc25makI2ZmRsdUw1d0VPbDdwci10SUlybDlpZzJRYTAzSkFJNTlabGE3ZmQ2bXJSZWhhaVJXbnRZMmF3LWY2czF2NDBKRDJaYnAwRWZjZ3ZpNThwYWhVbXc?oc=5"
    }
   ]
  },
@@ -147,6 +248,10 @@
    {
     "source": "au Webポータル",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CNFJja2tZYkZSakpua2NPOEFDMHREOU54WVNDRHR4T3JUT0w0eG1VZUdRTllXdGdld2hpRkQ4U1lSYmZWbS1QZllsR2hxcW1EOGhqWHdrWkNPbG45S0xUaHl3X1NBTHI3aU1NcnF3?oc=5"
+   },
+   {
+    "source": "Ameba News [アメーバニュース]",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CNExQY0hXVjluUmN0SXAwbmtXQTFfTWdueGpKUnpNVm05LWxNdDBnbHlVeGlnNldmeHlKQ3hfM1oxT21RSWR6V1ZRYmJRRmk2dGQ0ZWQxMHlXUQ?oc=5"
    }
   ],
   "dv": 3,
@@ -12098,81 +12203,6 @@
    "v": 1,
    "ok": true,
    "why": "鹿児島限定ぴよりンの販売開始",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260209-21bff67b",
-  "date": "2026-02-09",
-  "cat": "press",
-  "title": "【ぴよりん】が仙台におでかけ！藤崎本館にて仙台限定ぴよりん販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000153.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "仙台限定ぴよりンの販売情報",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260207-b0732f6b",
-  "date": "2026-02-07",
-  "cat": "media",
-  "title": "【静岡】あの「ぴよりん」が温泉旅に!? 2月10日から「ほっこり温泉旅フェア」開催、26日には1日限定の特別販売も決定！",
-  "source": "アットエス",
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZek9KZGlRRzRlM2QtNFRTcXF1X1paQmlCRXAzd3lXclRwRXdBMlYzVGFieUdLc2l0dzFWa2d0elN0NU5qdEs3VF9zS3VXNGp2RmkxNEJ4THlXR3hEalpJ?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの温泉バージョン企画でぴよりンのイベント・商品",
-   "t": "2026-10-22"
-  }
- },
- {
-  "id": "n20260205-dcc9ad16",
-  "date": "2026-02-05",
-  "cat": "press",
-  "title": "話題の「北海道バタースコッチ」が道外初コラボ！名古屋限定\"ぴよりんプリン味\"が新登場！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000151.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "北海道バタースコッチとぴよりんのコラボ",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260205-6d27fb88",
-  "date": "2026-02-05",
-  "cat": "press",
-  "title": "今だけ、ここだけ。二周年記念「ぴよりんマグカップセット」",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000154.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりん二周年記念グッズ",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260203-68925eaa",
-  "date": "2026-02-03",
-  "cat": "press",
-  "title": "「ぴよりんのほっこり温泉旅フェア」開催！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000149.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの温泉旅フェアイベント",
    "t": "2026-10-15"
   }
  }

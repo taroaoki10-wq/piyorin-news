@@ -762,6 +762,17 @@
   "auto": true
  },
  {
+  "id": "auto-officialp5754",
+  "title": "賀正ぴよりん",
+  "start": "2026-12-31",
+  "end": "2027-01-03",
+  "place": "",
+  "kind": "sale",
+  "url": "https://piyorin.com/news/p5754/",
+  "auto": true,
+  "src": "official-p5754"
+ },
+ {
   "id": "auto-officialp5673",
   "title": "dancyu祭2027 in 京都 ぴよりん おでかけセット販売（1月23日）",
   "start": "2027-01-23",
