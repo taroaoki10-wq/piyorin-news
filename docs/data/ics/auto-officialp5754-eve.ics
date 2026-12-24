@@ -8,12 +8,14 @@ UID:auto-officialp5754@piyorin-news
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270104
-SUMMARY:賀正ぴよりん
+SUMMARY:賀正ぴよりん 限定販売
+LOCATION:ぴよりんshop・ぴよりんvillage・ぴよりんshopアトリ
+ エ店
 URL:https://piyorin.com/news/p5754/
 DESCRIPTION:ぴよりんニュースより\nhttps://piyorin.com/news/p5754/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:賀正ぴよりん
+DESCRIPTION:賀正ぴよりん 限定販売
 TRIGGER:-PT240M
 END:VALARM
 END:VEVENT
