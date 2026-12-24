@@ -74,6 +74,10 @@
    {
     "source": "dtimes",
     "url": "https://dtimes.jp/post-1520138/"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQZXZHSl9rYW1XRWxOODNWRVc1Ym4teURubkVMU1RfQ0FiMGNweFJNTWNJMGYyTzlnWHQ2Nm4yNml2WW5sNW9hTjBpRVBIelBQbkFmaHRNYkhHU25UUEczMC1KdnlSS1ZfNTBQeVJzNFA3eW0yeHBJdDhnbkE?oc=5"
    }
   ],
   "dv": 3,
@@ -194,9 +198,17 @@
   "title": "【JR東海】大ヒット公開中の映画『ゴジラ-0.0』コラボが緊急参戦！～「スクイージーボー」にゴジラ版が新登場＆大好評につきクラウドファンディング期間延長～",
   "source": "アニメ！アニメ！",
   "url": "https://animeanime.jp/release/prtimes/20261224/337419.html",
-  "related": [],
+  "related": [
+   {
+    "source": "時事ドットコム",
+    "url": "https://www.jiji.com/jc/article?k=000000111.000160429&g=prt"
+   }
+  ],
   "dv": 3,
-  "jw": "2026-12-24T18:35:37+09:00"
+  "jw": "2026-12-24T18:35:37+09:00",
+  "merged_ids": [
+   "n20261224-37eb6b47"
+  ]
  },
  {
   "id": "n20261224-f47142b1",
@@ -208,6 +220,36 @@
   "related": [],
   "dv": 3,
   "jw": "2026-12-24T18:35:37+09:00"
+ },
+ {
+  "id": "n20261224-917f8b81",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "ぴよりんで新年をお祝い♪「賀正ぴよりん」が12月31日から4日間限定で販売",
+  "source": "ｄメニューニュース",
+  "url": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-665818?fm=latestnews",
+  "related": [
+   {
+    "source": "千葉テレビ放送株式会社",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlSURGT1VqbUI1Q1dCYmMzNE1LMGpibF8taGtzUmZOdC1sX3dmMVZWR2pFZmpFbHJPclNYMXU2VGpYckJKUVVEeDNDRjJvWE02eUdCd3BmVHlRUk9PRjlj?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.livedoor.com/article/detail/33147485/"
+   }
+  ],
+  "merged_ids": [
+   "n20261224-1f18b65e"
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-24",
+   "by": "rule",
+   "k": "本題"
+  }
  },
  {
   "id": "official-p5760",
@@ -252,6 +294,10 @@
    {
     "source": "ニコニコニュース",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JalRzd3A5dFppNDRacWo2cVBoeGRHc25makI2ZmRsdUw1d0VPbDdwci10SUlybDlpZzJRYTAzSkFJNTlabGE3ZmQ2bXJSZWhhaVJXbnRZMmF3LWY2czF2NDBKRDJaYnAwRWZjZ3ZpNThwYWhVbXc?oc=5"
+   },
+   {
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpRWo5MVlPN3NzUDV4MlVNWnVscnZzQXBFdElTSnE2djZKbU9EM21rVmtCal9NTzQtS0pFNWJCbmY1MXdHeVp0OHJKYXVmaEFPekR1NURKUzBYbTk0Y2xQcE9TUVg1bjRQMWZhSlVYcENrNmI2YVlEOVdDRQ?oc=5"
    }
   ]
  },
@@ -12229,21 +12275,6 @@
    "ok": true,
    "why": "ひなまつりぴよりんの紹介記事",
    "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260224-649610d6",
-  "date": "2026-02-24",
-  "cat": "media",
-  "title": "5年ぶりに復活「ひなまつりぴよりん」2月27日から販売。お内裏様・お雛様の単品2種類",
-  "source": "トラベル Watch",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtWEZRZ2N3VHVUWGI0ZDRzZGJlbDVhN1hNaUIwc0FkLVhOOHRCR3NHZldWOXo2cVRCZVIyTWFISUJIQVJyQnhOUDZCREx6M0hhckw3bkx0a2s4TGViVGtFOVNuUmNtay1Q?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "「ひなまつりぴよりん」の復活販売でぴよりンの新商品",
-   "t": "2026-10-22"
   }
  }
 ]
