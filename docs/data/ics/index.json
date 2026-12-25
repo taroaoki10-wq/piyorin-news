@@ -1,54 +1,4 @@
 {
- "auto-n2026102183b7c75c-2": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-n2026102183b7c75c-2",
-  "time": "",
-  "timed": false
- },
- "auto-n20261120a4d4992f-2": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-n20261120a4d4992f-2",
-  "time": "",
-  "timed": false
- },
- "auto-n202611307232d758": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-n202611307232d758",
-  "time": "",
-  "timed": false
- },
- "auto-n2026120759d18856": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-n2026120759d18856",
-  "time": "",
-  "timed": false
- },
- "auto-n20261215f80e0248": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-n20261215f80e0248",
-  "time": "",
-  "timed": false
- },
  "auto-officialp5661": {
   "alarms": [
    "eve",
@@ -86,36 +36,6 @@
    "none"
   ],
   "f": "auto-officialp5673-3",
-  "time": "",
-  "timed": false
- },
- "auto-officialp5728": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-officialp5728",
-  "time": "",
-  "timed": false
- },
- "auto-officialp5728-2": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-officialp5728-2",
-  "time": "",
-  "timed": false
- },
- "auto-officialp5731": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-officialp5731",
   "time": "",
   "timed": false
  },
