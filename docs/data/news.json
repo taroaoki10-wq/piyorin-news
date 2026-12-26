@@ -50,11 +50,16 @@
    {
     "source": "RBB TODAY",
     "url": "https://www.rbbtoday.com/release/prtimes2-today/20261226/1437708.html"
+   },
+   {
+    "source": "時事ドットコム",
+    "url": "https://www.jiji.com/jc/article?k=000000274.000124425&g=prt"
    }
   ],
   "merged_ids": [
    "n20261225-cc042202",
    "n20261226-07d1fbc6",
+   "n20261226-5690e8fd",
    "n20261226-c4695d43"
   ]
  },
@@ -77,6 +82,14 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZmtDdmJ4aURjTGlEWTVLLVVFc085T2xlcnlLdVpBang0QVZybzRza2VpSFM2U0E4Ti10MjdzZlotR240a281ZkxsSUFsZlZOeWk1SWo0TUM3RzdDSks4TUNLOW9CLU1qQ1FyRDdrZjE1TlBORmlsQg?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtR3NhWlQ3WGlsNXExOVM3SnFCblZuWTRhbDYyTC11LU5SMGVNQXNXTEQ1alU5c2dMSkpyTzRpYW56UXl2dTZJU1kzY1VLV0ZiX1NsbDRoMDcyVFFCMENKSFdlVkJTVzZXZlBJcmR6WXY4Y2JoMWNua2FiX24?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4STQ4aG1mWXNTckFVRnpxclFWbE5hbWk3Wno5TGJFSlhJWW1XbzVsQm9UYzZ5d0czY0ZkMjVJN1ZmbEQ3OEdOZVFKMy13cXJNRU1QM1hCc3BKN2JCVk5DN3RRN3JBS2piSWJnN0x4ZS03eFVfRGVheHozeWQ?oc=5"
    }
   ],
   "dv": 3,
@@ -112,6 +125,10 @@
    {
     "source": "Yahoo!ニュース",
     "url": "https://news.yahoo.co.jp/articles/237b979b13cf6161460bc6804c3228b6e9c0f403/images/000"
+   },
+   {
+    "source": "千葉テレビ放送株式会社",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IVTB2LWtpM3JIYnk1TEtLSDhMQ2hPd3M2ZlZNaXFjRzZGaWZVeVFLTTBMeXM2RWZPZlYzTm8yYVdHQmtpLUREWmlCMlgxWmN4VGFkajQ4Rm4yUjV2RkpF?oc=5"
    }
   ],
   "merged_ids": [
