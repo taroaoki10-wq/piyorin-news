@@ -34,9 +34,26 @@
    {
     "source": "朝日新聞デジタル",
     "url": "https://www.asahi.com/and/pressrelease/17166912"
+   },
+   {
+    "source": "とれまがニュース",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05SUpsM0R6ZTFTR1VlS3hjTnRHUmd2V2JmMWdsa0NMN3Fha2E1QnBnVGFEWG9kNXlSRl9xQU02emhacUN0Nm9HOUJMU3lZUTMwT29rQzhqY0FSX3pKb3RMWmlMdw?oc=5"
+   },
+   {
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mZ2ZvZkQ0Ny0taE16b3FPbEJvaDc3ams4VTVaQ0taWjlxSlFPWEs0dndsQlJ1MzdvTHpZdktsd1VqUUpvZ3d4UXh0aU5KTUlPWEpDeUVFYlNYUmtaTGVHaFk2THkxSmllZ3dCRnYzRDJzZU90Snc?oc=5"
+   },
+   {
+    "source": "クレアウェブ",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jVnNJYTN5dUJpRkV5MHp4VzZDVTZ4cWFXTElCb1lxNzVFUkY1eFZKcnRIZm9ZU3BtRENuT0pVc3g2QVVIaWJYVzYyaHFOc2poTXB2Zzktb0s5dl9EbHlVeVFZN2NOaE1QUkdQNUFCV1BfZw?oc=5"
+   },
+   {
+    "source": "RBB TODAY",
+    "url": "https://www.rbbtoday.com/release/prtimes2-today/20261226/1437708.html"
    }
   ],
   "merged_ids": [
+   "n20261225-cc042202",
    "n20261226-07d1fbc6",
    "n20261226-c4695d43"
   ]
