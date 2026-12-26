@@ -774,14 +774,25 @@
  },
  {
   "id": "auto-officialp5781",
-  "title": "ぴよりんおでかけセット",
+  "title": "ぴよりんおでかけセット販売（京王新宿）",
   "start": "2027-01-18",
   "end": "2027-01-20",
   "place": "京王百貨店 新宿店 7階 大催場",
   "kind": "sale",
   "url": "https://piyorin.com/news/p5781/",
-  "auto": true,
-  "src": "official-p5781"
+  "src": "official-p5781",
+  "auto": true
+ },
+ {
+  "id": "auto-officialp5781-2",
+  "title": "ぴよりんグッズ販売（京王新宿）",
+  "start": "2027-01-18",
+  "end": "2027-01-20",
+  "place": "京王百貨店 新宿店",
+  "kind": "sale",
+  "url": "https://piyorin.com/news/p5781/",
+  "src": "official-p5781",
+  "auto": true
  },
  {
   "id": "auto-officialp5673",

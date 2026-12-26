@@ -59,6 +59,16 @@
   "time": "",
   "timed": false
  },
+ "auto-officialp5781-2": {
+  "alarms": [
+   "eve",
+   "morning",
+   "none"
+  ],
+  "f": "auto-officialp5781-2",
+  "time": "",
+  "timed": false
+ },
  "e-wolfy-village": {
   "alarms": [
    "eve",
