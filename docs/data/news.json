@@ -1,5 +1,49 @@
 [
  {
+  "id": "official-p5781",
+  "date": "2026-12-26",
+  "cat": "official",
+  "title": "「ぴよりん」が東京におでかけ！京王百貨店新宿店にて『ぴよりんおでかけセット』を3日間限定で販売！",
+  "source": "ぴよりん公式サイト",
+  "url": "https://piyorin.com/news/p5781/",
+  "related": [
+   {
+    "source": "PR TIMES",
+    "url": "https://prtimes.jp/main/html/rd/p/000000274.000124425.html"
+   },
+   {
+    "source": "prtimes.com",
+    "url": "https://prtimes.com/main/html/rd/p/000000274.000124425.html"
+   }
+  ],
+  "merged_ids": [
+   "n20261226-c4695d43"
+  ]
+ },
+ {
+  "id": "n20261226-67a6b41e",
+  "date": "2026-12-26",
+  "cat": "media",
+  "title": "京王百貨店新宿店「ぴよりんおでかけセット」｜名古屋のひよこ型生スイーツ2個が東京に登場",
+  "source": "Dtimes",
+  "url": "https://dtimes.jp/post-1525569/",
+  "related": [
+   {
+    "source": "dtimes",
+    "url": "https://dtimes.jp/post-1525569/"
+   }
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-26",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261225-7e655844",
   "date": "2026-12-25",
   "cat": "media",
@@ -44,6 +88,24 @@
    "ok": true,
    "why": "題にぴよりん",
    "t": "2026-12-25",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261225-3c4ef525",
+  "date": "2026-12-25",
+  "cat": "media",
+  "title": "ぴよりん、1月18日から京王百貨店新宿店の催事に出店",
+  "source": "news.dellows.jp",
+  "url": "https://news.dellows.jp/1871790/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-26",
    "by": "rule",
    "k": "本題"
   }
@@ -12336,56 +12398,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりんの手づくり体験イベント開催。",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260309-325ec9c7",
-  "date": "2026-03-09",
-  "cat": "press",
-  "title": "【ぴよりん】が三重県に初めておでかけ！JR伊勢市駅にて「伊勢茶ぴよりんおでかけセット」販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000170.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりンの三重県初上陸と販売。",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260303-b39d01b5",
-  "date": "2026-03-03",
-  "cat": "press",
-  "title": "想いを包む、やさしく甘いホワイトデーぴよりん",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000167.000124425.html",
-  "related": [
-   {
-    "source": "CLASSY.[クラッシィ]",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5UHBMUjg3eG5vU1BpeF9XUFZWN2dJWjBZeDZOb3RpaGd6ZXBNWlMzQ3poaHVVTVlBZmR5QnEwcFlmb0tjTWFTVmJUWkxzS1QtZjZIc1RoZw?oc=5"
-   }
-  ],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ホワイトデーぴよりんは季節限定商品",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260226-2a37f192",
-  "date": "2026-02-26",
-  "cat": "press",
-  "title": "つくって楽しい、食べておいしい！「ぴよりん」手づくり体験を「イオンモール浜松志都呂」「イオンモール浜松市野」にて開催決定",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000159.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりん手づくり体験イベントの開催",
    "t": "2026-10-15"
   }
  }

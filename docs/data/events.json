@@ -773,6 +773,17 @@
   "auto": true
  },
  {
+  "id": "auto-officialp5781",
+  "title": "ぴよりんおでかけセット",
+  "start": "2027-01-18",
+  "end": "2027-01-20",
+  "place": "京王百貨店 新宿店 7階 大催場",
+  "kind": "sale",
+  "url": "https://piyorin.com/news/p5781/",
+  "auto": true,
+  "src": "official-p5781"
+ },
+ {
   "id": "auto-officialp5673",
   "title": "dancyu祭2027 in 京都 ぴよりん おでかけセット販売（1月23日）",
   "start": "2027-01-23",
