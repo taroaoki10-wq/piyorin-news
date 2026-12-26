@@ -26,9 +26,18 @@
    {
     "source": "ニコニコニュース",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YOWxmS3lNU3gzMHJYUXVNdnE0R3dCejBxU0tiMWtWdjV5MlhzbGdWNHAtd3BuRHc5RWxVRGFsRDdMWVd2YWdQUlFIeHFxTWFRVDNEVzBCUUlaZGtTN2pFTm1TTDNyajYweTVZMUtuQ3dUYkw4bXJyblQwNA?oc=5"
+   },
+   {
+    "source": "毎日新聞",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40NmNzN0JUQUhrRHdyWHRKQ2hnNlZTLVQySUQzemVsaFQxN2lhU0ZXRV9RUl94NC0zUlREMkVEdEt4aXNkMDZPN2lNVXk2VDJ2TGtNSlVkOGdITm9lRDBHWFh5VjQzc3FC?oc=5"
+   },
+   {
+    "source": "朝日新聞デジタル",
+    "url": "https://www.asahi.com/and/pressrelease/17166912"
    }
   ],
   "merged_ids": [
+   "n20261226-07d1fbc6",
    "n20261226-c4695d43"
   ]
  },
@@ -47,6 +56,10 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKX0hFWGg1RDRfRGxyb3lFcFpucEl3NXQwNVh2WlVhS2lqUHpFUjUzLUFqR3FueFBxYjJvVDRNRC00cVU3akVxZV9sY2trb2d0eTVzN0JiNWgxeE1sUXRZ?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZmtDdmJ4aURjTGlEWTVLLVVFc085T2xlcnlLdVpBang0QVZybzRza2VpSFM2U0E4Ti10MjdzZlotR240a281ZkxsSUFsZlZOeWk1SWo0TUM3RzdDSks4TUNLOW9CLU1qQ1FyRDdrZjE1TlBORmlsQg?oc=5"
    }
   ],
   "dv": 3,
@@ -78,6 +91,10 @@
    {
     "source": "dメニューニュース",
     "url": "https://topics.smt.docomo.ne.jp/article/huffingtonpost/life/huffingtonpost-6b2ccfbae4b0a3316b85d3a7"
+   },
+   {
+    "source": "Yahoo!ニュース",
+    "url": "https://news.yahoo.co.jp/articles/237b979b13cf6161460bc6804c3228b6e9c0f403/images/000"
    }
   ],
   "merged_ids": [
@@ -640,6 +657,10 @@
    {
     "source": "Ameba News [アメーバニュース]",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CNExQY0hXVjluUmN0SXAwbmtXQTFfTWdueGpKUnpNVm05LWxNdDBnbHlVeGlnNldmeHlKQ3hfM1oxT21RSWR6V1ZRYmJRRmk2dGQ0ZWQxMHlXUQ?oc=5"
+   },
+   {
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FYks2c0J6czZnemd6aXRSeVpyWXp1OXdSajlVRVBPS2hIdjBFUU9xazJYUFBBZk92NjNHb1ZtdWJQN0wwczBrMXJtZ0pDdEgwcDVSdmxVcC1lUWExQjFJdnkycURySDItTUx6LTVDbVFadnlMM2c?oc=5"
    }
   ],
   "dv": 3,
