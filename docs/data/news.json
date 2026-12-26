@@ -54,11 +54,20 @@
    {
     "source": "時事ドットコム",
     "url": "https://www.jiji.com/jc/article?k=000000274.000124425&g=prt"
+   },
+   {
+    "source": "AERA DIGITAL",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0OGwwdTd6RW54MmJKbktjb004bXE0UmE3NTZFVDF5RVNodldPOHI3X01Od24tU0RlcTRTWkYxYlJmRVlBcWJMdUhpekp1Z3hEVW9GT0FScV9yZw?oc=5"
+   },
+   {
+    "source": "毎日新聞デジタル",
+    "url": "https://mainichi.jp/articles/20261226/pr2/00m/020/064000c"
    }
   ],
   "merged_ids": [
    "n20261225-cc042202",
    "n20261226-07d1fbc6",
+   "n20261226-17986114",
    "n20261226-5690e8fd",
    "n20261226-c4695d43"
   ]
@@ -90,6 +99,14 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4STQ4aG1mWXNTckFVRnpxclFWbE5hbWk3Wno5TGJFSlhJWW1XbzVsQm9UYzZ5d0czY0ZkMjVJN1ZmbEQ3OEdOZVFKMy13cXJNRU1QM1hCc3BKN2JCVk5DN3RRN3JBS2piSWJnN0x4ZS03eFVfRGVheHozeWQ?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yN2xKWWdFMEk5TkE1dVlLM2l6c3I5NndvaERJRzNUQWRpZEZDdHNyNXhqV2FkN2NxQTVKWk1ENUJDMXE3aWdSX1NWVm5sOElyekl2OWFXbXh0Tm1IeEtHYUVWeW51MHdTUXJQeFRqRjN6VWxuUW5IcW80cms?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vWnJxVWU2aU5NSWlhRmI1NjBYRGU1NHFoWFV3dDlfMkRIbFpSbzhKaTRGTnhfa2VRRmxIWXhkcFJZeVV1ODQ2NF9ValA1ZWxiT29oMDFtaHJtaW9LUlhpLTBqTnRob0NLRldIX0VLbF8xSTZLMWJsek5rNVE?oc=5"
    }
   ],
   "dv": 3,
