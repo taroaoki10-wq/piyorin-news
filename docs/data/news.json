@@ -1,5 +1,23 @@
 [
  {
+  "id": "n20261223-d48197ef",
+  "date": "2026-12-27",
+  "cat": "media",
+  "title": "ころころぴよりん立体チャームに新色が仲間入り ＋ リニューアル！（ジェイアール東海フードサービス株式会社 プレスリリース）",
+  "source": "財経新聞",
+  "url": "https://www.zaikei.co.jp/releases/3780819/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-27",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "official-p5781",
   "date": "2026-12-26",
   "cat": "official",
@@ -733,6 +751,10 @@
    {
     "source": "ニコニコニュース",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FYks2c0J6czZnemd6aXRSeVpyWXp1OXdSajlVRVBPS2hIdjBFUU9xazJYUFBBZk92NjNHb1ZtdWJQN0wwczBrMXJtZ0pDdEgwcDVSdmxVcC1lUWExQjFJdnkycURySDItTUx6LTVDbVFadnlMM2c?oc=5"
+   },
+   {
+    "source": "モデルプレス",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11NHpUM3dzUW1LTXdjenJEemg0WkkxVUN6LWwxV3JPWWZqR0ZLUnJzR1RKQ1FQUWJFcDJUbXJhWEwxUkExTmdKcGNUUWI?oc=5"
    }
   ],
   "dv": 3,
@@ -12506,21 +12528,6 @@
    "ok": true,
    "why": "ぴよりんのホワイトデー新商品企画",
    "t": "2026-10-21"
-  }
- },
- {
-  "id": "n20260313-525e9d43",
-  "date": "2026-03-13",
-  "cat": "press",
-  "title": "つくって楽しい、食べておいしい！「ぴよりん」手づくり体験を「イオンモール扶桑」にて開催決定",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000164.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの手づくり体験イベント開催。",
-   "t": "2026-10-15"
   }
  }
 ]
