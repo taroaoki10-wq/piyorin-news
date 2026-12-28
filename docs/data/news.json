@@ -1,5 +1,31 @@
 [
  {
+  "id": "n20261228-09c59b19",
+  "date": "2026-12-28",
+  "cat": "media",
+  "title": "オノマトペ、KOGASHI、ぴよりんも登場！駅弁大会は駅弁だけじゃない。日本各地の「うまいもの」が大集結",
+  "source": "Digital PR Platform",
+  "url": "https://digitalpr.jp/r/151915",
+  "related": [
+   {
+    "source": "デジタルPRプラットフォーム",
+    "url": "https://digitalpr.jp/r/151915"
+   }
+  ],
+  "merged_ids": [
+   "n20261228-f2114463"
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-28",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261223-d48197ef",
   "date": "2026-12-27",
   "cat": "media",
@@ -12545,21 +12571,6 @@
    "ok": true,
    "why": "春限定のさくらぴよりん新商品の記事",
    "t": "2026-11-12"
-  }
- },
- {
-  "id": "n20260315-019d6e2a",
-  "date": "2026-03-15",
-  "cat": "media",
-  "title": "ひよこ型スイーツ「ホワイトデーぴよりん」紅茶＆チョコレートの濃厚プリン、名古屋限定で",
-  "source": "FASHOIN PRESS",
-  "url": "https://www.fashion-press.net/news/143901",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんのホワイトデー新商品企画",
-   "t": "2026-10-21"
   }
  }
 ]
