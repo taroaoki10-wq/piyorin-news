@@ -10,9 +10,18 @@
    {
     "source": "デジタルPRプラットフォーム",
     "url": "https://digitalpr.jp/r/151915"
+   },
+   {
+    "source": "Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tcTVoUjFCOHlzV3N4RjBLVW1QejhKOU9wQzdzd1BLS0hRLUVfQ0NWZkU1THVOTUFuZWJiOU8yd29nUjBpYUw4UERmSkxWbTdGSE5lRXNUbkxidVc1SVUteG9mVXEydko2TXpxWWlB?oc=5"
+   },
+   {
+    "source": "CNET Japan",
+    "url": "https://japan.cnet.com/release/31236521/"
    }
   ],
   "merged_ids": [
+   "n20261228-1f96a529",
    "n20261228-f2114463"
   ],
   "dv": 3,
@@ -39,6 +48,24 @@
    "ok": true,
    "why": "題にぴよりん",
    "t": "2026-12-27",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261227-0a282ae5",
+  "date": "2026-12-27",
+  "cat": "media",
+  "title": "写真：オノマトペ、KOGASHI、ぴよりんも登場！駅弁大会は駅弁だけじゃない。日本各地の「うまいもの」が大集結 | Digital PR Platform | 沖縄タイムス＋プラス",
+  "source": "沖縄タイムス",
+  "url": "https://www.okinawatimes.co.jp/articles/gallery/1998376",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-28",
    "by": "rule",
    "k": "本題"
   }
@@ -12556,21 +12583,6 @@
    "ok": true,
    "why": "ぴよりんの新商品「さくらぴよりん」の紹介。",
    "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260319-ada2f810",
-  "date": "2026-03-19",
-  "cat": "media",
-  "title": "春限定ひよこ型スイーツ「さくらぴよりん」桜風味ババロアやさくら餡のもちもちジュレ入り、名古屋で",
-  "source": "ファッションプレス",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13T1RsVTVfazh3U1I2cmt0YVg5SUV1WEhGbkpHZnRsN0xDVXhRUGdETXZ0akJFNmFPUThXYU45SDVDbGlSdVVJbHlpUmFtQ3NXRWNV?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "春限定のさくらぴよりん新商品の記事",
-   "t": "2026-11-12"
   }
  }
 ]
