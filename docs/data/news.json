@@ -765,6 +765,10 @@
    {
     "source": "ライブドアニュース",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IYVJDRW9FMWl5bHRaNXVaTXA4aUJRTWh3VjJwWGJfdm9vRnd6ZXdCMzVEeHRXQWhLaS04cHpZRWFsVzdRd0tHdFZrOWhIMnY3RlpsLVNfQkRCV3JVU0NFd19oWjYwek9vMmtDTU5sc3NGVldHZXFhQWQ3ako?oc=5"
+   },
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WQm53QWJLakU2RzFERWZ6N292Y2I1ckE3MlIydkQ5SmoyelItV1NlMUk2WjFORmFDcnFpME9KV2NXaG9oX0R1U1NXT2l0RVcyZGZBN1pMYUQ1Nlp5dHc?oc=5"
    }
   ],
   "dv": 3,
@@ -12603,18 +12607,18 @@
   }
  },
  {
-  "id": "n20260319-4d68d3aa",
+  "id": "n20260319-ada2f810",
   "date": "2026-03-19",
-  "cat": "press",
-  "title": "ふんわり甘い、春いろ「さくらぴよりん」",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000168.000124425.html",
+  "cat": "media",
+  "title": "春限定ひよこ型スイーツ「さくらぴよりん」桜風味ババロアやさくら餡のもちもちジュレ入り、名古屋で",
+  "source": "ファッションプレス",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13T1RsVTVfazh3U1I2cmt0YVg5SUV1WEhGbkpHZnRsN0xDVXhRUGdETXZ0akJFNmFPUThXYU45SDVDbGlSdVVJbHlpUmFtQ3NXRWNV?oc=5",
   "related": [],
   "jg": {
    "v": 1,
    "ok": true,
-   "why": "ぴよりんの新商品「さくらぴよりん」の紹介。",
-   "t": "2026-10-15"
+   "why": "春限定のさくらぴよりん新商品の記事",
+   "t": "2026-11-12"
   }
  }
 ]
