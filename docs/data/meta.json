@@ -1,1 +1,1 @@
-{"updatedAt": "2026-12-31T02:48+09:00", "added": 1, "sources": {"公式サイト": 12, "PR TIMES": 175, "Googleニュース": 95, "Googleニュース（7日）": 68, "Googleニュース（1日）": 20, "Bingニュース": 11, "Bingニュース（7日）": 6, "公式X": 4}, "errors": []}
+{"updatedAt": "2026-12-31T03:51+09:00", "added": 1, "sources": {"公式サイト": 12, "PR TIMES": 175, "Googleニュース（7日）": 70, "Googleニュース（1日）": 21, "Bingニュース": 11, "Bingニュース（7日）": 6, "公式X": 4}, "errors": ["Googleニュース: HTTP Error 429: Too Many Requests"]}
