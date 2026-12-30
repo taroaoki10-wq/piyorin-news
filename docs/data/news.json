@@ -125,6 +125,26 @@
    {
     "source": "産経ニュース",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHJiMXBjVHRMSlZONFNSZW9PeEZHVkFyT21xMmNkOW5WalR5Mm43QXdYNWdvZzMtR0E5NjRKRnZiUmpRNGYyNFJXM2xaY0VYcmdkTlZTd1V6ZFotN1VRNUhCQ000RktydWM4aDBNOUlqUy1OM1F2dXNOVGJNRWlmempNN1Q0TGFaZUEwaWpvZkZHdlNKRG96UVNtcVctbUdPb3c?oc=5"
+   },
+   {
+    "source": "産経ニュース",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tWWJub0ZORnZmczFnVkVyZFZILVZZUXVsb0pDUGF5LVM0Q3lfTlZ0OXJyYTRlRmthWmhwRUNadlY1NDBIaEx3MktwMG1jWTZkbXJjblN5a0NrY3RHcERXalBFY0praVJ6dVI3QndXcVcxMTFydnc?oc=5"
+   },
+   {
+    "source": "オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42VmltaG5IYWR5RmRadDVzdVJLNnlmVXptdTNWYUkyY2FlS25QZUs1TXhnNmFGcllHSUxlRVFySFBITGFYQWlFLXRwWTNzWi1nMVQzMW13?oc=5"
+   },
+   {
+    "source": "オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fbGpLU1E3XzYxbU1YakFEVTlfWEt1WmowWHFxa2tnRmQ3dEdfV3lOYnRWcktFWTBTSE5sRWw0ZklvOWhHSFVzZTNOOHNLNkcwX2swbEZKekZkdw?oc=5"
+   },
+   {
+    "source": "オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DZHNSU0V2RjQtY1ZOU3R4R0JtNU9kbkUzbkwxX3JYWm8zVmM1ZVZfdzFGcG5yT0tIUXEzTFZzV0tFdjhPNk1SUFh3bmtmcjZPaThjcHRVTkEzdw?oc=5"
+   },
+   {
+    "source": "オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLbER6cFRNNnhMaTRPSm5KdnNyVlFhN0xJVnJnWlpiZlAwWE91dzFKM1dfVnBxQ2VPa0U4ZWV6NzRCaGxleklIYmljX20yM3hLWGVMSlJTdzdZZw?oc=5"
    }
   ],
   "merged_ids": [
@@ -140,6 +160,24 @@
    "k": "本題"
   },
   "dv": 3
+ },
+ {
+  "id": "n20261229-bd42c2eb",
+  "date": "2026-12-29",
+  "cat": "media",
+  "title": "正月限定『賀正ぴよりん』が今年も登場 新年の幕開けを華やかに彩る",
+  "source": "産経ニュース",
+  "url": "https://www.sankei.com/article/20261230-RBZX6LZFCBNLDHHXYHT6KEMPO4/?outputType=theme_oriconnews",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-30",
+   "by": "rule",
+   "k": "本題"
+  }
  },
  {
   "id": "n20261228-09c59b19",
@@ -12648,39 +12686,18 @@
   }
  },
  {
-  "id": "n20260323-e3048c69",
+  "id": "n20260323-3de870c4",
   "date": "2026-03-23",
-  "cat": "press",
-  "title": "名古屋の新たな名所を目指せ！中川運河に７mの【巨大ぴよりんバルーン】出現！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000171.000124425.html",
+  "cat": "media",
+  "title": "名古屋・中川運河に「巨大ぴよりんバルーン」出現。JRがクラファン始動、返礼品に新店舗招待券・手づくり体験など",
+  "source": "トラベル Watch",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhVFNaLXpPeEpmWi10YXNKOFplN2k2VFVjV2QySjQtWGxKelNIMUZOcWN5d0draVdpMFU0UWJqTGI1ZEZPMWZ2LTBxdllZRGhqOWZjLTRVSlJfbVJqZzlYdDlyb3VDNVU0?oc=5",
   "related": [],
   "jg": {
    "v": 1,
    "ok": true,
-   "why": "中川運河に設置される巨大ぴよりんバルーン。",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260926-3e9268bd",
-  "date": "2026-03-23",
-  "cat": "media",
-  "title": "名古屋「ぴよりん」巨大バルーン登場へ…実物の約100万“ぴよ”分・高さ約7メートル 設置概要など発表・クラウドファンディング開始【詳細】",
-  "source": "山陽新聞",
-  "url": "https://www.sanyonews.jp/article/1893232",
-  "related": [
-   {
-    "source": "sanyonews.jp",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OWnIyS1pLSXBOQnRCd2RXa1ZSaU9JMVRFVHJJc1F5U285azR3WHVPYlZkMDhlNlBuV3hiY1VjUldvaTZxNHJ3NDQ4Z3NiNGpvNUE?oc=5"
-   }
-  ],
-  "dv": 3,
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "巨大ぴよりんバルーンの設置概要発表。",
-   "t": "2026-10-15"
+   "why": "巨大ぴよりんバルーンとJRのクラファンの記事",
+   "t": "2026-11-12"
   }
  }
 ]

@@ -1,17 +1,38 @@
 [
  {
-  "id": "n20260323-3de870c4",
+  "id": "n20260323-e3048c69",
   "date": "2026-03-23",
-  "cat": "media",
-  "title": "名古屋・中川運河に「巨大ぴよりんバルーン」出現。JRがクラファン始動、返礼品に新店舗招待券・手づくり体験など",
-  "source": "トラベル Watch",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhVFNaLXpPeEpmWi10YXNKOFplN2k2VFVjV2QySjQtWGxKelNIMUZOcWN5d0draVdpMFU0UWJqTGI1ZEZPMWZ2LTBxdllZRGhqOWZjLTRVSlJfbVJqZzlYdDlyb3VDNVU0?oc=5",
+  "cat": "press",
+  "title": "名古屋の新たな名所を目指せ！中川運河に７mの【巨大ぴよりんバルーン】出現！",
+  "source": "PR TIMES",
+  "url": "https://prtimes.jp/main/html/rd/p/000000171.000124425.html",
   "related": [],
   "jg": {
    "v": 1,
    "ok": true,
-   "why": "巨大ぴよりんバルーンとJRのクラファンの記事",
-   "t": "2026-11-12"
+   "why": "中川運河に設置される巨大ぴよりんバルーン。",
+   "t": "2026-10-15"
+  }
+ },
+ {
+  "id": "n20260926-3e9268bd",
+  "date": "2026-03-23",
+  "cat": "media",
+  "title": "名古屋「ぴよりん」巨大バルーン登場へ…実物の約100万“ぴよ”分・高さ約7メートル 設置概要など発表・クラウドファンディング開始【詳細】",
+  "source": "山陽新聞",
+  "url": "https://www.sanyonews.jp/article/1893232",
+  "related": [
+   {
+    "source": "sanyonews.jp",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OWnIyS1pLSXBOQnRCd2RXa1ZSaU9JMVRFVHJJc1F5U285azR3WHVPYlZkMDhlNlBuV3hiY1VjUldvaTZxNHJ3NDQ4Z3NiNGpvNUE?oc=5"
+   }
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 1,
+   "ok": true,
+   "why": "巨大ぴよりんバルーンの設置概要発表。",
+   "t": "2026-10-15"
   }
  },
  {
