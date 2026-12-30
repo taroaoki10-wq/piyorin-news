@@ -35,6 +35,18 @@ test('限定は、場所の案内で分ける',()=>{
   assert.equal(r('JR東海MARKET','JR東海MARKET'),0);
   assert.equal(r('岡山髙島屋',''),1);
 });
+test('店ごとに分かれたクッキー缶の予定：名前は 1 つ・その日に売っている店だけ',()=>{
+  const n='ひよりの手作りクッキー缶(お正月ver.)',ev=[
+    {id:'a1',title:n+' アトリエ店販売',start:'2026-12-26',end:'2026-12-26',kind:'release',place:'ぴよりんshopアトリエ店（JR勝川駅）'},
+    {id:'a2',title:n+' 店頭販売',start:'2027-01-01',end:'2027-01-01',kind:'release',place:'ぴよりんshop（JR名古屋駅）'}];
+  const at=d=>B.limitedFor(ev,d,{},'cookie');
+  assert.deepEqual(names(at('2026-12-30')),[n]);
+  assert.equal(B.limitedRank(at('2026-12-30')[0],ATELIER),0);
+  assert.equal(B.limitedRank(at('2026-12-30')[0],SHOP),2);
+  assert.equal(at('2027-01-02').length,1);
+  for(const s of [ATELIER,SHOP])assert.equal(B.limitedRank(at('2027-01-02')[0],s),0);
+  assert.equal(B.itemName('ぴよりんvillage'),'ぴよりんvillage');
+});
 const rec=(id,date,shop,items)=>B.normalize({id,date,shop,items,createdAt:1,updatedAt:1},1);
 test('前に入力した場所と名前：決まった物・限定・消した候補は出さない',()=>{
   const l=[rec('aaaa1','2026-12-01','アスティ静岡',[{cat:'goods',name:'トートバッグ'},{cat:'piyorin',name:'定番ぴよりん'}]),

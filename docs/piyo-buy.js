@@ -111,6 +111,9 @@
     // 「ミルクティーぴよりん 販売（アトリエ店限定）」のように、かっこが後ろに付いても「販売」を外す（2026-11-24）
     const m=t.match(/\s*([（(][^（()）]*[）)])$/);
     if(m){const base=t.slice(0,m.index),cut=base.replace(SALE_END,'').trim();if(cut&&cut!==base.trim())t=cut+m[1]}
+    // 「クッキー缶(お正月ver.) アトリエ店販売」「〜 店頭販売」のように、売る所が後ろに付いても同じ商品名にする（2026-12-30）
+    const u=t.replace(/\s+(?:(?:ぴよりん\s*)?(?:shop\s*)?アトリエ店|(?:ぴよりん\s*)?(?:shop|village)|店頭|オンライン)$/i,'').trim();
+    if(u.length>=4)t=u;
     return t||str(title,80);
   }
   // 予定が どの分類の買える物か（買える物でなければ null）
@@ -146,16 +149,20 @@
   // 買った日に売っている限定の物（と、その前後 7 日に終わった・始まる物）
   function limitedFor(events,date,memo,cat,range=7){
     if(!Array.isArray(events)||!isDate(date))return [];
-    const lo=range==null?'0000-01-01':addDays(date,-range),hi=range==null?'9999-12-31':addDays(date,range),out=[],seen=new Set();
+    const lo=range==null?'0000-01-01':addDays(date,-range),hi=range==null?'9999-12-31':addDays(date,range),out=[],seen=new Map();
     for(const e of events){
       const c=eventCat(e);if(!c||(cat&&c!==cat)||!isDate(e.start))continue;
       const end=isDate(e.end)?e.end:e.start,open=isOpen(e),last=lastDay(e);
       if(last<lo||e.start>hi)continue;
-      const name=itemName(e.title);if(seen.has(c+name))continue;seen.add(c+name);
+      const name=itemName(e.title),on=e.start<=date&&date<=last,had=seen.get(c+name);
+      // 同じ物を店ごとに分けて知らせた予定（アトリエ店 12/26〜・名古屋駅 1/1〜）は 1 つにし、その日に売っている店だけをつなぐ
+      if(had&&!(on&&!had.onSale)){if(on&&had.onSale&&e.place&&!had.place.includes(e.place))had.place=had.place?had.place+'、'+str(e.place,60):'';continue}
       const m=memo&&(memo[e.src]||memo[e.id]);
       const prices=memoPrices(m&&m.memo);
-      out.push({id:e.id,cat:c,name,start:e.start,end,open,place:str(e.place,60),url:e.url||'',
-        onSale:e.start<=date&&date<=last,prices,price:prices.length?prices[0].price:null});
+      if(had)out.splice(out.indexOf(had),1);
+      const row={id:e.id,cat:c,name,start:e.start,end,open,place:str(e.place,60),url:e.url||'',
+        onSale:on,prices,price:prices.length?prices[0].price:null};
+      out.push(row);seen.set(c+name,row);
     }
     return out.sort((a,b)=>(b.onSale-a.onSale)||(a.start<b.start?1:-1));
   }
@@ -723,7 +730,9 @@
     it._pf='';
     if(x.price!=null){it.price=x.price;it.amount=null}
     else if(!(it.price!==''&&it.price!=null))fillPast(it);
-    if(!form.shop&&x.place&&!/、/.test(x.place))form.shop=x.place;
+    // 場所がまだなら、売っている所が 1 つのときだけ入れる（決まった店は、選択肢と同じ名前で）
+    const ks=B.placeKeys(x.place);
+    if(!form.shop&&x.place&&ks.length<2&&!/、/.test(x.place))form.shop=ks.length?B.SHOPS.find(s=>s.key===ks[0]).name:x.place;
   }
   async function submit(more){
     pull();const f=form;
