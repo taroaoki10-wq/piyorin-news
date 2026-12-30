@@ -1,1 +1,1 @@
-{"updatedAt": "2026-12-30T15:49+09:00", "added": 4, "sources": {"公式サイト": 12, "PR TIMES": 175, "Googleニュース": 95, "Googleニュース（7日）": 67, "Googleニュース（1日）": 21, "Bingニュース": 11, "Bingニュース（7日）": 7, "公式X": 0}, "errors": []}
+{"updatedAt": "2026-12-30T18:35+09:00", "added": 1, "sources": {"公式サイト": 12, "PR TIMES": 175, "Googleニュース": 95, "Googleニュース（7日）": 67, "Googleニュース（1日）": 20, "Bingニュース（7日）": 6, "公式X": 0}, "errors": ["Bingニュース: not well-formed (invalid token): line 1, column 41"]}
