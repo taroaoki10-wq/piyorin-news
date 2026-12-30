@@ -651,15 +651,15 @@
     const hit=lim.find(x=>x.name===it.name);
     $('buy-h').textContent=f.id?'記録を直す':'ぴよりんを記録する';
     $('buy-form').innerHTML=`
-      <section class="set-sec"><h3>どこで</h3>
-        <div class="by-chips">${shops.map(s=>{const c=chip(`data-shop="${esc(s)}"`,s,f.shop===s);return used.includes(s)?delChip(c,'shop',s):c}).join('')}</div>
-        <label class="by-fld"><span>場所（自由に入力もできます）</span><input type="text" id="by-shop" value="${esc(f.shop)}" maxlength="60" placeholder="例：アスティ静岡"></label>
-        ${shopDef&&shopDef.slots.length?`<p class="by-lab">${esc(shopDef.short)}の販売の回（選ぶと買った時刻に入ります。選ばなくても記録できます）</p><div class="by-chips">${chip('data-noslot','選ばない',!shopDef.slots.some(s=>f.time===B.slotTime(s)))}${shopDef.slots.map(s=>chip(`data-slot="${s}"`,s+' の回',f.time===B.slotTime(s))).join('')}</div>`:''}
-      </section>
       <section class="set-sec"><h3>いつ</h3>
         <div class="by-row"><input type="date" id="by-date" value="${esc(f.date)}" max="${B.addDays(B.todayJst(),1)}" aria-label="買った日">
           <input type="time" id="by-time" value="${esc(f.time)}" aria-label="買った時刻（わからなければ空で）"></div>
         <div class="by-chips">${chip('data-day="0"','今日',f.date===B.todayJst())}${chip('data-day="-1"','昨日',f.date===B.addDays(B.todayJst(),-1))}${chip('data-day="-2"','おととい',f.date===B.addDays(B.todayJst(),-2))}${f.date<B.addDays(B.todayJst(),-2)?`<span class="by-past">過去の記録（${esc(f.date.replaceAll('-','.'))}）</span>`:''}</div>
+      </section>
+      <section class="set-sec"><h3>どこで</h3>
+        <div class="by-chips">${shops.map(s=>{const c=chip(`data-shop="${esc(s)}"`,s,f.shop===s);return used.includes(s)?delChip(c,'shop',s):c}).join('')}</div>
+        <label class="by-fld"><span>場所（自由に入力もできます）</span><input type="text" id="by-shop" value="${esc(f.shop)}" maxlength="60" placeholder="例：アスティ静岡"></label>
+        ${shopDef&&shopDef.slots.length?`<p class="by-lab">${esc(shopDef.short)}の販売の回（選ぶと買った時刻に入ります。選ばなくても記録できます）</p><div class="by-chips">${chip('data-noslot','選ばない',!shopDef.slots.some(s=>f.time===B.slotTime(s)))}${shopDef.slots.map(s=>chip(`data-slot="${s}"`,s+' の回',f.time===B.slotTime(s))).join('')}</div>`:''}
       </section>
       <section class="set-sec"><h3>買った物</h3>
         ${sibs.length?`<div class="by-dup"><p>同じ日・同じ場所の記録がほかに ${sibs.length} 件あります（${esc(sibs.flatMap(r=>r.items.map(x=>x.name)).slice(0,4).join('、'))}${sibs.flatMap(r=>r.items).length>4?' など':''}）。</p><button type="button" class="set-act" data-mergeall>この記録に 1 つにまとめる</button></div>`:''}

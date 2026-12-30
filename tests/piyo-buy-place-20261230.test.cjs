@@ -68,7 +68,7 @@ test('書きかけの見分け：打っていなければ同じ・何か入れ�
 });
 test('画面：場所が買った物より先・閉じる道はみな確かめを通る',()=>{
   const js=fs.readFileSync(path.join(__dirname,'..','docs/piyo-buy.js'),'utf8');
-  assert.ok(js.indexOf('<h3>どこで</h3>')<js.indexOf('<h3>いつ</h3>')&&js.indexOf('<h3>いつ</h3>')<js.indexOf('<h3>買った物</h3>'));
+  assert.ok(js.indexOf('<h3>いつ</h3>')<js.indexOf('<h3>どこで</h3>')&&js.indexOf('<h3>どこで</h3>')<js.indexOf('<h3>買った物</h3>'));
   assert.equal(js.split('<h3>どこで</h3>').length,2);
   assert.match(js,/'buy-cancel'\)return askClose\(\)/);
   assert.match(js,/\$\('buy-scrim'\)\.addEventListener\('click',askClose\)/);
