@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import extract_events  # noqa: E402
 import fetch_news  # noqa: E402
-from news_store import page_html, primary_sources, request_url, x_posted, x_title, x_token  # noqa: E402
+from news_store import page_html, primary_sources, request_url, x_posted, x_title  # noqa: E402
 
 MILK_ID = "2122887519435960587"
 MILK_URL = f"https://x.com/piyorin_nagoya/status/{MILK_ID}"
@@ -25,10 +25,9 @@ MILK_JSON = json.dumps({
 
 
 class XReadTest(unittest.TestCase):
-    def test_request_url_and_token(self):
-        self.assertEqual(x_token(MILK_ID), "5598x7ee28m85q")
+    def test_request_url(self):
         self.assertEqual(request_url(MILK_URL),
-                         f"https://cdn.syndication.twimg.com/tweet-result?id={MILK_ID}&lang=ja&token=5598x7ee28m85q")
+                         f"https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2Fpiyorin_nagoya%2Fstatus%2F{MILK_ID}&omit_script=1&lang=ja&dnt=true")
         self.assertEqual(request_url("https://x.com/someone/status/1"), "https://x.com/someone/status/1")  # 公式でない投稿は読まない
 
     def test_posted_time_from_id(self):
@@ -49,6 +48,37 @@ class XReadTest(unittest.TestCase):
                          "【お知らせ📢】 📅11月15日（日）～11月23日（月・祝） villageで「ひよりのお茶会」を開催")
         self.assertEqual(x_title("名古屋駅構内にある『喫茶ボンボヤージュ』が1周年を迎えました！\n次"),
                          "名古屋駅構内にある『喫茶ボンボヤージュ』が1周年を迎えました！")
+
+
+# 公式の埋め込みの口（oEmbed）の答え（2026-12-30 に本物から写した形）
+COOKIE_ID = "2136389093886197886"
+COOKIE_OEMBED = json.dumps({
+    "url": f"https://x.com/piyorin_nagoya/status/{COOKIE_ID}", "author_url": "https://x.com/piyorin_nagoya",
+    "html": '<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【お知らせ📢】<a href="https://x.com/hashtag/a?src=hash&amp;ref_src=b">'
+            '#ひよりの手作りクッキー缶</a>(お正月ver.)が登場🎍<br><br>【販売店舗】<br>12/26(土)～<br>・ぴよりんshopアトリエ店（JR勝川駅）　<br>'
+            '1/1(金・祝)～　<br>・ぴよりんshop（JR名古屋駅）<br><br>※なくなり次第終了となります。 <a href="https://t.co/JvO1akm2Rf">'
+            'pic.twitter.com/JvO1akm2Rf</a></p>&mdash; ぴよりん公式 (@piyorin_nagoya) <a href="https://x.com/x">2026年12月25日</a></blockquote>',
+}, ensure_ascii=False)
+
+
+class XOembedTest(unittest.TestCase):
+    def test_item(self):
+        it = fetch_news.x_item(COOKIE_ID, COOKIE_OEMBED)
+        self.assertEqual((it["date"], it["cat"]), ("2026-12-25", "official"))
+        self.assertIn("ひよりの手作りクッキー缶(お正月ver.)が登場", it["title"])
+
+    def test_page(self):
+        page = page_html(f"https://x.com/piyorin_nagoya/status/{COOKIE_ID}", COOKIE_OEMBED)
+        self.assertIn("<p>12/26(土)～</p><p>・ぴよりんshopアトリエ店（JR勝川駅）</p><p>1/1(金・祝)～</p>", page)
+        self.assertNotIn("pic.twitter", page)
+        self.assertNotIn("&mdash;", page)
+
+    def test_skips_reply_and_other_account(self):
+        d = json.loads(COOKIE_OEMBED)
+        reply = dict(d, html=d["html"].replace("【お知らせ📢】", '<a href="https://x.com/fan">@fan</a> 【お知らせ📢】'))
+        other = dict(d, author_url="https://x.com/fan")
+        for v in (reply, other):
+            self.assertIsNone(fetch_news.x_item(COOKIE_ID, json.dumps(v, ensure_ascii=False)))
 
 
 class XNewsTest(unittest.TestCase):

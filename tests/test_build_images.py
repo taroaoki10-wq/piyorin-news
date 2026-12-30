@@ -68,7 +68,7 @@ class XImage(unittest.TestCase):
         finally:
             b.get = old
         self.assertEqual(img, "https://pbs.twimg.com/media/HXX4e66bkAAkPYj.jpg")
-        self.assertTrue(seen[0].startswith("https://cdn.syndication.twimg.com/tweet-result?id=2122887519435960587"))
+        self.assertTrue(seen[0].startswith("https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2Fpiyorin_nagoya%2Fstatus%2F2122887519435960587"))
 
     def test_x_name(self):
         self.assertEqual(b.x_name("【店舗限定 ぴよりん が登場！】 11/20(金)～ ぴよりんshopアトリエ店 限定「ミルクティーぴよりん」を販売♪"), "ミルクティーぴよりん")

@@ -7,12 +7,13 @@
   // 定番（data/piyo-basics.json と公式サイト 2026-10-25 の値段。変わったら直す）
   const REGULAR={
     piyorin:[
-      {name:'定番ぴよりん',price:450},{name:'いちごぴよりん',price:480},{name:'紅茶ぴよりん',price:480},
-      {name:'チョコぴよりん',price:480},{name:'ももぴよりん',price:480},
-      {name:'ぴよりんDX',price:6500},{name:'ぴよりんアイス',price:null}
+      // at は、公式の案内に載っている取り扱いの店（data/piyo-basics.json の店 1・店 2。無い物は案内がない）
+      {name:'定番ぴよりん',price:450,at:['shop','atelier']},{name:'いちごぴよりん',price:480,at:['shop','atelier']},{name:'紅茶ぴよりん',price:480,at:['shop']},
+      {name:'チョコぴよりん',price:480,at:['shop','atelier']},{name:'ももぴよりん',price:480,at:['atelier']},
+      {name:'ぴよりんDX',price:6500,at:['atelier']},{name:'ぴよりんアイス',price:null}
     ],
-    cookie:[{name:'ひよりの手作りクッキー缶',price:2800}],
-    goods:[{name:'ぴよりんサブレ',price:750},{name:'ぴよりんマシュマロ',price:890}]
+    cookie:[{name:'ひよりの手作りクッキー缶',price:2800,at:['atelier']}],
+    goods:[{name:'ぴよりんサブレ',price:750,at:['shop']},{name:'ぴよりんマシュマロ',price:890,at:['shop']}]
   };
   // ぴよりんvillage 限定のメニュー（公式サイトの village のページ 2026-11-04 の値段。変わったら直す）
   const VILLAGE=[
@@ -26,11 +27,11 @@
   const fixedFor=cat=>REGULAR[cat]||[];
   const isVillage=n=>VILLAGE.some(v=>v.name===n);
   const SHOPS=[
-    {name:'ぴよりんshop（名古屋駅）',short:'ぴよりんshop',slots:['9:00','12:00','15:00','18:00']},
-    {name:'ぴよりんshop アトリエ店（勝川）',short:'アトリエ店',slots:['13:00']},
-    {name:'ぴよりんvillage（名古屋駅）',short:'village',slots:[]},
-    {name:'スマートぴよ約',short:'スマートぴよ約',slots:[]},
-    {name:'ぴよりんMARKET（通販）',short:'MARKET',slots:[]}
+    {key:'shop',name:'ぴよりんshop（名古屋駅）',short:'ぴよりんshop',slots:['9:00','12:00','15:00','18:00']},
+    {key:'atelier',name:'ぴよりんshop アトリエ店（勝川）',short:'アトリエ店',slots:['13:00']},
+    {key:'village',name:'ぴよりんvillage（名古屋駅）',short:'village',slots:[]},
+    {key:'smart',name:'スマートぴよ約',short:'スマートぴよ約',slots:[]},
+    {key:'market',name:'ぴよりんMARKET（通販）',short:'MARKET',slots:[]}
   ];
   // 「9:00」→「09:00」（時刻の欄の形）
   const slotTime=s=>String(s||'').padStart(5,'0');
@@ -38,6 +39,60 @@
   function shopOf(name){
     const n=String(name||'').trim();if(!n)return null;
     return SHOPS.find(s=>s.name===n)||[...SHOPS].sort((a,b)=>b.short.length-a.short.length).find(s=>n.toLowerCase().includes(s.short.toLowerCase()))||null;
+  }
+  // ---------- 買った場所で、買った物の候補を並べる（2026-12-30） ----------
+  const squash=s=>String(s||'').normalize('NFKC').replace(/\s/g,'').toLowerCase();
+  // 場所の文に出てくる店の印（「ぴよりんshop・アトリエ店・village」→ shop, atelier, village）
+  function placeKeys(text){
+    const t=squash(text),out=[];
+    if(/ぴよりんshop(?!アトリエ)/.test(t))out.push('shop');
+    if(/アトリエ/.test(t))out.push('atelier');
+    if(/village/.test(t))out.push('village');
+    if(/スマートぴよ約/.test(t))out.push('smart');
+    if(/ぴよりんmarket/.test(t))out.push('market');
+    return out;
+  }
+  // 0＝その場所で売っている・1＝場所の案内がない・2＝ほかの場所の物。場所を選んでいなければ全部 1（並びは変わらない）
+  function fixedRank(x,shop){
+    const s=String(shop||'').trim();if(!s)return 1;
+    const d=shopOf(s),k=d&&d.key;
+    if(isVillage(x.name))return k==='village'?0:2;
+    if(!x.at||!['shop','atelier','village'].includes(k))return 1; // スマートぴよ約・通販・催事の場所は、定番の案内がない
+    return x.at.includes(k)?0:2;
+  }
+  function limitedRank(x,shop){
+    const s=squash(shop);if(!s)return 1;
+    const place=squash(x.place),d=shopOf(shop);
+    const keys=placeKeys(x.place).concat(place?[]:placeKeys(x.name));
+    if(d&&keys.includes(d.key))return 0;
+    if(d&&d.key==='smart')return 1; // 店の物を受け取る所なので、ほかの場所の物とは決めない
+    // 催事の場所など（店の印が無いとき）は、場所の文どうしで比べる
+    if(!(d&&keys.length)&&place&&(place.includes(s)||place.split(/[、,・]/).some(p=>p.length>=3&&s.includes(p)&&p!=='ぴよりん')))return 0;
+    return place||keys.length?2:1;
+  }
+  // 候補を並べ替えて {here: 先に出す物, other: ほかの場所の物} に分ける（同じ順位の中の並びは変えない）
+  function byShop(list,rank){
+    const a=(list||[]).map(x=>({x,r:rank(x)}));
+    return {here:[...a.filter(v=>v.r===0),...a.filter(v=>v.r===1)].map(v=>v.x),other:a.filter(v=>v.r===2).map(v=>v.x)};
+  }
+  // 前に自分で打った場所・名前（決まった店・決まった品は除く。消した候補 hide も除く。新しい順）
+  function pastShops(list,hide){
+    const h=(hide&&hide.shops)||[];
+    return [...new Set(sortRecs(list||[]).map(r=>r.shop).filter(Boolean))].filter(n=>!SHOPS.some(s=>s.name===n)&&!h.includes(n));
+  }
+  function pastNames(list,cat,shop,hide){
+    const h=(hide&&hide.names)||[],here=new Set(),all=[];
+    for(const r of sortRecs(list||[]))for(const it of r.items||[]){
+      if(it.cat!==cat||it.limited||fixedFor(cat).some(x=>x.name===it.name)||h.includes(it.name))continue;
+      all.push(it.name);if(shop&&r.shop===shop)here.add(it.name);
+    }
+    const u=[...new Set(all)];return [...u.filter(n=>here.has(n)),...u.filter(n=>!here.has(n))];
+  }
+  // 入力の中身を比べる文字（閉じるときに、書きかけがあるかを見る。開いているタブ・分類だけの違いは数えない）
+  function formSnap(f){
+    const t=v=>String(v??'').replace(/\r\n/g,'\n').trim();
+    return JSON.stringify([f.date,t(f.time),t(f.shop),f.crowd??null,t(f.wait),!!f.soldout,t(f.memo),!!f.newPhoto,!!f.dropPhoto,(f.mergeIds||[]).length,
+      (f.items||[]).filter(x=>t(x.name)||t(x.price)||t(x.amount)||x.rating||t(x.note)||t(x.qty)!=='1').map(x=>[t(x.name),t(x.qty),t(x.price),t(x.amount),x.rating??null,t(x.note)])]);
   }
   const CROWD=[null,'すいていた','少し並んだ','ふつうに並んだ','長い列','大行列・整理券'];
   const RATE=[null,'いまひとつ','まあまあ','ふつう','おいしい','最高！'];
@@ -345,7 +400,7 @@
     return !list.some(r=>r.id!==rec.id&&(r.date<rec.date||(r.date===rec.date&&r.createdAt<rec.createdAt))&&r.items.some(x=>x.name===it.name));
   }
 
-  const PiyoBuy={KEY,CATS,REGULAR,VILLAGE,fixedFor,SHOPS,shopOf,slotTime,CROWD,RATE,itemName,eventCat,OPEN_DAYS,isOpen,lastDay,spanText,memoPrices,limitedFor,allLimited,imageFor,archiveItems,nkey,normalize,total,count,cartSum,lineYen,fromAmount,lastPrice,sameVisit,mergeInto,sortRecs,
+  const PiyoBuy={KEY,CATS,REGULAR,VILLAGE,fixedFor,SHOPS,shopOf,slotTime,placeKeys,fixedRank,limitedRank,byShop,pastShops,pastNames,formSnap,CROWD,RATE,itemName,eventCat,OPEN_DAYS,isOpen,lastDay,spanText,memoPrices,limitedFor,allLimited,imageFor,archiveItems,nkey,normalize,total,count,cartSum,lineYen,fromAmount,lastPrice,sameVisit,mergeInto,sortRecs,
     parseStore,dumpStore,merge,filter,stats,firstTime,todayJst,addDays,yen,newId,syncDiff,syncApply,syncMerge,canonBuy,photoPlan,GONE_DAYS};
   root.PiyoBuy=PiyoBuy;
   if(typeof module!=='undefined'&&module.exports)module.exports=PiyoBuy;
@@ -364,6 +419,14 @@
   let recs=[], opts={events:()=>[],toast:()=>{},onCount:()=>{}}, memo=null, memoLoading=null;
   let view={period:'all',cat:'all',q:''};
   let form=null; // 書いている途中の記録
+  let form0=''; // 開いたときの中身（閉じるときに、書きかけがあるかを見る）
+  // 候補から消した、前に入力した場所と名前（記録そのものは消えない。もう一度入力して保存すると、また出る）
+  const HIDE_KEY='piyo-buy-hide';
+  function readHide(){const v=readObj(HIDE_KEY),a=x=>Array.isArray(x)?x.filter(s=>typeof s==='string'):[];return {shops:a(v.shops),names:a(v.names)}}
+  function unhide(rec,old){
+    const h=readHide(),was=new Set(old?old.items.map(x=>x.name):[]);
+    writeObj(HIDE_KEY,{shops:h.shops.filter(s=>s!==rec.shop||(old&&old.shop===s)),names:h.names.filter(n=>was.has(n)||!rec.items.some(x=>x.name===n))});
+  }
   const urls=new Map(); // 写真の表示用 URL
 
   function load(){try{recs=B.sortRecs(B.parseStore(localStorage.getItem(B.KEY)))}catch(e){recs=[]}}
@@ -476,7 +539,7 @@
     }else form=blank();
     $('buy-scrim').hidden=false;$('buy-modal').hidden=false;
     lockPage();document.documentElement.classList.add('buy-open');
-    renderForm();
+    renderForm();form0=B.formSnap(form);
     $('buy-modal').querySelector('.set-body').scrollTop=0;
   }
   // 開いている間は裏のページを止める（ぴよとの会話と同じ形）。overflow:hidden だけだと、iPhone は入力欄を選んだときに裏のページを動かし、
@@ -492,6 +555,13 @@
     const y=lockY;lockY=null;
     Object.assign(document.body.style,{position:'',top:'',left:'',right:'',width:''});
     window.scrollTo(0,y);
+  }
+  // ×・やめる・裏の幕・Esc で閉じるとき。書きかけがあれば、消してよいかを聞く（2026-12-30）
+  function askClose(){
+    if(!form)return;
+    pull();
+    if(B.formSnap(form)!==form0&&!confirm(form.id?'直している途中です。保存せずに閉じますか？\n（直した内容は消えます。元の記録は残ります）':'入力の途中です。消して閉じますか？\n（入力した内容は保存されません）'))return;
+    closeForm();
   }
   function closeForm(){
     // 入力中のまま隠すと、iPhone はキーボードの候補の帯と入力の状態を残し、待機のぴよがスクロールでずれる。先に入力を終わらせる。
@@ -534,23 +604,49 @@
     if(skip!=='by-price'&&$('by-price'))$('by-price').value=it.price??'';
     if($('by-amth'))$('by-amth').textContent=amtHint(it);
   }
+  // × で候補から消せるチップ（前に自分で入力した物だけ）
+  const delChip=(html,kind,v)=>`<span class="by-chipx">${html}<button type="button" class="by-chipdel" data-hide="${kind}" data-v="${esc(v)}" aria-label="「${esc(v)}」を候補から消す">×</button></span>`;
+  // 買った物の候補：選んだ場所で売っている物を先に、ほかの場所の物は下に畳む（2026-12-30）
+  function candsHtml(f,it){
+    const ev=opts.events()||[],shop=f.shop,sd=B.shopOf(shop),sn=sd?sd.short:shop;
+    const lim=B.limitedFor(ev,f.date,memo,it.cat),lr=x=>B.limitedRank(x,shop);
+    const on=B.byShop(lim.filter(x=>x.onSale),lr),nr=B.byShop(lim.filter(x=>!x.onSale),lr),near=[...nr.here,...nr.other];
+    const reg=B.byShop(B.REGULAR[it.cat]||[],x=>B.fixedRank(x,shop));
+    const limChip=(x,o)=>chip(`data-lim="${esc(x.id)}"`,x.name,it.name===x.name,`${B.spanText(x,md)}${x.price!=null?' · '+B.yen(x.price):pastText(x.name)}${o&&x.place?' · '+x.place:''}`,thumb({cat:x.cat,name:x.name,lid:x.id},f.date));
+    const regChip=x=>chip(`data-reg="${esc(x.name)}"`,x.name,it.name===x.name,x.price!=null?B.yen(x.price):'',thumb({cat:it.cat,name:x.name},f.date));
+    const others=[...on.other.map(x=>limChip(x,true)),...reg.other.map(regChip)],none=!on.here.length&&!reg.here.length;
+    const otherOn=on.other.some(x=>x.name===it.name)||reg.other.some(x=>x.name===it.name);
+    const past=B.pastNames(recs,it.cat,shop,readHide()).slice(0,12);
+    return `${shop?`<p class="by-hint">「${esc(sn)}」で売っている物を先に並べています。</p>`:'<p class="by-hint">上で場所を選ぶと、その場所で売っている物が先に並びます。</p>'}
+        ${on.here.length?`<p class="by-lab">${md(f.date)} に${f.date<B.todayJst()?'売っていた':'売っている'}限定</p><div class="by-chips">${on.here.map(x=>limChip(x)).join('')}</div>`:''}
+        ${reg.here.length?`<p class="by-lab">${it.cat==='goods'?'定番のおかし':it.cat==='village'?'ぴよりんvillage 限定のメニュー':'定番'}</p><div class="by-chips">${reg.here.map(regChip).join('')}</div>`:''}
+        ${past.length?`<p class="by-lab">前に入力した名前（× で候補から消せます）</p><div class="by-chips">${past.map(n=>delChip(chip(`data-past="${esc(n)}"`,n,it.name===n,pastText(n).replace(/^ · /,'')),'name',n)).join('')}</div>`:''}
+        ${others.length?`<details class="by-near"${none||otherOn?' open':''}><summary>ほかの場所の物（${others.length}）</summary><div class="by-chips">${others.join('')}</div></details>`:''}
+        ${near.length?`<details class="by-near"${near.some(x=>x.name===it.name)?' open':''}><summary>前後 1 週間の限定（${near.length}）</summary><div class="by-chips">${near.map(x=>chip(`data-lim="${esc(x.id)}"`,x.name,it.name===x.name,B.spanText(x,md),thumb({cat:x.cat,name:x.name,lid:x.id},x.start))).join('')}</div></details>`:''}
+        ${it.cat==='village'?'':it.cat!=='goods'||B.limitedFor(ev,f.date,memo,null).some(x=>x.cat==='goods')?`<details class="by-near" id="by-all"${f.allOpen?' open':''}><summary>これまでの限定から探す</summary>
+          <input type="search" id="by-allq" value="${esc(f.allQ||'')}" placeholder="例：ハロウィン、2025、ゴジラ" aria-label="これまでの限定を探す">
+          <div class="by-chips" id="by-allres">${allChips(f,it)}</div></details>`:''}`;
+  }
   function renderForm(){
     if(!form)return;
     const f=form, it=f.items[f.tab]||f.items[0];
     const ev=opts.events()||[];
     const lim=B.limitedFor(ev,f.date,memo,it.cat);
-    const onSale=lim.filter(x=>x.onSale), near=lim.filter(x=>!x.onSale);
-    const regular=B.REGULAR[it.cat]||[];
     const allLim=B.limitedFor(ev,f.date,memo,null);
     // 場所の候補：店・この日の限定の場所・前に書いた場所
-    const used=[...new Set(recs.map(r=>r.shop).filter(Boolean))];
+    const hide=readHide(),used=B.pastShops(recs,hide);
     const limPlaces=[...new Set(allLim.filter(x=>x.onSale&&x.place&&x.cat!=='goods').flatMap(x=>x.place.split(/[、,，・]/)).map(p=>p.trim()).filter(p=>p&&!B.SHOPS.some(sh=>sh.name.includes(p)||p.includes(sh.short)||/^ぴよりん(shop|village)?$/.test(p))))];
-    const shops=[...B.SHOPS.map(s=>s.name),...limPlaces,...used].filter((v,i,a)=>a.indexOf(v)===i).slice(0,10);
+    const shops=[...B.SHOPS.map(s=>s.name),...limPlaces,...used].filter((v,i,a)=>a.indexOf(v)===i&&!hide.shops.includes(v)).slice(0,12);
     const shopDef=B.shopOf(f.shop);
     const sibs=f.id?B.sameVisit(recs.filter(r=>!(f.mergeIds||[]).includes(r.id)),{id:f.id,date:f.date,shop:f.shop}):[];
     const hit=lim.find(x=>x.name===it.name);
     $('buy-h').textContent=f.id?'記録を直す':'ぴよりんを記録する';
     $('buy-form').innerHTML=`
+      <section class="set-sec"><h3>どこで</h3>
+        <div class="by-chips">${shops.map(s=>{const c=chip(`data-shop="${esc(s)}"`,s,f.shop===s);return used.includes(s)?delChip(c,'shop',s):c}).join('')}</div>
+        <label class="by-fld"><span>場所（自由に入力もできます）</span><input type="text" id="by-shop" value="${esc(f.shop)}" maxlength="60" placeholder="例：アスティ静岡"></label>
+        ${shopDef&&shopDef.slots.length?`<p class="by-lab">${esc(shopDef.short)}の販売の回（選ぶと買った時刻に入ります。選ばなくても記録できます）</p><div class="by-chips">${chip('data-noslot','選ばない',!shopDef.slots.some(s=>f.time===B.slotTime(s)))}${shopDef.slots.map(s=>chip(`data-slot="${s}"`,s+' の回',f.time===B.slotTime(s))).join('')}</div>`:''}
+      </section>
       <section class="set-sec"><h3>いつ</h3>
         <div class="by-row"><input type="date" id="by-date" value="${esc(f.date)}" max="${B.addDays(B.todayJst(),1)}" aria-label="買った日">
           <input type="time" id="by-time" value="${esc(f.time)}" aria-label="買った時刻（わからなければ空で）"></div>
@@ -561,15 +657,10 @@
         <div class="by-cart" id="by-cart">${cartHtml(f)}</div>
         <p class="by-now" id="by-now">${nowText(f)}</p>
         <div class="by-seg" role="group" aria-label="分類">${Object.entries(B.CATS).map(([k,l])=>`<button type="button" data-cat="${k}" aria-pressed="${it.cat===k}">${l}</button>`).join('')}</div>
-        ${onSale.length?`<p class="by-lab">${md(f.date)} に${f.date<B.todayJst()?'売っていた':'売っている'}限定</p><div class="by-chips">${onSale.map(x=>chip(`data-lim="${esc(x.id)}"`,x.name,it.name===x.name,`${B.spanText(x,md)}${x.price!=null?' · '+B.yen(x.price):pastText(x.name)}`,thumb({cat:x.cat,name:x.name,lid:x.id},f.date))).join('')}</div>`:''}
-        ${regular.length?`<p class="by-lab">${it.cat==='goods'?'定番のおかし':it.cat==='village'?'ぴよりんvillage 限定のメニュー':'定番'}</p><div class="by-chips">${regular.map(x=>chip(`data-reg="${esc(x.name)}"`,x.name,it.name===x.name,x.price!=null?B.yen(x.price):'',thumb({cat:it.cat,name:x.name},f.date))).join('')}</div>`:''}
-        ${near.length?`<details class="by-near"${near.some(x=>x.name===it.name)?' open':''}><summary>前後 1 週間の限定（${near.length}）</summary><div class="by-chips">${near.map(x=>chip(`data-lim="${esc(x.id)}"`,x.name,it.name===x.name,B.spanText(x,md),thumb({cat:x.cat,name:x.name,lid:x.id},x.start))).join('')}</div></details>`:''}
-        ${it.cat==='village'?'':it.cat!=='goods'||allLim.some(x=>x.cat==='goods')?`<details class="by-near" id="by-all"${f.allOpen?' open':''}><summary>これまでの限定から探す</summary>
-          <input type="search" id="by-allq" value="${esc(f.allQ||'')}" placeholder="例：ハロウィン、2025、ゴジラ" aria-label="これまでの限定を探す">
-          <div class="by-chips" id="by-allres">${allChips(f,it)}</div></details>`:''}
+        <div class="by-cands" id="by-cands">${candsHtml(f,it)}</div>
         <label class="by-fld"><span>${it.cat==='goods'?'品名（自由に入力）':'名前（自由に入力もできます）'}</span>
           <input type="text" id="by-name" value="${esc(it.name)}" maxlength="60" placeholder="${it.cat==='goods'?'例：ぴよりんトートバッグ':it.cat==='cookie'?'例：ひよりの手作りクッキー缶（冬ver.）':it.cat==='village'?'例：ぴよりんパフェ':'例：ハロウィンぴよりん'}" list="by-names" autocomplete="off"></label>
-        <datalist id="by-names">${[...new Set(recs.flatMap(r=>r.items.filter(x=>x.cat===it.cat).map(x=>x.name)))].map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
+        <datalist id="by-names">${[...new Set(recs.flatMap(r=>r.items.filter(x=>x.cat===it.cat).map(x=>x.name)))].filter(n=>!hide.names.includes(n)).map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
         <div class="by-row">
           <label class="by-fld by-qty"><span>数</span><span class="by-step"><button type="button" data-qty="-1" aria-label="1つ減らす">−</button><input type="number" id="by-qty" inputmode="numeric" min="1" max="999" value="${esc(it.qty)}"><button type="button" data-qty="1" aria-label="1つ増やす">＋</button></span></label>
           <label class="by-fld"><span>1つの値段（円）</span><input type="number" id="by-price" inputmode="numeric" min="0" value="${esc(it.price)}" placeholder="わからなければ空で"></label>
@@ -582,11 +673,6 @@
           <div class="by-rate" role="radiogroup" aria-label="評価（5 段階）">${[1,2,3,4,5].map(n=>`<button type="button" role="radio" data-rate="${n}" aria-checked="${it.rating===n}" aria-label="${n}／5" title="${B.RATE[n]}">${(it.rating||0)>=n?'★':'☆'}</button>`).join('')}<small>${it.rating?esc(B.RATE[it.rating]):'押して選ぶ（もう一度押すと消す）'}</small></div></div>
         <label class="by-fld"><span>この物のメモ</span><textarea id="by-note" rows="2" maxlength="500" placeholder="味・食感・表情・また買いたいか など">${esc(it.note||'')}</textarea></label>
         <div class="by-row by-lact"><button type="button" class="set-act" data-add>＋ ほかの物も足す</button>${f.items.length>1?'<button type="button" class="set-act by-danger" data-rm>この物を外す</button>':''}</div>
-      </section>
-      <section class="set-sec"><h3>どこで</h3>
-        <div class="by-chips">${shops.map(s=>chip(`data-shop="${esc(s)}"`,s,f.shop===s)).join('')}</div>
-        <label class="by-fld"><span>場所（自由に入力もできます）</span><input type="text" id="by-shop" value="${esc(f.shop)}" maxlength="60" placeholder="例：アスティ静岡"></label>
-        ${shopDef&&shopDef.slots.length?`<p class="by-lab">${esc(shopDef.short)}の販売の回（選ぶと買った時刻に入ります。選ばなくても記録できます）</p><div class="by-chips">${chip('data-noslot','選ばない',!shopDef.slots.some(s=>f.time===B.slotTime(s)))}${shopDef.slots.map(s=>chip(`data-slot="${s}"`,s+' の回',f.time===B.slotTime(s))).join('')}</div>`:''}
       </section>
       <section class="set-sec"><h3>混み具合</h3>
         <div class="by-crowd5" role="radiogroup" aria-label="混雑度">${[1,2,3,4,5].map(n=>`<button type="button" role="radio" data-crowd="${n}" aria-checked="${f.crowd===n}"><b>${n}</b><small>${B.CROWD[n]}</small></button>`).join('')}</div>
@@ -607,7 +693,7 @@
     else if(f.photo&&!f.dropPhoto&&f.id){photoUrl(f.id).then(u=>{if(u&&$('by-prev')){$('by-prev').src=u;$('by-prev').hidden=false}})}
   }
   function allChips(f,it){
-    const all=B.allLimited(opts.events()||[],f.date,memo,it.cat,f.allQ);
+    const g=B.byShop(B.allLimited(opts.events()||[],f.date,memo,it.cat,f.allQ),x=>B.limitedRank(x,f.shop)),all=[...g.here,...g.other];
     const seen=new Set(all.map(x=>B.nkey(x.name)));
     const arc=B.archiveItems(images,it.cat,f.allQ).filter(x=>!seen.has(B.nkey(x.name))&&(seen.add(B.nkey(x.name)),true));
     if(!all.length&&!arc.length)return '<p class="by-hint">見つかりません。下の欄に自由に入力できます。</p>';
@@ -659,9 +745,10 @@
     if(gone.length){const g=readObj(GONE_KEY);for(const id of gone){g[id]=now;const r=recs.find(x=>x.id===id);if(r&&r.photo){await delPhoto(id);dropUrl(id);setHave(id,null)}}writeObj(GONE_KEY,g)}
     recs=B.sortRecs((old||into?recs.map(r=>r.id===tgt.id?tgt:r):[...recs,tgt]).filter(r=>!gone.includes(r.id)));
     if(!save())return;
+    unhide(rec,old);
     const keep=more?{date:tgt.date,shop:tgt.shop}:null;
     closeForm();renderList();
-    if(keep){openForm(null);Object.assign(form,keep);renderForm()}
+    if(keep){openForm(null);Object.assign(form,keep);renderForm();form0=B.formSnap(form)}
     const lim=rec.items.find(it=>it.limited&&B.firstTime(recs,tgt,it));
     const c=B.cartSum(tgt.items);
     opts.toast(lim?`はじめての ${lim.name} を記録したぴよ！`:into?`前の記録に足したぴよ（${c.kinds}種類${c.pieces}個）`:gone.length?`${gone.length+1} 件を 1 つにまとめたぴよ`:old?'記録を直したぴよ':'記録したぴよ！');
@@ -806,11 +893,19 @@
     const m=$('buy-modal');
     m.addEventListener('click',e=>{
       const t=e.target.closest('button');if(!t||!form)return;
-      if(t.id==='buy-close'||t.id==='buy-cancel')return closeForm();
+      if(t.id==='buy-close'||t.id==='buy-cancel')return askClose();
       if(t.id==='buy-save')return submit(false);
       if(t.id==='buy-more')return submit(true);
       pull();const it=form.items[form.tab];
-      if(t.dataset.cat){if(it.cat!==t.dataset.cat){it.cat=t.dataset.cat;if(it.limited||B.REGULAR[it.cat]&&!B.fixedFor(it.cat).some(x=>x.name===it.name)){it.name='';it.price='';it.limited='';it.period='';it.lid=''}}}
+      const picked=t.dataset.reg||t.dataset.past||((t.dataset.lim||t.dataset.arc)&&t.classList.contains('on')?it.name:'');
+      if(t.dataset.hide){ // 前に入力した場所・名前を候補から消す（記録は消さない）
+        const v=t.dataset.v,k=t.dataset.hide==='shop'?'shops':'names';
+        if(!confirm(`「${v}」を候補から消しますか？\n（これまでの記録は消えません。もう一度入力して保存すると、また候補に出ます）`))return;
+        const h=readHide();h[k]=[...new Set([...h[k],v])];writeObj(HIDE_KEY,h);
+        opts.toast('候補から消しました')}
+      else if(picked&&picked===it.name&&t.classList.contains('on'))Object.assign(it,{name:'',price:'',amount:null,_pf:'',limited:'',period:'',lid:''}); // 選んだ物をもう一度押すと、選ぶのをやめる
+      else if(t.dataset.past){Object.assign(it,{name:t.dataset.past,price:'',amount:null,_pf:'',limited:'',period:'',lid:''});fillPast(it)}
+      else if(t.dataset.cat){if(it.cat!==t.dataset.cat){it.cat=t.dataset.cat;if(it.limited||B.REGULAR[it.cat]&&!B.fixedFor(it.cat).some(x=>x.name===it.name)){it.name='';it.price='';it.limited='';it.period='';it.lid=''}}}
       else if(t.dataset.lim){pickLimited(t.dataset.lim,!!t.dataset.setdate);form.allOpen=!!t.dataset.setdate}
       else if(t.dataset.day)form.date=B.addDays(B.todayJst(),+t.dataset.day);
       else if(t.dataset.reg){const x=B.fixedFor(it.cat).find(r=>r.name===t.dataset.reg);if(x){it.name=x.name;it.price=x.price??'';it.amount=null;it._pf='';it.limited='';it.period='';it.lid='';if(x.price==null)fillPast(it)}}
@@ -838,7 +933,7 @@
         opts.toast('まとめました。保存を押すと 1 つの記録になります')}
       else if(t.dataset.tab)form.tab=+t.dataset.tab;
       else if(t.dataset.shop){ // 店を替えたら、前の店の販売の回で入れた時刻は消す
-        const old=B.shopOf(form.shop),nw=B.shopOf(t.dataset.shop);form.shop=t.dataset.shop;
+        const old=B.shopOf(form.shop),pick=form.shop===t.dataset.shop?'':t.dataset.shop,nw=B.shopOf(pick);form.shop=pick; // もう一度押すと、選ぶのをやめる
         if(old&&old!==nw&&old.slots.some(x=>B.slotTime(x)===form.time)&&!(nw&&nw.slots.some(x=>B.slotTime(x)===form.time)))form.time='';
       }
       else if('noslot' in t.dataset){const d=B.shopOf(form.shop);if(d&&d.slots.some(x=>B.slotTime(x)===form.time))form.time=''} // 回で入れた時刻だけ消す（自分で打った時刻は残す）
@@ -856,13 +951,13 @@
       if(e.target.id==='by-date'){pull();renderForm();return}
       if(e.target.id==='by-photo'&&e.target.files[0]){pull();try{form.newPhoto=await shrink(e.target.files[0]);form.dropPhoto=false}catch(_){opts.toast('この写真は読めませんでした')}renderForm()}
     });
-    m.addEventListener('input',e=>{if(form&&e.target.id==='by-allq'){form.allQ=e.target.value;const it=form.items[form.tab];$('by-allres').innerHTML=allChips(form,it);return}if(form&&e.target.id==='by-amt'){const it=form.items[form.tab];pull();Object.assign(it,B.fromAmount(e.target.value,it.qty));it._pf='';syncAmt(it,'by-amt');refreshCart();return}
+    m.addEventListener('input',e=>{if(form&&e.target.id==='by-shop'){form.shop=e.target.value.trim();$('by-cands').innerHTML=candsHtml(form,form.items[form.tab]);return}if(form&&e.target.id==='by-allq'){form.allQ=e.target.value;const it=form.items[form.tab];$('by-allres').innerHTML=allChips(form,it);return}if(form&&e.target.id==='by-amt'){const it=form.items[form.tab];pull();Object.assign(it,B.fromAmount(e.target.value,it.qty));it._pf='';syncAmt(it,'by-amt');refreshCart();return}
       if(form&&(e.target.id==='by-price'||e.target.id==='by-qty'||e.target.id==='by-name')){const it=form.items[form.tab];pull();
         if(e.target.id==='by-price'){it.amount=null;it._pf=''}
         if(e.target.id==='by-name'&&fillPast(it))syncAmt(it);else syncAmt(it,e.target.id==='by-price'?'by-price':'');
         refreshCart()}});
-    $('buy-scrim').addEventListener('click',closeForm);
-    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&form)closeForm()});
+    $('buy-scrim').addEventListener('click',askClose);
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&form)askClose()});
     const sb=$('set-buy');
     if(sb){sb.addEventListener('click',e=>{if(e.target.id==='buy-export')exportAll()});
       sb.addEventListener('change',e=>{if(e.target.id==='buy-import'&&e.target.files[0]){importFile(e.target.files[0]);e.target.value=''}})}

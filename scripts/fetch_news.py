@@ -30,7 +30,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import parse_qs, parse_qsl, quote, urlencode, urljoin, urlparse
-from news_store import X_STATUS, page_html, read_news, request_url, write_news, x_posted, x_title, x_text
+from news_store import X_STATUS, page_html, read_news, request_url, write_news, x_data, x_posted, x_title, x_text
 
 JST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
@@ -366,7 +366,7 @@ X_BODY_NAMES: dict[str, list[str]] = {}
 
 def x_item(tweet_id: str, data: str) -> dict | None:
     """埋め込み用の投稿データ（JSON）をニュースの1件にする。公式の投稿でない・返信・お知らせでない投稿は None。"""
-    d = json.loads(data)
+    d = x_data(data)
     if (d.get("user") or {}).get("screen_name", "").lower() != "piyorin_nagoya" or d.get("in_reply_to_screen_name"):
         return None
     body = x_text(d.get("text") or "")

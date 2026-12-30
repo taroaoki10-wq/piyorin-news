@@ -11,9 +11,10 @@ from urllib.parse import quote, urlsplit, urlunsplit
 SOURCE_RE = re.compile(r"https://(?:piyorin\.com/news/p\d+/?|prtimes\.jp/main/html/rd/p/\d+\.\d+\.html"
                        r"|x\.com/piyorin_nagoya/status/\d+)")
 # 公式 X（@piyorin_nagoya）の投稿。店舗限定の新作（ミルクティーぴよりんなど）は公式サイトに載らず X だけで知らせることがある。
-# x.com のページはログインが要るので、埋め込み用の投稿データ（JSON）を読む
+# x.com のページはログインが要るので、X が公式に出している埋め込みの口（oEmbed。JSON）を読む。
+# 前に使っていた cdn.syndication.twimg.com は 2026-12-18 ごろから 403 で断るようになり、12 日ほど 1 件も入らなかった（2026-12-30）
 X_STATUS = re.compile(r"https://(?:x|twitter)\.com/piyorin_nagoya/status/(\d+)")
-X_DATA = "https://cdn.syndication.twimg.com/tweet-result?id={id}&lang=ja&token={token}"
+X_DATA = "https://publish.x.com/oembed?url={url}&omit_script=1&lang=ja&dnt=true"
 # 丸数字（①〜⑳・㉑〜㊿など）。NFKC では「1」になり、すぐ後ろの数字とつながって「①10:00」が「110:00」になる
 CIRCLED_NUM = re.compile("([\u2460-\u2473\u24ea-\u24ff\u3251-\u325f\u32b1-\u32bf])")
 # MSN の記事。ページには中身が無く（ページが記事データを読み込んで出す）、そのまま読むと題名が「MSN」だけで空になる
@@ -37,23 +38,6 @@ def ascii_url(url: str) -> str:
     return urlunsplit((p.scheme, host, quote(p.path, safe=safe), quote(p.query, safe=safe), quote(p.fragment, safe=safe)))
 
 
-def x_token(tweet_id: str) -> str:
-    """埋め込み用の投稿データの token（X の埋め込みのスクリプトと同じ求め方：id / 1e15 * π を 36 進で書き、0 と小数点を外す）。"""
-    v = int(tweet_id) / 1e15 * 3.141592653589793
-    whole, frac = int(v), v - int(v)
-    digits = "0123456789abcdefghijklmnopqrstuvwxyz"
-    out = ""
-    while whole:
-        whole, r = divmod(whole, 36)
-        out = digits[r] + out
-    out = (out or "0") + "."
-    for _ in range(12):
-        frac *= 36
-        out += digits[int(frac)]
-        frac -= int(frac)
-    return re.sub(r"0+|\.", "", out) or "0"
-
-
 def x_posted(tweet_id: str) -> datetime:
     """投稿の番号に入っている投稿の時刻（読まずに新しさが分かる）。"""
     return datetime.fromtimestamp(((int(tweet_id) >> 22) + 1288834974657) / 1000, JST)
@@ -68,19 +52,39 @@ def x_text(text: str) -> str:
 
 def request_url(url: str) -> str:
     """記事を読むときに送る住所。MSN の記事は、ページが読み込むのと同じ記事データ（JSON）の住所にする。
-    公式 X の投稿は、埋め込み用の投稿データ（JSON）の住所にする。"""
+    公式 X の投稿は、公式の埋め込みの口（oEmbed）の住所にする。"""
     m = MSN_ARTICLE.match(url)
     if m:
         return f"https://assets.msn.com/content/view/v2/Detail/{m.group(1)}/{m.group(2)}"
     m = X_STATUS.match(url)
     if m:
-        return X_DATA.format(id=m.group(1), token=x_token(m.group(1)))
+        return X_DATA.format(url=quote(f"https://x.com/piyorin_nagoya/status/{m.group(1)}", safe=""))
     return ascii_url(url)
+
+
+def x_data(text: str) -> dict:
+    """公式 X の投稿の JSON を {text, created_at, user, in_reply_to_screen_name, mediaDetails} の形にそろえる。
+    oEmbed には投稿の文だけが入っている（時刻は投稿の番号から出す。写真の住所は無い）。前の形の JSON はそのまま返す。"""
+    d = json.loads(text)
+    if not isinstance(d, dict) or "html" not in d or "text" in d:
+        return d if isinstance(d, dict) else {}
+    m = re.search(r"<p[^>]*>(.*?)</p>", d["html"], re.S)
+    body = re.sub(r"<br\s*/?>", "\n", m.group(1) if m else "")
+    body = html.unescape(re.sub(r"<[^>]+>", "", body))
+    body = re.sub(r"\s*pic\.(?:twitter|x)\.com/\w+", "", body)
+    who = re.search(r"(?:x|twitter)\.com/([^/?]+)/?$", d.get("author_url") or "")
+    num = re.search(r"/status/(\d+)", d.get("url") or "")
+    out = {"text": body, "user": {"screen_name": who.group(1) if who else ""},
+           "created_at": x_posted(num.group(1)).isoformat() if num else ""}
+    reply = re.match(r"\s*@(\w+)", body)  # 返信は、相手の名前から始まる
+    if reply:
+        out["in_reply_to_screen_name"] = reply.group(1)
+    return out
 
 
 def x_page(text: str) -> str:
     """公式 X の投稿データを、ふつうの記事のページと同じ形（題名・公開日・本文）にする。"""
-    d = json.loads(text)
+    d = x_data(text)
     body = x_text(d.get("text") or "")
     try:
         published = datetime.fromisoformat(str(d.get("created_at") or "").replace("Z", "+00:00")).astimezone(JST).isoformat()
