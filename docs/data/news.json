@@ -59,6 +59,10 @@
    {
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVRncVpYOHpOay10RERORXhsNnd4cXRaakpNQ2gybG9FWEhzVmhWUmVHd3h1R3ZHbXY0WUZCOXZ4NTlFbnJDYnQwM29FdjdEbjRZMUtkdC00RjVGaGhDbTFIUHpBbFl1MkdkSzh1U21mbEJTdEttNXJURTlXUTNtRXA2T0NNdUFJWWNwZ3ZB?oc=5"
+   },
+   {
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tTHozMEtGLS1nYWFyZEcxTkMwalhBcFBFdlkzSGZSQnRHVEhWRURQWmYzS09ZY1gwS2M4dzhFU09DdUFiUVAtQkpITllGN3NLdzY0bnVtOTBmTWxXTVZ6ZVEwdTY4Ni1MYXdFT3lKbVR3SE1ZUjZ1U3FzRGF5VWM?oc=5"
    }
   ],
   "dv": 3,
@@ -78,7 +82,38 @@
   "title": "賀正ぴよりん 紅白カラー＆干支の未チョコ付き お正月限定で発売",
   "source": "あとなびマガジン on MSN",
   "url": "https://www.msn.com/ja-jp/lifestyle/other/%E8%B3%80%E6%AD%A3%E3%81%B4%E3%82%88%E3%82%8A%E3%82%93-%E7%B4%85%E7%99%BD%E3%82%AB%E3%83%A9%E3%83%BC-%E5%B9%B2%E6%94%AF%E3%81%AE%E6%9C%AA%E3%83%81%E3%83%A7%E3%82%B3%E4%BB%98%E3%81%8D-%E3%81%8A%E6%AD%A3%E6%9C%88%E9%99%90%E5%AE%9A%E3%81%A7%E7%99%BA%E5%A3%B2/ar-AA2kzuaT",
-  "related": [],
+  "related": [
+   {
+    "source": "千葉テレビ放送株式会社",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tZHNEV1JxVjNJdnpRSTNUT0ZLQ29ZNHEwVU5NQnBSMjJ4MGRPYTd0UHlVRzNhTi1pTFJSM1VSMktEUjVNRVVZNzF1S2VDaGFHWWFKS3NWRmtsc2FtOV8w?oc=5"
+   }
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-30",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
+  "id": "n20261230-d8c06597",
+  "date": "2026-12-30",
+  "cat": "media",
+  "title": "[名駅と勝川]12/31〜4日間限定！紅白カラーの賀正ぴよりんで2027年のお正月をお祝い",
+  "source": "ライブドアニュース",
+  "url": "https://news.livedoor.com/article/detail/33187753/",
+  "related": [
+   {
+    "source": "ライブドアニュース",
+    "url": "https://news.livedoor.com/article/detail/33187753/"
+   }
+  ],
+  "merged_ids": [
+   "n20261230-8fd32e5e"
+  ],
   "dv": 3,
   "jg": {
    "v": 2,
@@ -190,6 +225,10 @@
    {
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQck9PSUxFZmJ2YTlzZHB3dHdYa2dvejR3U1c0SEQwNGpueFZUWU1udlRDVFNFRWdNR3Fhd2oxYW1VWUJ6Nnphd3Z3dEdvbWtmM1lybTBnT2VMMEtyY3o5b25qOHZMejNnUFVxbjlWakc5c3ZveXdjUDVaM1czT0psYllaZ2l4SlZFbkxrNXp3?oc=5"
+   },
+   {
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FZ3Jyb0taZE1ZekFBOHhQeENWaG1TZHhwaTN6ODdab0ZuRVM0OTI2MFI0dHpycExQTHM1RmowVTZBUThhaDdjQ3E3amtqNnh0dkpKbVFOelpPR3NWZHdOWm9GcVFqTTZRN2dLZjBPRmgtd3phdlJkVDNlNllna00?oc=5"
    }
   ],
   "merged_ids": [
@@ -3652,6 +3691,10 @@
    {
     "source": "佐賀新聞",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsVHZXbHpKWXhYUHFaWnd3cWd2OG1CbW5iUG9Bd2poYkROT2V1OXp3NHEzT21tT1VfbjNUVDdaWk5UUWtlS3dCOFhRVEhKOERlaXptNXpfZkpYQjl4bzdPLWlTeVo?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94Z3FudXZyME9QOFVKSW1tVEUtQnVOTTQ2cmpMTl9JVWkyZV9EbUxOakxFUHdzQkhkcEV1TGpRbXlrdXFiX2tEc0hNbTVhdFZOYlVLYzBwR2JEa1BxbGhRQmQ0eEFZcFRnV3FhTXNVMlV3Qm1NRXUxUjB3?oc=5"
    }
   ],
   "merged_ids": [
@@ -3662,7 +3705,8 @@
    "n20261121-a58bd239",
    "n20261203-974d8ef6",
    "n20261204-bfe65120",
-   "n20261217-adf8086e"
+   "n20261217-adf8086e",
+   "n20261230-804abd4c"
   ],
   "dv": 3,
   "jg": {
@@ -12697,21 +12741,6 @@
    "v": 1,
    "ok": true,
    "why": "長久手古戦場記念館オープン記念のぴよりん商品。",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260327-82e7efa0",
-  "date": "2026-03-27",
-  "cat": "press",
-  "title": "つくって楽しい、食べておいしい！「ぴよりん」手づくり体験を「イオンモール各務原インター」にて開催決定",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000165.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの手づくり体験イベント開催。",
    "t": "2026-10-15"
   }
  }
