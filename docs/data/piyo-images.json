@@ -3857,6 +3857,37 @@
    "url": "https://piyorin.com/news/p5781/",
    "img": "https://prcdn.freetls.fastly.net/release_image/124425/274/124425-274-a9224a41bf6d5678e1afde651a27da5a-842x595.jpg",
    "from": "event"
+  },
+  "auto-n202612258b987ab0-2": {
+   "cat": "cookie",
+   "title": "お正月ver.クッキー缶 販売（名古屋駅）",
+   "date": "2027-01-01",
+   "url": "https://x.com/piyorin_nagoya/status/2136389093886197886",
+   "img": null,
+   "from": "event",
+   "titleChecked": true,
+   "xTried": true
+  },
+  "auto-n202612258b987ab0": {
+   "cat": "cookie",
+   "title": "お正月ver.クッキー缶 販売（アトリエ店）",
+   "date": "2026-12-26",
+   "url": "https://x.com/piyorin_nagoya/status/2136389093886197886",
+   "img": null,
+   "from": "event",
+   "titleChecked": true,
+   "xTried": true
+  },
+  "n20261225-8b987ab0": {
+   "cat": "cookie",
+   "title": "【お知らせ📢】ひよりの手作りクッキー缶(お正月ver.)が登場🎍梅や松など、お正月をイメージした9種類のクッキーを詰め合わせました🐥",
+   "date": "2026-12-25",
+   "url": "https://x.com/piyorin_nagoya/status/2136389093886197886",
+   "img": null,
+   "from": "news",
+   "name": "ひよりの手作りクッキー缶（お正月ver.）",
+   "titleChecked": true,
+   "xTried": true
   }
  }
 }

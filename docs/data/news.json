@@ -233,6 +233,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ea2pfWER2MUhuM0lCbkpWdWVnNV9ndDdxbER5UHJfTG5BenZPc1lzclpLZG1zanRiSW9RaGNFWFJuZGdrN3dMdnI2cDMxNnRCamcxU2liS1FnYWtBNUxsTDZQRndQQVE?oc=5"
+   },
+   {
+    "source": "秋田魁新報電子版",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qNnpDUGFCdWduV2hrajZwWVpiU2pQRjhJNDJTcFVGVC1GbVgwcFNxYTJ6MlhZWHIzVHBDdmFKaFlGYVppSUhxMndaSEx6NUNVekpTbXJReDZmVlk2VkFOdEFR?oc=5"
    }
   ],
   "merged_ids": [
@@ -449,6 +453,10 @@
    {
     "source": "フーズチャネル",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vbDlHVms3QXRMa3RMb3FBUXhLZ2h0YU0zcW14RGY0N1BUZHVpeEZiTGRKUUROanBwSTRubXNKV2NMclAxTmFteTRwUmVKaHE3ZXpvdWxn?oc=5"
+   },
+   {
+    "source": "ぴよりん公式X",
+    "url": "https://x.com/piyorin_nagoya/status/2136629316356055334"
    }
   ],
   "merged_ids": [
@@ -456,6 +464,7 @@
    "n20261226-07d1fbc6",
    "n20261226-17986114",
    "n20261226-5690e8fd",
+   "n20261226-57e5d54d",
    "n20261226-c4695d43"
   ]
  },
@@ -517,6 +526,15 @@
    "by": "rule",
    "k": "本題"
   }
+ },
+ {
+  "id": "n20261225-8b987ab0",
+  "date": "2026-12-25",
+  "cat": "official",
+  "title": "【お知らせ📢】ひよりの手作りクッキー缶(お正月ver.)が登場🎍梅や松など、お正月をイメージした9種類のクッキーを詰め合わせました🐥",
+  "source": "ぴよりん公式X",
+  "url": "https://x.com/piyorin_nagoya/status/2136389093886197886",
+  "related": []
  },
  {
   "id": "n20261225-7e655844",
@@ -649,11 +667,16 @@
    {
     "source": "AERA DIGITAL",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45NUR5SmNHOF96am40SmU3QnBmUFgydHMwdUZRSkMzZGs2ODdTTkRTLWhwVmVEYXR6SXBhYXpmNjk0TkMwaUlpMW93LTRwa3ZHMWd6WnJ3?oc=5"
+   },
+   {
+    "source": "ぴよりん公式X",
+    "url": "https://x.com/piyorin_nagoya/status/2135904540675223855"
    }
   ],
   "merged_ids": [
    "n20261223-e3b6a8cf",
-   "n20261224-0eaa7379"
+   "n20261224-0eaa7379",
+   "n20261224-6ed320b0"
   ]
  },
  {
@@ -663,6 +686,15 @@
   "title": "年末年始の営業時間についてのお知らせ",
   "source": "ぴよりん公式サイト",
   "url": "https://piyorin.com/news/p5763/",
+  "related": []
+ },
+ {
+  "id": "n20261224-de3d1935",
+  "date": "2026-12-24",
+  "cat": "official",
+  "title": "✅年末年始営業のお知らせ",
+  "source": "ぴよりん公式X",
+  "url": "https://x.com/piyorin_nagoya/status/2135904541799264377",
   "related": []
  },
  {
@@ -12715,36 +12747,6 @@
    "v": 1,
    "ok": true,
    "why": "豊橋限定「ダンカーぴよりん」の販売。",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260330-2ba19419",
-  "date": "2026-03-30",
-  "cat": "media",
-  "title": "4/24（金）、25（土）「ダンカーぴよりん」発売決定のお知らせ",
-  "source": "三遠ネオフェニックス",
-  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85MUZPUGJTWFh3dHdZSnNubnBhTjJXdWI5dWktaHI3NlNSSmJmM2hSMThJc1BUQTRYQnF3T1hiSVVhMXN1R1hLWXhwZkhpLTM1amVlMXVwQW9mQQ?oc=5",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "「ダンカーぴよりん」発売のお知らせ。",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260327-be2c48be",
-  "date": "2026-03-27",
-  "cat": "press",
-  "title": "産学連携開発！長久手古戦場記念館オープン記念「長久手古戦場 ぴよりんもなか」登場！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000174.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "長久手古戦場記念館オープン記念のぴよりん商品。",
    "t": "2026-10-15"
   }
  }
