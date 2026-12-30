@@ -46,6 +46,8 @@ test('店ごとに分かれたクッキー缶の予定：名前は 1 つ・そ�
   assert.equal(at('2027-01-02').length,1);
   for(const s of [ATELIER,SHOP])assert.equal(B.limitedRank(at('2027-01-02')[0],s),0);
   assert.equal(B.itemName('ぴよりんvillage'),'ぴよりんvillage');
+  for(const p of ['アトリエ店','名古屋駅'])assert.equal(B.itemName(`お正月ver.クッキー缶 販売（${p}）`),'お正月ver.クッキー缶');
+  assert.equal(B.itemName('ミルクティーぴよりん 販売（アトリエ店限定）'),'ミルクティーぴよりん（アトリエ店限定）');
 });
 const rec=(id,date,shop,items)=>B.normalize({id,date,shop,items,createdAt:1,updatedAt:1},1);
 test('前に入力した場所と名前：決まった物・限定・消した候補は出さない',()=>{

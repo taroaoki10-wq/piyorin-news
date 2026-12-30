@@ -117,7 +117,7 @@ test('ページに購入記録のタブ・画面・読み込みがある',()=>{
   assert.match(html,/id="view-buy"/);
   assert.match(html,/id="buy-modal"/);
   assert.match(html,/id="set-buy"/);
-  assert.match(html,/<script src="piyo-buy\.js\?v=14"><\/script>/); // 2026-11-24 端末どうしの同期で 11、買った物の一覧で 12、11-25 金額の欄で 13
+  assert.match(html,/<script src="piyo-buy\.js\?v=15"><\/script>/); // 2026-11-24 端末どうしの同期で 11、買った物の一覧で 12、11-25 金額の欄で 13
   assert.match(html,/PiyoBuyUI\.mount\(/);
 });
 

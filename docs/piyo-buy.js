@@ -112,6 +112,8 @@
     const m=t.match(/\s*([（(][^（()）]*[）)])$/);
     if(m){const base=t.slice(0,m.index),cut=base.replace(SALE_END,'').trim();if(cut&&cut!==base.trim())t=cut+m[1]}
     // 「クッキー缶(お正月ver.) アトリエ店販売」「〜 店頭販売」のように、売る所が後ろに付いても同じ商品名にする（2026-12-30）
+    // 「クッキー缶 販売（アトリエ店）」のように、かっこの中が店の名前だけのときも外す（「アトリエ店限定」は商品の説明なので残す）
+    t=t.replace(/\s*[（(]\s*(?:JR)?(?:(?:ぴよりん\s*)?(?:shop\s*)?(?:アトリエ店|shop|village)|名古屋駅|勝川駅?|店頭|オンライン)\s*[）)]$/i,'').trim()||t;
     const u=t.replace(/\s+(?:(?:ぴよりん\s*)?(?:shop\s*)?アトリエ店|(?:ぴよりん\s*)?(?:shop|village)|店頭|オンライン)$/i,'').trim();
     if(u.length>=4)t=u;
     return t||str(title,80);
