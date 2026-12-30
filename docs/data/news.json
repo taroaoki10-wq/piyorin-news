@@ -237,6 +237,10 @@
    {
     "source": "秋田魁新報電子版",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qNnpDUGFCdWduV2hrajZwWVpiU2pQRjhJNDJTcFVGVC1GbVgwcFNxYTJ6MlhZWHIzVHBDdmFKaFlGYVppSUhxMndaSEx6NUNVekpTbXJReDZmVlk2VkFOdEFR?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PTlJIREF4SXVCTVdBVnF6LTZvRFNlM1RRVjU2WGJJNkZGODRwZVZHdXYzNEd1TFN6ZDhmZXdwcENibmtwWjhDVTFKbWpBWUxoNnVxVU9VZ2E?oc=5"
    }
   ],
   "merged_ids": [
@@ -467,6 +471,15 @@
    "n20261226-57e5d54d",
    "n20261226-c4695d43"
   ]
+ },
+ {
+  "id": "n20261226-57e70ac5",
+  "date": "2026-12-26",
+  "cat": "official",
+  "title": "【京王百貨店新宿店おでかけ🐤詳細情報】 ※なくなり次第終了となります",
+  "source": "ぴよりん公式X",
+  "url": "https://x.com/piyorin_nagoya/status/2136629317090095487",
+  "related": []
  },
  {
   "id": "n20261226-67a6b41e",
@@ -12732,21 +12745,6 @@
    "v": 1,
    "ok": true,
    "why": "ぴよりんとドトールコーヒーのコラボ商品。",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260330-7969856b",
-  "date": "2026-03-30",
-  "cat": "press",
-  "title": "豊橋限定『ダンカーぴよりん』が豊橋駅ビル『カルミア』に登場",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000173.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "豊橋限定「ダンカーぴよりん」の販売。",
    "t": "2026-10-15"
   }
  }
