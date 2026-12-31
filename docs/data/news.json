@@ -1,5 +1,31 @@
 [
  {
+  "id": "n20261231-4175d188",
+  "date": "2026-12-31",
+  "cat": "media",
+  "title": "新年の幕開けに小さな福を！紅白に彩られた「賀正ぴよりん」が年末年始の4日間限定で登場",
+  "source": "ｄメニューニュース",
+  "url": "https://topics.smt.docomo.ne.jp/article/nicecollection/trend/nicecollection-13758?page=2",
+  "related": [
+   {
+    "source": "dメニューニュース",
+    "url": "https://topics.smt.docomo.ne.jp/article/nicecollection/trend/nicecollection-13758"
+   }
+  ],
+  "merged_ids": [
+   "n20261231-e6ebd073"
+  ],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-31",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20261230-4b788425",
   "date": "2026-12-30",
   "cat": "media",
@@ -63,6 +89,10 @@
    {
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tTHozMEtGLS1nYWFyZEcxTkMwalhBcFBFdlkzSGZSQnRHVEhWRURQWmYzS09ZY1gwS2M4dzhFU09DdUFiUVAtQkpITllGN3NLdzY0bnVtOTBmTWxXTVZ6ZVEwdTY4Ni1MYXdFT3lKbVR3SE1ZUjZ1U3FzRGF5VWM?oc=5"
+   },
+   {
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmVsemRybFExQXAza3lwaTdSSE92eWhJQnVEMGVROTRVOUVRMkpCd3dXZVB2NkZtblFRdFluOE9NNjJ2TkhHaHBabnB0YU1jQUREOWFacDdwMm5xTEhvTGlqeFVTTjBrUmd3aFpsNDdsdDUzZUpPa2p4bVBJa0FEUEJ3Q3VMMUZwY0JadGtR?oc=5"
    }
   ],
   "dv": 3,
@@ -261,6 +291,10 @@
    {
     "source": "Excite エキサイト",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zcy1RdDNnTWFoVktmMEtzUXc4Z0cyRFFTMHNrd1BVTHJ0SmRWbE1mdTFtR21jNk0tekl3bUw2TTRqV2xudWhxckxrRjhlNUZNRVpuYXY0YVI5cVZCNHVNSVRkcEl5c2IxSmdBc2d3?oc=5"
+   },
+   {
+    "source": "オリコンニュース",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVUFLVXFFVVd3M1YweFNZWFpUT1o1bUx6Y3BaSjk5ci1qRWlPWVpORExRV18xMVlqRVhyZFpsZGhTcFhTRUtDelM4U0dWdkNoTmFfdVdZZENrZw?oc=5"
    }
   ],
   "merged_ids": [
@@ -971,6 +1005,24 @@
   }
  },
  {
+  "id": "n20261224-28be24d4",
+  "date": "2026-12-24",
+  "cat": "media",
+  "title": "「賀正ぴよりん」｜紅白のトサカと羽にひつじを飾る名古屋の新春スイーツ",
+  "source": "Dtimes",
+  "url": "https://dtimes.jp/post-1520138/",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2026-12-31",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "official-p5760",
   "date": "2026-12-23",
   "cat": "official",
@@ -1444,6 +1496,10 @@
    {
     "source": "時事ドットコム",
     "url": "https://www.jiji.com/jc/article?k=000000492.000035751&g=prt"
+   },
+   {
+    "source": "調布経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZDV3cS1xUnRIbEVBMUpIbksxRHJoOEZ6NTRKX2tURGhiaS0wMDdaRnczbk9TSmtwWnBWNHN5aXYyamxkd2NnbzNXcWN6MG9lNHdidFgzOFlPZF9GZVpF?oc=5"
    }
   ],
   "dv": 3,
@@ -12754,35 +12810,5 @@
   "merged_ids": [
    "n20260408-71364be5"
   ]
- },
- {
-  "id": "n20260407-803d7ca7",
-  "date": "2026-04-07",
-  "cat": "press",
-  "title": "【ぴよりん】が北海道初上陸！イオンモール札幌発寒にて「ぴよりんおでかけセット」を販売！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000175.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんの北海道初上陸と販売。",
-   "t": "2026-10-15"
-  }
- },
- {
-  "id": "n20260331-90b69aff",
-  "date": "2026-03-31",
-  "cat": "press",
-  "title": "アスティ岐阜東館リニューアル1周年記念「ドトールコーヒーぴよりん」登場",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000176.000124425.html",
-  "related": [],
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "ぴよりんとドトールコーヒーのコラボ商品。",
-   "t": "2026-10-15"
-  }
  }
 ]
