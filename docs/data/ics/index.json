@@ -1,14 +1,4 @@
 {
- "auto-n202612258b987ab0-2": {
-  "alarms": [
-   "eve",
-   "morning",
-   "none"
-  ],
-  "f": "auto-n202612258b987ab0-2",
-  "time": "",
-  "timed": false
- },
  "auto-officialp5673": {
   "alarms": [
    "eve",
