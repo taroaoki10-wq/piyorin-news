@@ -804,6 +804,10 @@
    {
     "source": "オリコンニュース",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVUFLVXFFVVd3M1YweFNZWFpUT1o1bUx6Y3BaSjk5ci1qRWlPWVpORExRV18xMVlqRVhyZFpsZGhTcFhTRUtDelM4U0dWdkNoTmFfdVdZZENrZw?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uc3RCekhqYy1oVTZ5eW1iS1RRWnRnOTQzZ2RZbkk0SzlmSUNZaVRzalVQZnNTLVN4Y29FNHJhbkliQVgwcWhoSnJaTUxJRlZIcFE?oc=5"
    }
   ],
   "dv": 3,
@@ -12049,6 +12053,24 @@
   }
  },
  {
+  "id": "n20260708-5773e1e8",
+  "date": "2026-07-08",
+  "cat": "press",
+  "title": "ぴよりん15周年！名古屋駅でサイネージ配信中。アライブ株式会社がブランドの本質を掘り起こし、“ぴよりんらしさ”の体験をWebとサイネージで実現。",
+  "source": "PR TIMES",
+  "url": "https://prtimes.com/main/html/rd/p/000000002.000186712.html",
+  "related": [],
+  "dv": 3,
+  "jg": {
+   "v": 2,
+   "ok": true,
+   "why": "題にぴよりん",
+   "t": "2027-01-02",
+   "by": "rule",
+   "k": "本題"
+  }
+ },
+ {
   "id": "n20260707-ef89a8f4",
   "date": "2026-07-07",
   "cat": "media",
@@ -12843,23 +12865,6 @@
    "ok": true,
    "why": "ぴよりんカフェの開業と限定メニューでぴよりン自体の話題",
    "t": "2026-10-22"
-  }
- },
- {
-  "id": "n20260413-7cfe15c4",
-  "date": "2026-04-13",
-  "cat": "press",
-  "title": "なごや名物！名古屋コーチンのひよこプリン「ぴよりん」をイメージした、キャラメル＆カスタード味の「ぴよりんポップコーン」が新登場！",
-  "source": "PR TIMES",
-  "url": "https://prtimes.jp/main/html/rd/p/000000657.000026530.html",
-  "related": [],
-  "dv": 3,
-  "jg": {
-   "v": 1,
-   "ok": true,
-   "why": "題にぴよりん",
-   "t": "2026-12-04",
-   "by": "rule"
   }
  }
 ]
