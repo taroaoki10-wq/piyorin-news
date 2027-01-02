@@ -432,11 +432,16 @@
    {
     "source": "Infoseek",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xSkp4VlFWT0I5OUhyV2szSzZrQTFpdUNjV1Y3a1FzYUZoOUJaYkpNRlVDMVYtWWg3R1VIdTlzS181WjFDUWtUUjE4b0J5WnhlVEJ5S1R2LVk4a1loOF9sNDlqM1NfQl9odWdlU3g2T3c0Zw?oc=5"
+   },
+   {
+    "source": "AERA dot. (アエラドット)",
+    "url": "https://dot.asahi.com/articles/-/301198?page=1"
    }
   ],
   "merged_ids": [
    "n20261225-cc042202",
    "n20261226-07d1fbc6",
+   "n20261226-13a3e2e8",
    "n20261226-17986114",
    "n20261226-5690e8fd",
    "n20261226-57e5d54d",
@@ -8295,6 +8300,10 @@
    {
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vaUY3UDZ3MWlBZXZ0THZtazV4TVBnSDN3VDVPbko0MXVaZ0o3c0lhUjlwWDJzNXhrcHpmRWRuc0o5WUU0OV9zT0Z3Y0hOdC1GVDFNaVVTdEhHanp6Y1pJZmZReTZraVRva0lqTWNUVQ?oc=5"
+   },
+   {
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54cC1kdDV3N21teWdiMjlTTW9YS0RTU3dielhsbk95VFpYZVgydGdKbC1NTEdwZFNhQXNxcTZYdFlCVHZ1NEN0cFowZUhCejFqZWFlbjE5TWpJQ3B4RXBBTkJsMWpfbG8?oc=5"
    }
   ],
   "merged_ids": [
